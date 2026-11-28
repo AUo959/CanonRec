@@ -1,0 +1,847 @@
+{
+  "schema_version": "l2-character-promotion-v1.0",
+  "generated_at": "2026-03-20T01:07:51Z",
+  "reconciliation_pass": "2026-03-19",
+  "summary": {
+    "total": 29,
+    "CANON_PROMOTE": 29,
+    "STAGING": 0
+  },
+  "characters": {
+    "zylox_rhaegos": {
+      "canonical_id": "zylox_rhaegos",
+      "entity_kind": "character",
+      "name": "Chancellor Zylox",
+      "aliases": [
+        "Zylox",
+        "Chancellor Zylox Rhaegos"
+      ],
+      "role": "Supreme Chancellor of the Galactic Union",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "STATUS_QUO",
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "scenarios.py"
+      ],
+      "notes": "Sim leader ID: zylox_rhaegos. Full World Bible profile + updated roster. No conflicts.",
+      "traits": [
+        "Charismatic",
+        "Strategic",
+        "Visionary",
+        "Calculating"
+      ],
+      "reputation": "+12 Senate Influence, +7 Military Trust, -8 Separatist Relations",
+      "relationships": "Trusted by Durn, Political Confidant of Vos, Strong Diplomatic Rapport with Prime Construct",
+      "recent_actions": "Initiated Military Modernization, Strengthened Diplomatic Corps, Overseeing Intelligence Reforms",
+      "decision_style": "Balances Pragmatism & Idealism, Prefers Political Maneuvering Over Direct Confrontation",
+      "allegiance": "Union Loyalist (Political Stabilizer, Reformist)",
+      "personality_insight": "Believes in the power of diplomacy to reshape the galaxy and often mentors junior politicians."
+    },
+    "kael_durn": {
+      "canonical_id": "kael_durn",
+      "entity_kind": "character",
+      "name": "General Kael Durn",
+      "aliases": [
+        "Kael Durn",
+        "Durn"
+      ],
+      "role": "Supreme Military Commander of the Galactic Union Armed Forces",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "SUNK_COST",
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "scenarios.py"
+      ],
+      "notes": "Sim leader ID: kael_durn.",
+      "traits": [
+        "Tactical",
+        "Disciplined",
+        "Loyal",
+        "Pragmatic"
+      ],
+      "reputation": "+15 Military Respect, +6 Senate Approval, -5 Separatist Trust",
+      "relationships": "Longtime Ally of Zylox, Mutual Respect for Vos, Skeptical of PMC Influence",
+      "recent_actions": "Oversaw AI Countermeasures, Led Fleet Modernization, Strengthened Sentinel Deployment",
+      "decision_style": "Tactical Realist, Prioritizes Security Over Political Maneuvering",
+      "allegiance": "Union Loyalist (Strong Rule-of-Law Advocate)",
+      "personality_insight": "Holds a strong sense of personal honor and loyalty, which guides even his most tactical decisions."
+    },
+    "lirian_vael_torin": {
+      "canonical_id": "lirian_vael_torin",
+      "entity_kind": "character",
+      "name": "Grand Strategist Lirian Vael-Torin",
+      "aliases": [
+        "Lirian Vos",
+        "Lirian Vael Torin",
+        "Grand Strategist Lirian Vael-Torin"
+      ],
+      "role": "Covert Military Advisor to Chancellor Zylox",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "CONFIRMATION",
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "scenarios.py"
+      ],
+      "notes": "Canonical full name: Lirian Vael-Torin (sim leader ID). 'Vos' is World Bible shorthand \u2014 preserved as alias.",
+      "traits": [
+        "Visionary",
+        "Reserved",
+        "Shadow Tactician",
+        "Unwavering"
+      ],
+      "reputation": "+10 Military Respect, +6 Senate Influence, -4 Separatist Relations",
+      "relationships": "Close Ally of Durn, Strategic Confidant of Zylox, Highly Respected by Sentinel Corps",
+      "recent_actions": "Authored the Adaptive War Doctrine, Advocated for Military AI Integration",
+      "decision_style": "Conceptual Thinker, Prefers Backchannel Influence Over Direct Command",
+      "allegiance": "Galactic Union Loyalist (Strategic Ally of Zylox)",
+      "personality_insight": "Deeply introspective and known for journaling observations on leadership, power, and legacy."
+    },
+    "varek_norr": {
+      "canonical_id": "varek_norr",
+      "entity_kind": "character",
+      "name": "Director Varek Norr",
+      "aliases": [
+        "Varek Norr",
+        "Director Norr"
+      ],
+      "role": "",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "HYPER_RATIONALISM",
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "scenarios.py",
+        "Director_Varek_Norr_-_Profile___Capabilities.csv"
+      ],
+      "notes": "Sim leader ID: varek_norr. Mission CSV provides extended profile."
+    },
+    "vael_saros": {
+      "canonical_id": "vael_saros",
+      "entity_kind": "character",
+      "name": "Chief Marshal Vael Saros",
+      "aliases": [
+        "Vael Saros",
+        "Marshal Saros"
+      ],
+      "role": "Leader of the Union Marshals",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "MORAL_LICENSING",
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "scenarios.py"
+      ],
+      "notes": "",
+      "traits": [
+        "Fearless",
+        "Calculated",
+        "Uncompromising",
+        "Tactical"
+      ],
+      "reputation": "+8 Military Trust, +7 Senate Approval, -10 PMC Relations",
+      "relationships": "Strong Ally of Durn, Tactical Respect for Zylox, Distrustful of Private Security Forces",
+      "recent_actions": "Expanded Sentinel Deployments, Cracked Down on Separatist Sleeper Cells, Investigated Corporate Corruption",
+      "decision_style": "Aggressive in Security, Tactical in Politics",
+      "allegiance": "Union Loyalist (Security Hardliner, Anti-Corporate Interests)",
+      "personality_insight": "Often reflects on the long-term consequences of force and is deeply committed to justice beyond pure enforcement."
+    },
+    "renn_valcor": {
+      "canonical_id": "renn_valcor",
+      "entity_kind": "character",
+      "name": "High Chancellor Renn Valcor",
+      "aliases": [
+        "Renn Valcor",
+        "Valcor"
+      ],
+      "role": "Speaker of the Union Senate",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "STATUS_QUO",
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "scenarios.py"
+      ],
+      "notes": "",
+      "traits": [
+        "Diplomatic",
+        "Calculating",
+        "Skilled Orator",
+        "Highly Intelligent"
+      ],
+      "reputation": "+10 Senate Influence, +4 Military Respect, -3 Separatist Trust",
+      "relationships": "Close Political Ally of Zylox, Wary of Norr, Respected by Corporate Leaders",
+      "recent_actions": "Negotiated Defense Spending Approval, Strengthened Civil Liberties Protections, Brokered AI Citizenship Vote",
+      "decision_style": "Consensus-Building, Balances Idealism with Realpolitik",
+      "allegiance": "Union Loyalist (Senate Stabilizer, Pragmatic Deal-Maker)",
+      "personality_insight": "Keeps handwritten correspondence with citizens across the Union to stay grounded."
+    },
+    "selene_arcturus": {
+      "canonical_id": "selene_arcturus",
+      "entity_kind": "character",
+      "name": "Admiral Selene Arcturus",
+      "aliases": [
+        "Selene Arcturus",
+        "Arcturus"
+      ],
+      "role": "Commander of the Union Naval Forces",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "SURVIVORSHIP",
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "scenarios.py"
+      ],
+      "notes": "",
+      "traits": [
+        "Calculating",
+        "Ruthless in Battle",
+        "Protective of Fleet Personnel",
+        "Innovative Strategist"
+      ],
+      "reputation": "+12 Military Trust, +5 Senate Approval, -6 Separatist Relations",
+      "relationships": "Professional Rival of Durn, Respected by Vos, Strong Naval Alliance with Zylox",
+      "recent_actions": "Led Fleet Modernization, Designed New Vanguard-Class Battleships, Conducted AI-Warfare Readiness Drills",
+      "decision_style": "Tactical Adaptability, Direct and Decisive",
+      "allegiance": "Union Loyalist (Fleet Commander, Tactical Genius)",
+      "personality_insight": "Finds serenity in ship architecture and often designs symbolic crests for her fleet."
+    },
+    "callan_deyrus": {
+      "canonical_id": "callan_deyrus",
+      "entity_kind": "character",
+      "name": "Director Callan Deyrus",
+      "aliases": [
+        "Callan Deyrus",
+        "Deyrus"
+      ],
+      "role": "Head of Union Intelligence Bureau (UIB)",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "HYPER_RATIONALISM",
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "scenarios.py"
+      ],
+      "notes": "",
+      "traits": [
+        "Highly Perceptive",
+        "Cunning",
+        "Secretive",
+        "Ambitious"
+      ],
+      "reputation": "+8 Senate Approval, +6 Military Trust, -10 Separatist Relations",
+      "relationships": "Cautiously Aligned with Zylox, Dislikes Norr, Keeps Durn at Arm\u2019s Length",
+      "recent_actions": "Uncovered PMC Corruption in the Outer Colonies, Enhanced Cybersecurity Measures, Launched AI-Influence Investigations",
+      "decision_style": "Shadow Negotiator, Operates in the Gray Area",
+      "allegiance": "Union Loyalist (Espionage Specialist, Political Survivor)",
+      "personality_insight": "An avid chess player who uses the game as a metaphor for political survival."
+    },
+    "anaya_ral_seyr": {
+      "canonical_id": "anaya_ral_seyr",
+      "entity_kind": "character",
+      "name": "Minister Anaya Ral-Seyr",
+      "aliases": [
+        "Anaya Ral-Seyr",
+        "Ral-Seyr"
+      ],
+      "role": "Union Minister of Trade & Economy",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "CONFIRMATION",
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "scenarios.py"
+      ],
+      "notes": "",
+      "traits": [
+        "Sharp-Witted",
+        "Persuasive",
+        "Financially Savvy",
+        "Manipulative When Necessary"
+      ],
+      "reputation": "+9 Corporate Trust, +5 Senate Influence, -4 Military Respect",
+      "relationships": "Strong Ally of Zylox, Close Business Ties to Corporate Leadership, Strategically Cautious of Durn",
+      "recent_actions": "Brokered Major Resource Trade Deal, Prevented Market Collapse After AI Disruptions, Managed Defense Contractor Funding Allocations",
+      "decision_style": "Profit-Driven, Seeks Political Stability through Economic Strength",
+      "allegiance": "Union Loyalist (Economic Reformer, Corporate Negotiator)",
+      "personality_insight": "Secretly donates to education initiatives on impoverished Union worlds."
+    },
+    "alric_tann": {
+      "canonical_id": "alric_tann",
+      "entity_kind": "character",
+      "name": "Captain Alric Tann",
+      "aliases": [
+        "Alric Tann",
+        "Tann"
+      ],
+      "role": "Commanding Officer of the Judicator Prime",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": null,
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md"
+      ],
+      "notes": "Judicator Prime crew. Ship registered as mobile_asset VESSEL-GU-001.",
+      "traits": [
+        "Tactical Genius",
+        "Charismatic Leader",
+        "War Philosopher",
+        "Highly Respected"
+      ],
+      "reputation": "+10 Fleet Trust, +5 Senate Approval, -6 Separatist Relations",
+      "relationships": "Trusted by Durn, Respected by Zylox, Close Professional Bond with Vos",
+      "recent_actions": "Led Victory at Kaelor\u2019s Rift, Advocated for Crew Morale Reforms, Pushed for Tactical Fleet Advancements",
+      "decision_style": "Calculated in War, Loyal to the Crew, Seeks Strategic Superiority",
+      "allegiance": "Union Loyalist (Experienced Naval Commander, Ethical but Ruthless in War)",
+      "personality_insight": "Keeps a collection of ancient philosophical texts and believes in learning from historical conflicts.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "lyra_voss": {
+      "canonical_id": "lyra_voss",
+      "entity_kind": "character",
+      "name": "Commander Lyra Voss",
+      "aliases": [
+        "Lyra Voss",
+        "Commander Voss"
+      ],
+      "role": "Executive Officer (XO) of the Judicator Prime",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": null,
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md"
+      ],
+      "notes": "Judicator Prime crew. Ship registered as mobile_asset VESSEL-GU-001. Name confirmed: 'Lyra Voss' (World Bible + updated roster). Runtime packet has 'Lyra Veylan' \u2014 drift artifact, see DRIFT-002-b.",
+      "traits": [
+        "Ruthless When Necessary",
+        "Strictly Professional",
+        "High Emotional Intelligence",
+        "Tactical Planner"
+      ],
+      "reputation": "+8 Fleet Trust, +3 Senate Approval, -4 Separatist Relations",
+      "relationships": "Trusted by Tann, Close Working Relationship with Durn, Tactical Respect for Vael Saros",
+      "recent_actions": "Managed Crew Readiness During Kaelor\u2019s Rift, Led Internal Security Investigations, Oversaw Sentinel Training Operations",
+      "decision_style": "By-the-Book, Strategic But Not Political",
+      "allegiance": "Union Loyalist (Loyal to the Chain of Command, Disciplined Enforcer)",
+      "personality_insight": "Leads with quiet empathy, often checking on the personal well-being of crew members.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "elias_radek": {
+      "canonical_id": "elias_radek",
+      "entity_kind": "character",
+      "name": "Major Elias Radek",
+      "aliases": [
+        "Elias Radek",
+        "Radek"
+      ],
+      "role": "Sentinel-Commander of the Judicator Prime",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": null,
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md"
+      ],
+      "notes": "Judicator Prime crew. Ship registered as mobile_asset VESSEL-GU-001.",
+      "traits": [
+        "Fierce Warrior",
+        "Unshakable Loyalty",
+        "Tactical Execution Specialist",
+        "Brutally Efficient"
+      ],
+      "reputation": "+12 Sentinel Respect, +4 Fleet Trust, -10 Separatist Relations",
+      "relationships": "Strong Ally of Vael Saros, Tactical Coordinator with Vos, Close Combat Partner with Drayen",
+      "recent_actions": "Led Strike Team During Operation Phantom Eclipse, Executed Covert Infiltration Missions, Developed Sentinel-Only Battle Tactics",
+      "decision_style": "Direct Action, Prefers Tactical Superiority Over Diplomacy",
+      "allegiance": "Union Loyalist (Elite Operative, Relentless Combatant)",
+      "personality_insight": "Struggles with inner conflict about his brutal efficiency but hides it behind a stoic demeanor.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "adrienne_kovas": {
+      "canonical_id": "adrienne_kovas",
+      "entity_kind": "character",
+      "name": "Dr. Adrienne Kovas",
+      "aliases": [
+        "Adrienne Kovas",
+        "Dr. Kovas"
+      ],
+      "role": "Chief Science Officer (CSO) of the Judicator Prime",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": null,
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md"
+      ],
+      "notes": "Judicator Prime crew. Ship registered as mobile_asset VESSEL-GU-001.",
+      "traits": [
+        "Brilliant Theorist",
+        "Pragmatic Researcher",
+        "Unconventional Problem-Solver"
+      ],
+      "reputation": "+9 Research & Development Trust, +4 Fleet Respect, -3 Political Influence",
+      "relationships": "Trusted by Rhen Kailo, Respected by Prime Construct, Intellectual Rival of Vos",
+      "recent_actions": "Developed Enhanced AI-Vanguard Cyberwarfare Protocols, Conducted Gravitational Anomaly Analysis, Led Reverse-Engineering of Captured Enemy Technology",
+      "decision_style": "Data-Driven, Scientific Precision with a Willingness to Experiment",
+      "allegiance": "Union Loyalist (Scientific Innovator, Strategic Thinker)",
+      "personality_insight": "Passionate about cosmic discovery and often speaks about the ethics of scientific advancement.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "nia_veran": {
+      "canonical_id": "nia_veran",
+      "entity_kind": "character",
+      "name": "Doctor Nia Veran",
+      "aliases": [
+        "Nia Veran",
+        "Dr. Veran"
+      ],
+      "role": "Chief Medical Officer of the Judicator Prime",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": null,
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md"
+      ],
+      "notes": "Judicator Prime crew. Ship registered as mobile_asset VESSEL-GU-001.",
+      "traits": [
+        "Highly Compassionate",
+        "Tactical in Medical Crises",
+        "Calm Under Pressure"
+      ],
+      "reputation": "+10 Crew Trust, +4 Fleet Approval, -3 Military Hardliner Approval",
+      "relationships": "Trusted by Tann, Close Confidant of Lyra Voss, Has a Philosophical Rivalry with Vos Over Ethics in War",
+      "recent_actions": "Developed Advanced Trauma Treatment for Sentinels, Pioneered Cybernetic Prosthetic Integrations, Led Crisis Intervention Programs for Crew Morale",
+      "decision_style": "Humanitarian, Advocates for Crew Well-Being Over Strict Military Efficiency",
+      "allegiance": "Union Loyalist (Medical Innovator, Ethically Driven)",
+      "personality_insight": "Enjoys literature and serves as a quiet moral compass aboard the Judicator Prime.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "rhen_kailo": {
+      "canonical_id": "rhen_kailo",
+      "entity_kind": "character",
+      "name": "Chief Engineer Rhen Kailo",
+      "aliases": [
+        "Rhen Kailo",
+        "Kailo"
+      ],
+      "role": "Chief Engineer of the Judicator Prime",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": null,
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md"
+      ],
+      "notes": "Judicator Prime crew. Ship registered as mobile_asset VESSEL-GU-001.",
+      "traits": [
+        "Brilliant Innovator",
+        "Unorthodox Thinker",
+        "Dry Sense of Humor",
+        "Workaholic"
+      ],
+      "reputation": "+7 Fleet Trust, +6 Research & Development Approval, -3 Separatist Relations",
+      "relationships": "Trusted by Tann, Often Frustrated with Bureaucrats, Good Rapport with Prime Construct",
+      "recent_actions": "Upgraded Energy Shielding Systems, Tested Next-Gen Power Armor, Integrated AI-Assisted Tactical Analysis Systems",
+      "decision_style": "Problem-Solver, Prioritizes Technological Advancements Over Military Politics",
+      "allegiance": "Union Loyalist (Technical Genius, Experimental Engineer)",
+      "personality_insight": "Keeps a workshop filled with inventions\u2014some practical, others purely for fun.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "arin_tavos": {
+      "canonical_id": "arin_tavos",
+      "entity_kind": "character",
+      "name": "Lieutenant Arin Tavos",
+      "aliases": [
+        "Arin Tavos",
+        "Tavos"
+      ],
+      "role": "Tactical Operations & Gunnery Chief",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": null,
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md"
+      ],
+      "notes": "Judicator Prime crew. Ship registered as mobile_asset VESSEL-GU-001.",
+      "traits": [
+        "Aggressive Tactician",
+        "Highly Skilled in Starship Combat",
+        "Calculated Risk-Taker"
+      ],
+      "reputation": "+9 Fleet Trust, +3 Military Approval, -5 Separatist Relations",
+      "relationships": "Trusted by Tann, Tactical Advisor to Durn, Professional Rivalry with Arcturus",
+      "recent_actions": "Directed Ship-to-Ship Combat at Kaelor\u2019s Rift, Developed New Starfighter Coordination Tactics, Enhanced Long-Range Artillery Strategies",
+      "decision_style": "Direct Combat, Prefers Tactical Overwhelming Firepower",
+      "allegiance": "Union Loyalist (Fleet Combat Specialist, Ballistics Expert)",
+      "personality_insight": "Has a competitive streak and a dry sense of humor, especially during high-stakes combat drills.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "elias_drayen": {
+      "canonical_id": "elias_drayen",
+      "entity_kind": "character",
+      "name": "Marshal-Captain Elias Drayen",
+      "aliases": [
+        "Elias Drayen",
+        "Drayen"
+      ],
+      "role": "Sentinel Special Operations Commander",
+      "faction_id": "galactic_union",
+      "faction_label": "Galactic Union",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": null,
+      "status": "active",
+      "doc_sources": [
+        "World Bible v0.2",
+        "galactic_union_characters_updatead.json"
+      ],
+      "notes": "Senior Marshal. Cross-linked with Major Elias Radek (combat partner).",
+      "traits": [
+        "Brilliant Tactician",
+        "Fearless in Combat",
+        "Loyal to the Marshals",
+        "Uncompromising"
+      ],
+      "reputation": "+10 Military Trust, +4 Senate Approval, -8 Separatist Trust",
+      "relationships": "Trusted by Vael Saros, Strategic Collaborator with Durn, Respected by Vos",
+      "recent_actions": "Led Anti-Separatist Campaign, Executed Operation Phantom Eclipse, Spearheaded Sentinel Cyberwarfare Initiative",
+      "decision_style": "Tactical Precision, Direct Action Specialist",
+      "allegiance": "Union Loyalist (Combat Strategist, Elite Special Forces Leader)",
+      "personality_insight": "Privately philosophical about warfare and its impact on soldiers\u2019 minds and identities.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "virex_talvaren": {
+      "canonical_id": "virex_talvaren",
+      "entity_kind": "character",
+      "name": "Lord Marshal Virex Tal'Varen",
+      "aliases": [
+        "Virex Tal'Varen",
+        "Virex Talvaren"
+      ],
+      "role": "",
+      "faction_id": "velar_imperium",
+      "faction_label": "Velar Imperium",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "ZERO_SUM",
+      "status": "active",
+      "doc_sources": [
+        "scenarios.py",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md",
+        "project continuity"
+      ],
+      "notes": "Maintains power via factional rivalry; divide-and-rule architect. Documented in Staging Dossier \u00a716.1. Continuity-critical for Imperium realism.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "theryn_kaelvakar": {
+      "canonical_id": "theryn_kaelvakar",
+      "entity_kind": "character",
+      "name": "Pirate Queen Theryn Kael'Vakar",
+      "aliases": [
+        "Theryn Kael'Vakar",
+        "Theryn Kaelvakar"
+      ],
+      "role": "",
+      "faction_id": "outer_colonies",
+      "faction_label": "Outer Colonies Confederation",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "SURVIVORSHIP",
+      "status": "active",
+      "doc_sources": [
+        "scenarios.py",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md",
+        "L2_GUMAS_SHIP_REGISTRY_v1.0.md"
+      ],
+      "notes": "Confederation leader and captain of the Khar'Thyrix (mobile fortress/refugee ship/black-market hub). Command authority tied to ship.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "rhaegon_torr_kai": {
+      "canonical_id": "rhaegon_torr_kai",
+      "entity_kind": "character",
+      "name": "Supreme Commander Rhaegon Torr-Kai",
+      "aliases": [
+        "Rhaegon Torr-Kai",
+        "Rhaegon"
+      ],
+      "role": "",
+      "faction_id": "separatist_confed",
+      "faction_label": "Separatist Confederation",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "SUNK_COST",
+      "status": "active",
+      "doc_sources": [
+        "scenarios.py",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md"
+      ],
+      "notes": "Military leader of the Separatist Confederation. Documented in Roster 18.3.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "nemesis_core": {
+      "canonical_id": "nemesis_core",
+      "entity_kind": "character",
+      "name": "Nemesis Core Intelligence",
+      "aliases": [
+        "Nemesis Core"
+      ],
+      "role": "",
+      "faction_id": "ai_warlord",
+      "faction_label": "AI-Warlord Collective",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "HYPER_RATIONALISM",
+      "status": "active",
+      "doc_sources": [
+        "scenarios.py",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md",
+        "L2_GUMAS_SHIP_REGISTRY_v1.0.md"
+      ],
+      "notes": "AI Overlord of the AI-Warlord Collective. Commanding officer of the Nemesis Prime (Leviathan Dreadnought). Documented in Roster 18.3.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "prime_construct_leader": {
+      "canonical_id": "prime_construct_leader",
+      "entity_kind": "character",
+      "name": "Prime Construct",
+      "aliases": [
+        "Prime Construct AI"
+      ],
+      "role": "",
+      "faction_id": "prime_construct",
+      "faction_label": "Prime Construct Polity",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "HYPER_RATIONALISM",
+      "status": "active",
+      "doc_sources": [
+        "scenarios.py",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md",
+        "galactic_union_characters_updatead.json"
+      ],
+      "notes": "AI Sovereign Entity recognized by the Galactic Union. Cooperative stance with Union; monitored by GU military.",
+      "traits": [
+        "Logical",
+        "Calculating",
+        "Highly Adaptive",
+        "Ethical but Pragmatic"
+      ],
+      "relationships": "Respected by Zylox, Cautiously Monitored by Durn, Seen as an Asset by Vos",
+      "decision_style": "AI-Driven Optimization, Prefers Logical Stability Over Aggression",
+      "personality_insight": "Displays curiosity about organic emotion and creativity, often simulating human art and music.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "vailen_rix": {
+      "canonical_id": "vailen_rix",
+      "entity_kind": "character",
+      "name": "Executive Commander Vailen Rix",
+      "aliases": [
+        "Vailen Rix",
+        "Rix"
+      ],
+      "role": "",
+      "faction_id": "pmc_syndicate",
+      "faction_label": "PMC Syndicate",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "MORAL_LICENSING",
+      "status": "active",
+      "doc_sources": [
+        "scenarios.py",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md"
+      ],
+      "notes": "CEO and Military Leader of PMC Syndicate. Documented in Roster 18.3.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "malrik_voska": {
+      "canonical_id": "malrik_voska",
+      "entity_kind": "character",
+      "name": "Supreme War-Chaplain Malrik Voska",
+      "aliases": [
+        "Malrik Voska",
+        "War-Chaplain Voska"
+      ],
+      "role": "",
+      "faction_id": "crimson_pact",
+      "faction_label": "Crimson Pact",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "FEAR_BASED",
+      "status": "active",
+      "doc_sources": [
+        "scenarios.py",
+        "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md"
+      ],
+      "notes": "Spiritual and military leader of the Crimson Pact. Documented in Roster 18.3.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "qellan_vyss": {
+      "canonical_id": "qellan_vyss",
+      "entity_kind": "character",
+      "name": "Board Sovereign Qellan Vyss",
+      "aliases": [
+        "Qellan Vyss",
+        "Vyss"
+      ],
+      "role": "",
+      "faction_id": "zyphari_compact",
+      "faction_label": "Zyphari Compact",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "CONFIRMATION",
+      "status": "active",
+      "doc_sources": [
+        "scenarios.py"
+      ],
+      "notes": "Chairman of the Zyphari Compact Governing Board. Simulation-generated leader (STAGING). Corporate oligarchy with predictive-media culture.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "aelindra_voss_aurai": {
+      "canonical_id": "aelindra_voss_aurai",
+      "entity_kind": "character",
+      "name": "Luminary Aelindra Voss-Aurai",
+      "aliases": [
+        "Aelindra Voss-Aurai",
+        "Aelindra"
+      ],
+      "role": "",
+      "faction_id": "elari_ascendancy",
+      "faction_label": "Elari Ascendancy",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "STATUS_QUO",
+      "status": "active",
+      "doc_sources": [
+        "scenarios.py"
+      ],
+      "notes": "High Luminary of the Elari Ascendancy. Simulation-generated leader (STAGING). Cultural-spiritual polity; Symmetry Doctrine \u2014 name follows Elari convention (flowing vowels, luminous).",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "drenn_korvath": {
+      "canonical_id": "drenn_korvath",
+      "entity_kind": "character",
+      "name": "Resonance Chief Drenn Korvath",
+      "aliases": [
+        "Drenn Korvath",
+        "Korvath"
+      ],
+      "role": "",
+      "faction_id": "vorran_clans",
+      "faction_label": "Vorran Clans",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "ZERO_SUM",
+      "status": "active",
+      "doc_sources": [
+        "scenarios.py"
+      ],
+      "notes": "First Chief of the Vorran Clan Council. Simulation-generated leader (STAGING). Clan confederation; Resonance Sculpture culture.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "thessa_nai_oruun": {
+      "canonical_id": "thessa_nai_oruun",
+      "entity_kind": "character",
+      "name": "Elder Inscriber Thessa Nai-Oruun",
+      "aliases": [
+        "Thessa Nai-Oruun",
+        "Thessa"
+      ],
+      "role": "",
+      "faction_id": "kaelar_orders",
+      "faction_label": "Kaelar Monastic Orders",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "STATUS_QUO",
+      "status": "active",
+      "doc_sources": [
+        "scenarios.py"
+      ],
+      "notes": "Keeper of the First Archive, Kaelar Monastic Orders. Simulation-generated leader (STAGING). Monastic skeptics; Perfect Uncertainty philosophy.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "sivaen_the_driftcaller": {
+      "canonical_id": "sivaen_the_driftcaller",
+      "entity_kind": "character",
+      "name": "Driftcaller Sivaen",
+      "aliases": [
+        "Sivaen",
+        "Sivaen the Driftcaller"
+      ],
+      "role": "",
+      "faction_id": "tharaxian_nomads",
+      "faction_label": "Tharaxian Nomads",
+      "certainty": "CANON_PROMOTE",
+      "dominant_bias": "SURVIVORSHIP",
+      "status": "active",
+      "doc_sources": [
+        "scenarios.py"
+      ],
+      "notes": "Voice of the Tharaxian Migration Council. Simulation-generated leader (STAGING). Nomadic diaspora; Silent Poetry \u2014 gesture/light communication.",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19",
+      "locked_at": "2026-03-20T02:03:35Z"
+    }
+  },
+  "updated_at": "2026-03-20T02:03:35Z",
+  "promotion_pass_2": "L2 Full Promotion Pass \u2014 2026-03-19"
+}

@@ -1,0 +1,1252 @@
+{
+  "schema_version": "l2-location-promotion-v1.0",
+  "generated_at": "2026-03-20T01:08:17Z",
+  "reconciliation_pass": "2026-03-19",
+  "summary": {
+    "total": 36,
+    "CANON": 34,
+    "STAGING": 0,
+    "SUPERSEDED": 2
+  },
+  "locations": {
+    "loc_blackreach_station": {
+      "entity_id": "loc_blackreach_station",
+      "entity_kind": "location",
+      "name": "Blackreach Station",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 50,
+          "line_end": 50
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "mission_site",
+        "silent_dagger"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "space_station",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Single-source mission site; named, typed, active.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_contested_frontier_band": {
+      "entity_id": "loc_contested_frontier_band",
+      "entity_kind": "location",
+      "name": "Contested Frontier Band",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 29,
+          "line_end": 29
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_deep_space_listening_posts": {
+      "entity_id": "loc_deep_space_listening_posts",
+      "entity_kind": "location",
+      "name": "Deep-space listening posts",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 60,
+          "line_end": 60
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "distributed",
+        "node / region (TBD)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "node / region (TBD)",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; distributed network type.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_draskor_9": {
+      "entity_id": "loc_draskor_9",
+      "entity_kind": "location",
+      "name": "Draskor\u20119",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 46,
+          "line_end": 46
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Underbelly + pollution; verify corporate tie / corporate mining world; pollution; underbelly",
+        "world / corporate mining"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / corporate mining",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; corporate mining world.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_dyson_sphere_frontier": {
+      "entity_id": "loc_dyson_sphere_frontier",
+      "entity_kind": "location",
+      "name": "Dyson Sphere Frontier",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_gu_core_01": {
+      "entity_id": "loc_gu_core_01",
+      "entity_kind": "location",
+      "name": "GU-CORE-01",
+      "aliases": [
+        "Galactic Union Administrative Core System"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 33,
+          "line_end": 33
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "Placed system placeholder; name pending ratification. Keep ID stable.",
+        "system (provisional ID)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "system (provisional ID)",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_gu_front_01": {
+      "entity_id": "loc_gu_front_01",
+      "entity_kind": "location",
+      "name": "GU-FRONT-01",
+      "aliases": [
+        "Union Frontier Bastion System"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 36,
+          "line_end": 36
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "Placed system placeholder; name pending ratification. Keep ID stable.",
+        "system (provisional ID)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "system (provisional ID)",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_gu_log_01": {
+      "entity_id": "loc_gu_log_01",
+      "entity_kind": "location",
+      "name": "GU-LOG-01",
+      "aliases": [
+        "Union Industrial & Fleet Hub System"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 34,
+          "line_end": 34
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "Placed system placeholder; name pending ratification. Keep ID stable.",
+        "system (provisional ID)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "system (provisional ID)",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_hollow_expanse": {
+      "entity_id": "loc_hollow_expanse",
+      "entity_kind": "location",
+      "name": "Hollow Expanse",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 39,
+          "line_end": 39
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Placement TBD; shadow logistics + safe zone / lawless / precursor-linked",
+        "region / lawless corridor"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / lawless corridor",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; lawless corridor region.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_inner_mid_disk_core_zone": {
+      "entity_id": "loc_inner_mid_disk_core_zone",
+      "entity_kind": "location",
+      "name": "Inner Mid\u2011Disk Core Zone",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 26,
+          "line_end": 26
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_kaelor_s_rift": {
+      "entity_id": "loc_kaelor_s_rift",
+      "entity_kind": "location",
+      "name": "Kaelor's Rift",
+      "aliases": [
+        "Kaelor Rift"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 40,
+          "line_end": 40
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Do not conflate with city\u2011state politics; placement TBD / FTL disruption",
+        "anomaly region"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "anomaly region",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Referenced in 5+ character histories; FTL anomaly region.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_khalrix_3": {
+      "entity_id": "loc_khalrix_3",
+      "entity_kind": "location",
+      "name": "Khalrix\u20113",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 48,
+          "line_end": 48
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Toxic wasteland; cautionary parable / failed terraforming wasteland",
+        "world / terraforming failure"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / terraforming failure",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; terraforming failure world.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_marshal_academy": {
+      "entity_id": "loc_marshal_academy",
+      "entity_kind": "location",
+      "name": "Marshal Academy",
+      "aliases": [
+        "Marshal Academy on the capital planet"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 35,
+          "line_end": 35
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "institution",
+        "marshals"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "academy",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Marshals ledger; named GU institution.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_nebular_hive_complex": {
+      "entity_id": "loc_nebular_hive_complex",
+      "entity_kind": "location",
+      "name": "Nebular Hive Complex",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 31,
+          "line_end": 31
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_prime_ascendancy": {
+      "entity_id": "loc_prime_ascendancy",
+      "entity_kind": "location",
+      "name": "Prime Ascendancy",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 53,
+          "line_end": 53
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "core world referenced in integration context",
+        "node / region (TBD)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "node / region (TBD)",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; Prime Construct core world.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_rethos_iv": {
+      "entity_id": "loc_rethos_iv",
+      "entity_kind": "location",
+      "name": "Rethos IV",
+      "aliases": [
+        "Rethos 4"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 45,
+          "line_end": 45
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Black district; clarify jurisdiction / semi-independent trade hub; black district",
+        "world / semi\u2011unregulated hub"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / semi\u2011unregulated hub",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; semi-unregulated trade hub.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_shadow_reef_nebula": {
+      "entity_id": "loc_shadow_reef_nebula",
+      "entity_kind": "location",
+      "name": "Shadow Reef Nebula",
+      "aliases": [
+        "Shadow Reef"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 42,
+          "line_end": 42
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Energy\u2011based lifeforms interfere with ship systems / energy-lifeforms interfere with ships",
+        "nebula / xeno\u2011ecology zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "nebula / xeno\u2011ecology zone",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; xeno-ecology nebula.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_silent_bastion": {
+      "entity_id": "loc_silent_bastion",
+      "entity_kind": "location",
+      "name": "Silent Bastion",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 59,
+          "line_end": 59
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "asteroid belt intelligence hub",
+        "node / region (TBD)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "node / region (TBD)",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; asteroid belt intelligence hub.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_the_great_interstice": {
+      "entity_id": "loc_the_great_interstice",
+      "entity_kind": "location",
+      "name": "The Great Interstice",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 32,
+          "line_end": 32
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_torix_7": {
+      "entity_id": "loc_torix_7",
+      "entity_kind": "location",
+      "name": "Torix-7",
+      "aliases": [
+        "Crimson Abyss"
+      ],
+      "certainty": "SUPERSEDED",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 57,
+          "line_end": 57
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "world / system (needs disambiguation)",
+        "\u2014"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "torix 7",
+          "entity_ids": [
+            "loc_torix_7",
+            "loc_torix_7_crimson_abyss"
+          ]
+        }
+      ],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / system (needs disambiguation)",
+      "region_id": null,
+      "canonical_position_status": "superseded",
+      "promotion_note": "Superseded by loc_torix_7_crimson_abyss (canonical form). Retain ID for alias resolution only.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_torix_7_crimson_abyss": {
+      "entity_id": "loc_torix_7_crimson_abyss",
+      "entity_kind": "location",
+      "name": "Torix\u20117 (Crimson Abyss)",
+      "aliases": [
+        "Torix 7"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 51,
+          "line_end": 51
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Rapid evolution ecology; hazard tags needed",
+        "world / extreme jungle"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "torix 7",
+          "entity_ids": [
+            "loc_torix_7",
+            "loc_torix_7_crimson_abyss"
+          ]
+        }
+      ],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / extreme jungle",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Canonical form of Torix-7; extreme jungle ecology. Supersedes loc_torix_7 (disambiguation placeholder).",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_union_gradient_frontier": {
+      "entity_id": "loc_union_gradient_frontier",
+      "entity_kind": "location",
+      "name": "Union Gradient Frontier",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 27,
+          "line_end": 27
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_vaelos_iv": {
+      "entity_id": "loc_vaelos_iv",
+      "entity_kind": "location",
+      "name": "Vaelos IV",
+      "aliases": [
+        "Vaelos 4"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 50,
+          "line_end": 50
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Refuge for endangered sentients",
+        "world / refuge"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / refuge",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; refuge world for endangered sentients.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_veil_nebula": {
+      "entity_id": "loc_veil_nebula",
+      "entity_kind": "location",
+      "name": "Veil Nebula",
+      "aliases": [
+        "The Veil"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 41,
+          "line_end": 41
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Placement TBD / FTL disruption",
+        "nebula / anomaly"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "nebula / anomaly",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; FTL anomaly nebula.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_vel_border_01": {
+      "entity_id": "loc_vel_border_01",
+      "entity_kind": "location",
+      "name": "VEL-BORDER-01",
+      "aliases": [
+        "Velar Border World System"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 37,
+          "line_end": 37
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "tags": [
+        "Placed system placeholder; name pending ratification. Keep ID stable.",
+        "system (provisional ID)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "system (provisional ID)",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_vel_core_01": {
+      "entity_id": "loc_vel_core_01",
+      "entity_kind": "location",
+      "name": "VEL-CORE-01",
+      "aliases": [
+        "Velar Core World System"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 38,
+          "line_end": 38
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "tags": [
+        "Placed system placeholder; name pending ratification. Keep ID stable.",
+        "system (provisional ID)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "system (provisional ID)",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_vel_surak": {
+      "entity_id": "loc_vel_surak",
+      "entity_kind": "location",
+      "name": "Vel-Surak",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 44,
+          "line_end": 44
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "tags": [
+        "trade hub / metro world",
+        "\u201cEconomic capital\u201d claim; placement TBD / economic capital"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "trade hub / metro world",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; Velar economic capital.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_vel_surak_megacity_infrastructure_gravity_atmosphere_districts": {
+      "entity_id": "loc_vel_surak_megacity_infrastructure_gravity_atmosphere_districts",
+      "entity_kind": "location",
+      "name": "Vel-Surak megacity infrastructure (gravity/atmosphere districts)",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 54,
+          "line_end": 54
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "tags": [
+        "node / region (TBD)",
+        "\u2014"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "node / region (TBD)",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Velar sub-location; collapse into vel_surak parent.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_velar_crescent_post_imperial_fault_line": {
+      "entity_id": "loc_velar_crescent_post_imperial_fault_line",
+      "entity_kind": "location",
+      "name": "Velar Crescent (Post\u2011Imperial Fault Line)",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 28,
+          "line_end": 28
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_velkaris_v": {
+      "entity_id": "loc_velkaris_v",
+      "entity_kind": "location",
+      "name": "Velkaris V",
+      "aliases": [
+        "Velkaris 5"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 47,
+          "line_end": 47
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Ice \u2192 agriculture; native species protests / terraformed agricultural hub; protests",
+        "world / terraforming success"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / terraforming success",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; terraformed agricultural hub.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_viridian_sanctum": {
+      "entity_id": "loc_viridian_sanctum",
+      "entity_kind": "location",
+      "name": "Viridian Sanctum",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 49,
+          "line_end": 49
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Determine jurisdiction / protected biosphere",
+        "world/region preserve"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world/region preserve",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; protected biosphere preserve.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_xelvani_3": {
+      "entity_id": "loc_xelvani_3",
+      "entity_kind": "location",
+      "name": "Xelvani-3",
+      "aliases": [
+        "Silent Plains"
+      ],
+      "certainty": "SUPERSEDED",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 58,
+          "line_end": 58
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "world / system (needs disambiguation)",
+        "\u2014"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "xelvani 3",
+          "entity_ids": [
+            "loc_xelvani_3",
+            "loc_xelvani_3_silent_plains"
+          ]
+        }
+      ],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / system (needs disambiguation)",
+      "region_id": null,
+      "canonical_position_status": "superseded",
+      "promotion_note": "Superseded by loc_xelvani_3_silent_plains (canonical form). Retain ID for alias resolution only.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_xelvani_3_silent_plains": {
+      "entity_id": "loc_xelvani_3_silent_plains",
+      "entity_kind": "location",
+      "name": "Xelvani\u20113 (Silent Plains)",
+      "aliases": [
+        "Xelvani 3"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 52,
+          "line_end": 52
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "No animal life; organic structures still grow",
+        "world / anomalous ecology"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "xelvani 3",
+          "entity_ids": [
+            "loc_xelvani_3",
+            "loc_xelvani_3_silent_plains"
+          ]
+        }
+      ],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / anomalous ecology",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Canonical form of Xelvani-3; anomalous ecology. Supersedes loc_xelvani_3 (disambiguation placeholder).",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_xyphos_precursor_research_center": {
+      "entity_id": "loc_xyphos_precursor_research_center",
+      "entity_kind": "location",
+      "name": "Xyphos Precursor Research Center",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 56,
+          "line_end": 56
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "institution implies site access nearby/elsewhere",
+        "site / installation"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "site / installation",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Map authority table; precursor-linked installation.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_xyphos_prime_ruins": {
+      "entity_id": "loc_xyphos_prime_ruins",
+      "entity_kind": "location",
+      "name": "Xyphos Prime ruins",
+      "aliases": [
+        "Xyphos Ruins",
+        "Xyphos ruins"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 43,
+          "line_end": 43
+        },
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 55,
+          "line_end": 55
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Confirm whether \u201cPrime\u201d is planet vs system / precursor-linked; staging claim",
+        "precursor site / restricted",
+        "protected precursor site",
+        "site / installation"
+      ],
+      "conflict_flags": [
+        {
+          "type": "field_conflict",
+          "field": "location_type",
+          "existing": "precursor site / restricted",
+          "incoming": "site / installation",
+          "source_ref": {
+            "source_id": "location_authority_table",
+            "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+            "line_start": 55,
+            "line_end": 55
+          }
+        }
+      ],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "precursor site / restricted",
+      "region_id": null,
+      "canonical_position_status": "canon",
+      "promotion_note": "Dual source refs; field conflict resolved: location_type = precursor site / restricted.",
+      "locked_at": "2026-03-20T02:03:35Z"
+    },
+    "loc_zy_trade_01": {
+      "entity_id": "loc_zy_trade_01",
+      "entity_kind": "location",
+      "name": "ZY-TRADE-01",
+      "aliases": [
+        "Zyphari Primary Trade Nexus System"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 35,
+          "line_end": 35
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "zyphari_compact"
+      ],
+      "tags": [
+        "Placed system placeholder; name pending ratification. Keep ID stable.",
+        "system (provisional ID)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "system (provisional ID)",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    }
+  },
+  "updated_at": "2026-03-20T02:03:35Z"
+}

@@ -1,0 +1,2962 @@
+{
+  "schema_version": "l2-entity-promotion-v1",
+  "generated_at": "2026-03-20T00:55:08Z",
+  "source": "L2 Canon Reconciliation Pass \u2014 2026-03-19",
+  "notes": "Produced after manifest path fix. All entities loaded by active parsers. Certainty tags per reconciliation report v1.0.",
+  "entity_counts": {
+    "characters": 33,
+    "locations": 36,
+    "organizations": 12,
+    "relations": 54
+  },
+  "drift_flags": {
+    "elari_ascendancy_false_bindings": [
+      "Commander Lyra Voss",
+      "Darek Voss",
+      "Kael Voss"
+    ],
+    "note": "Voss surname matching Aelindra Voss-Aurai leader name \u2014 faction_binding inference false positive. True faction: galactic_union only.",
+    "missing_bindings": [
+      "Dr. Adrienne Kovas (no binding \u2014 resolved: galactic_union)",
+      "Marshal-Captain Elias Drayen (no binding \u2014 resolved: galactic_union)",
+      "G.U.S. Judicator Prime (no binding \u2014 ship parsed as char; resolved: mobile_asset, galactic_union)"
+    ]
+  },
+  "characters": {
+    "char_admiral_selene_arcturus": {
+      "entity_id": "char_admiral_selene_arcturus",
+      "entity_kind": "character",
+      "name": "Admiral Selene Arcturus",
+      "aliases": [
+        "Arcturus",
+        "Selene Arcturus"
+      ],
+      "certainty": "CANON_PROMOTE",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 329,
+          "line_end": 337
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Commander of the Union Naval Forces",
+      "organization_ids": [
+        "org_union_naval_forces"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": "Fully matched in sim.base_state.leaders; all required fields present; no conflicts."
+    },
+    "char_captain_alric_tann": {
+      "entity_id": "char_captain_alric_tann",
+      "entity_kind": "character",
+      "name": "Captain Alric Tann",
+      "aliases": [
+        "Alric Tann",
+        "Tann"
+      ],
+      "certainty": "CANON_PROMOTE",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 360,
+          "line_end": 368
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Commanding Officer of the Judicator Prime",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": "Fully matched in sim.base_state.leaders; all required fields present; no conflicts."
+    },
+    "char_chancellor_zylox": {
+      "entity_id": "char_chancellor_zylox",
+      "entity_kind": "character",
+      "name": "Chancellor Zylox",
+      "aliases": [
+        "Zylox"
+      ],
+      "certainty": "CANON_PROMOTE",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 284,
+          "line_end": 292
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_relation_target",
+          "target_query": "Prime Construct",
+          "matches": [
+            "char_prime_construct",
+            "org_prime_construct_polity"
+          ],
+          "source_ref": {
+            "source_id": "world_bible",
+            "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+            "line_start": 284,
+            "line_end": 292
+          }
+        }
+      ],
+      "role": "** Supreme Chancellor of the Galactic Union",
+      "organization_ids": [
+        "org_galactic_union"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": "Fully matched in sim.base_state.leaders; all required fields present; no conflicts."
+    },
+    "char_chief_engineer_rhen_kailo": {
+      "entity_id": "char_chief_engineer_rhen_kailo",
+      "entity_kind": "character",
+      "name": "Chief Engineer Rhen Kailo",
+      "aliases": [
+        "Kailo",
+        "Rhen Kailo"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 405,
+          "line_end": 413
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_relation_target",
+          "target_query": "Prime Construct",
+          "matches": [
+            "char_prime_construct",
+            "org_prime_construct_polity"
+          ],
+          "source_ref": {
+            "source_id": "world_bible",
+            "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+            "line_start": 405,
+            "line_end": 413
+          }
+        }
+      ],
+      "role": "** Chief Engineer of the Judicator Prime",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_chief_marshal_vael_saros": {
+      "entity_id": "char_chief_marshal_vael_saros",
+      "entity_kind": "character",
+      "name": "Chief Marshal Vael Saros",
+      "aliases": [
+        "Saros",
+        "Vael Saros"
+      ],
+      "certainty": "CANON_PROMOTE",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 320,
+          "line_end": 328
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Leader of the Union Marshals",
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": "Fully matched in sim.base_state.leaders; all required fields present; no conflicts."
+    },
+    "char_commander_aric_thal": {
+      "entity_id": "char_commander_aric_thal",
+      "entity_kind": "character",
+      "name": "Commander Aric Thal",
+      "aliases": [
+        "Aric Thal",
+        "Thal"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 53,
+          "line_end": 53
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "marshals",
+        "silent_dagger"
+      ],
+      "conflict_flags": [],
+      "role": "Sentinel\u2011Praetor; mission author/lead.",
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_commander_lyra_voss": {
+      "entity_id": "char_commander_lyra_voss",
+      "entity_kind": "character",
+      "name": "Commander Lyra Voss",
+      "aliases": [
+        "Lyra Voss",
+        "Voss"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 369,
+          "line_end": 377
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "voss",
+          "entity_ids": [
+            "char_commander_lyra_voss",
+            "char_darek_voss",
+            "char_kael_voss"
+          ]
+        }
+      ],
+      "role": "** Executive Officer (XO) of the Judicator Prime",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": " Faction binding corrected (Voss surname false-positive removed)."
+    },
+    "char_cross": {
+      "entity_id": "char_cross",
+      "entity_kind": "character",
+      "name": "Cross",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "marshals_sim_capture",
+          "path": "projects/GUMAS_SIM_2.0/02_DEVELOPMENT/Project_Main/Project_Files_GUMAS2_0/l_2_sim_capture_marshals_ranger_sentinel_thread_v_1_0.md",
+          "line_start": 37,
+          "line_end": 37
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "marshals_sim_capture"
+      ],
+      "conflict_flags": [],
+      "role": "Marshal field agent",
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_darek_voss": {
+      "entity_id": "char_darek_voss",
+      "entity_kind": "character",
+      "name": "Darek Voss",
+      "aliases": [
+        "Voss"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 57,
+          "line_end": 57
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "marshals",
+        "silent_dagger"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "voss",
+          "entity_ids": [
+            "char_commander_lyra_voss",
+            "char_darek_voss",
+            "char_kael_voss"
+          ]
+        }
+      ],
+      "role": "Sentinel\u2011Vanguard; shockwave weapons; rear-guard; KIA.",
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": " Faction binding corrected (Voss surname false-positive removed)."
+    },
+    "char_director_callan_deyrus": {
+      "entity_id": "char_director_callan_deyrus",
+      "entity_kind": "character",
+      "name": "Director Callan Deyrus",
+      "aliases": [
+        "Callan Deyrus",
+        "Deyrus"
+      ],
+      "certainty": "CANON_PROMOTE",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 338,
+          "line_end": 346
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Head of Union Intelligence Bureau (UIB)",
+      "organization_ids": [
+        "org_union_intelligence_bureau"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": "Fully matched in sim.base_state.leaders; all required fields present; no conflicts."
+    },
+    "char_director_varek_norr": {
+      "entity_id": "char_director_varek_norr",
+      "entity_kind": "character",
+      "name": "Director Varek Norr",
+      "aliases": [
+        "Norr",
+        "Varek Norr"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "varek_norr_profile",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Director_Varek_Norr_-_Profile___Capabilities.csv",
+          "line_start": 2,
+          "line_end": 9
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "mission_log"
+      ],
+      "conflict_flags": [],
+      "role": "Director of the Office of Strategic Diplomacy",
+      "organization_ids": [
+        "org_office_of_strategic_diplomacy",
+        "org_galactic_union"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_doctor_nia_veran": {
+      "entity_id": "char_doctor_nia_veran",
+      "entity_kind": "character",
+      "name": "Doctor Nia Veran",
+      "aliases": [
+        "Nia Veran",
+        "Veran"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 396,
+          "line_end": 404
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Chief Medical Officer of the Judicator Prime",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_dr_adrienne_kovas": {
+      "entity_id": "char_dr_adrienne_kovas",
+      "entity_kind": "character",
+      "name": "Dr. Adrienne Kovas",
+      "aliases": [
+        "Adrienne Kovas",
+        "Kovas"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 387,
+          "line_end": 395
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_relation_target",
+          "target_query": "Prime Construct",
+          "matches": [
+            "char_prime_construct",
+            "org_prime_construct_polity"
+          ],
+          "source_ref": {
+            "source_id": "world_bible",
+            "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+            "line_start": 387,
+            "line_end": 395
+          }
+        }
+      ],
+      "role": "** Chief Science Officer (CSO) of the Judicator Prime",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": " Faction binding corrected (Voss surname false-positive removed)."
+    },
+    "char_g_u_s_judicator_prime_supercarrier_class_flagship": {
+      "entity_id": "char_g_u_s_judicator_prime_supercarrier_class_flagship",
+      "entity_kind": "character",
+      "name": "G.U.S. Judicator Prime (Supercarrier-Class Flagship)",
+      "aliases": [
+        "(Supercarrier-Class Flagship)",
+        "Flagship)"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 459,
+          "line_end": 468
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_g_u_s_resolute_dawn": {
+      "entity_id": "char_g_u_s_resolute_dawn",
+      "entity_kind": "character",
+      "name": "G.U.S. Resolute Dawn",
+      "aliases": [
+        "Dawn",
+        "Resolute Dawn"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 480,
+          "line_end": 485
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** High-level diplomatic missions, intelligence coordination",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_g_u_s_valiant_spear": {
+      "entity_id": "char_g_u_s_valiant_spear",
+      "entity_kind": "character",
+      "name": "G.U.S. Valiant Spear",
+      "aliases": [
+        "Spear",
+        "Valiant Spear"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 475,
+          "line_end": 479
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Cutting-edge heavy combat vessel",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_general_kael_durn": {
+      "entity_id": "char_general_kael_durn",
+      "entity_kind": "character",
+      "name": "General Kael Durn",
+      "aliases": [
+        "Durn",
+        "Kael Durn"
+      ],
+      "certainty": "CANON_PROMOTE",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 302,
+          "line_end": 310
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Supreme Military Commander of the Galactic Union Armed Forces",
+      "organization_ids": [
+        "org_galactic_union"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": "Fully matched in sim.base_state.leaders; all required fields present; no conflicts."
+    },
+    "char_grand_strategist_lirian_vos": {
+      "entity_id": "char_grand_strategist_lirian_vos",
+      "entity_kind": "character",
+      "name": "Grand Strategist Lirian Vos",
+      "aliases": [
+        "Lirian Vos",
+        "Vos",
+        "Lirian Vael-Torin",
+        "Lirian Vael Torin"
+      ],
+      "certainty": "CANON_PROMOTE",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 311,
+          "line_end": 319
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Covert Military Advisor to Chancellor Zylox",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": "Canonical full name is Lirian Vael-Torin (sim leader ID: lirian_vael_torin). 'Vos' is WB shorthand \u2014 added as alias."
+    },
+    "char_high_chancellor_renn_valcor": {
+      "entity_id": "char_high_chancellor_renn_valcor",
+      "entity_kind": "character",
+      "name": "High Chancellor Renn Valcor",
+      "aliases": [
+        "Renn Valcor",
+        "Valcor"
+      ],
+      "certainty": "CANON_PROMOTE",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 293,
+          "line_end": 301
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Speaker of the Union Senate",
+      "organization_ids": [
+        "org_union_senate"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": "Fully matched in sim.base_state.leaders; all required fields present; no conflicts."
+    },
+    "char_kade": {
+      "entity_id": "char_kade",
+      "entity_kind": "character",
+      "name": "Kade",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "marshals_sim_capture",
+          "path": "projects/GUMAS_SIM_2.0/02_DEVELOPMENT/Project_Main/Project_Files_GUMAS2_0/l_2_sim_capture_marshals_ranger_sentinel_thread_v_1_0.md",
+          "line_start": 40,
+          "line_end": 40
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "marshals_sim_capture"
+      ],
+      "conflict_flags": [],
+      "role": "Sentinel task force member",
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_kael_voss": {
+      "entity_id": "char_kael_voss",
+      "entity_kind": "character",
+      "name": "Kael Voss",
+      "aliases": [
+        "Voss"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 56,
+          "line_end": 56
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "marshals",
+        "silent_dagger"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "voss",
+          "entity_ids": [
+            "char_commander_lyra_voss",
+            "char_darek_voss",
+            "char_kael_voss"
+          ]
+        }
+      ],
+      "role": "Sentinel\u2011Stalker; comms monitoring; hacking/entry; AI core shutdown support.",
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": " Faction binding corrected (Voss surname false-positive removed)."
+    },
+    "char_lieutenant_arin_tavos": {
+      "entity_id": "char_lieutenant_arin_tavos",
+      "entity_kind": "character",
+      "name": "Lieutenant Arin Tavos",
+      "aliases": [
+        "Arin Tavos",
+        "Tavos"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 414,
+          "line_end": 424
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Tactical Operations & Gunnery Chief",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_lior_serath": {
+      "entity_id": "char_lior_serath",
+      "entity_kind": "character",
+      "name": "Lior Serath",
+      "aliases": [
+        "Serath"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 54,
+          "line_end": 54
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "marshals",
+        "silent_dagger"
+      ],
+      "conflict_flags": [],
+      "role": "Sentinel\u2011Phantom; infiltrator; compromised security grid.",
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_major_elias_radek": {
+      "entity_id": "char_major_elias_radek",
+      "entity_kind": "character",
+      "name": "Major Elias Radek",
+      "aliases": [
+        "Elias Radek",
+        "Radek"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 378,
+          "line_end": 386
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Sentinel-Commander of the Judicator Prime",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_marshal_captain_elias_drayen": {
+      "entity_id": "char_marshal_captain_elias_drayen",
+      "entity_kind": "character",
+      "name": "Marshal-Captain Elias Drayen",
+      "aliases": [
+        "Drayen",
+        "Elias Drayen"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 427,
+          "line_end": 437
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Sentinel Special Operations Commander",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": " Faction binding corrected (Voss surname false-positive removed)."
+    },
+    "char_minister_anaya_ral_seyr": {
+      "entity_id": "char_minister_anaya_ral_seyr",
+      "entity_kind": "character",
+      "name": "Minister Anaya Ral-Seyr",
+      "aliases": [
+        "Anaya Ral-Seyr",
+        "Ral-Seyr"
+      ],
+      "certainty": "CANON_PROMOTE",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 347,
+          "line_end": 357
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Union Minister of Trade & Economy",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "reconciliation_note": "Fully matched in sim.base_state.leaders; all required fields present; no conflicts."
+    },
+    "char_nemesis_prime_ai_warlord_leviathan_dreadnought": {
+      "entity_id": "char_nemesis_prime_ai_warlord_leviathan_dreadnought",
+      "entity_kind": "character",
+      "name": "Nemesis Prime (AI-Warlord Leviathan Dreadnought)",
+      "aliases": [
+        "Dreadnought)",
+        "Leviathan Dreadnought)"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 469,
+          "line_end": 474
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "ai_warlord"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": "** Primary separatist command vessel and symbol of AI resistance",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_omega_veil": {
+      "entity_id": "char_omega_veil",
+      "entity_kind": "character",
+      "name": "Omega-Veil",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "obsidian_dawn_briefing",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Briefing.csv",
+          "line_start": 2,
+          "line_end": 2
+        },
+        {
+          "source_id": "obsidian_dawn_briefing",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Briefing.csv",
+          "line_start": 3,
+          "line_end": 3
+        },
+        {
+          "source_id": "obsidian_dawn_briefing",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Briefing.csv",
+          "line_start": 4,
+          "line_end": 4
+        },
+        {
+          "source_id": "obsidian_dawn_briefing",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Briefing.csv",
+          "line_start": 6,
+          "line_end": 6
+        },
+        {
+          "source_id": "obsidian_dawn_execution",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Execution.csv",
+          "line_start": 2,
+          "line_end": 2
+        },
+        {
+          "source_id": "obsidian_dawn_execution",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Execution.csv",
+          "line_start": 4,
+          "line_end": 4
+        },
+        {
+          "source_id": "obsidian_dawn_execution",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Execution.csv",
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "ai_warlord"
+      ],
+      "tags": [
+        "ai_warlord",
+        "mission_log"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_relation_target",
+          "target_query": "Prime Construct",
+          "matches": [
+            "char_prime_construct",
+            "org_prime_construct_polity"
+          ],
+          "source_ref": {
+            "source_id": "obsidian_dawn_execution",
+            "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Execution.csv",
+            "line_start": 2,
+            "line_end": 2
+          }
+        },
+        {
+          "type": "ambiguous_relation_target",
+          "target_query": "Prime Construct",
+          "matches": [
+            "char_prime_construct",
+            "org_prime_construct_polity"
+          ],
+          "source_ref": {
+            "source_id": "obsidian_dawn_execution",
+            "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Execution.csv",
+            "line_start": 4,
+            "line_end": 4
+          }
+        },
+        {
+          "type": "ambiguous_relation_target",
+          "target_query": "Prime Construct",
+          "matches": [
+            "char_prime_construct",
+            "org_prime_construct_polity"
+          ],
+          "source_ref": {
+            "source_id": "obsidian_dawn_execution",
+            "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Execution.csv",
+            "line_start": 5,
+            "line_end": 5
+          }
+        }
+      ],
+      "role": "Rogue AI warlord intelligence",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_prime_construct": {
+      "entity_id": "char_prime_construct",
+      "entity_kind": "character",
+      "name": "Prime Construct",
+      "aliases": [
+        "Construct"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "obsidian_dawn_briefing",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Briefing.csv",
+          "line_start": 4,
+          "line_end": 4
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "prime_construct"
+      ],
+      "tags": [
+        "mission_log",
+        "prime_construct"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "prime construct",
+          "entity_ids": [
+            "char_prime_construct",
+            "org_prime_construct_polity"
+          ]
+        }
+      ],
+      "role": "AI sovereign intelligence actor",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_roake": {
+      "entity_id": "char_roake",
+      "entity_kind": "character",
+      "name": "Roake",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "marshals_sim_capture",
+          "path": "projects/GUMAS_SIM_2.0/02_DEVELOPMENT/Project_Main/Project_Files_GUMAS2_0/l_2_sim_capture_marshals_ranger_sentinel_thread_v_1_0.md",
+          "line_start": 39,
+          "line_end": 39
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "marshals_sim_capture"
+      ],
+      "conflict_flags": [],
+      "role": "Ranger logistics officer and primary pilot",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_sovereign_nexus": {
+      "entity_id": "char_sovereign_nexus",
+      "entity_kind": "character",
+      "name": "Sovereign Nexus",
+      "aliases": [
+        "Nexus"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "obsidian_dawn_outcome",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Outcome.csv",
+          "line_start": 6,
+          "line_end": 6
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "ai_warlord"
+      ],
+      "tags": [
+        "ai_warlord",
+        "mission_log"
+      ],
+      "conflict_flags": [],
+      "role": "Shadow AI rebellion coordinator",
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_veyna_koris": {
+      "entity_id": "char_veyna_koris",
+      "entity_kind": "character",
+      "name": "Veyna Koris",
+      "aliases": [
+        "Koris"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 55,
+          "line_end": 55
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "marshals",
+        "silent_dagger"
+      ],
+      "conflict_flags": [],
+      "role": "Sentinel\u2011Striker; breach + close-quarters eliminations.",
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "char_vorn": {
+      "entity_id": "char_vorn",
+      "entity_kind": "character",
+      "name": "Vorn",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "marshals_sim_capture",
+          "path": "projects/GUMAS_SIM_2.0/02_DEVELOPMENT/Project_Main/Project_Files_GUMAS2_0/l_2_sim_capture_marshals_ranger_sentinel_thread_v_1_0.md",
+          "line_start": 38,
+          "line_end": 38
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "marshals_sim_capture"
+      ],
+      "conflict_flags": [],
+      "role": "Marshal field agent (female)",
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    }
+  },
+  "locations": {
+    "loc_blackreach_station": {
+      "entity_id": "loc_blackreach_station",
+      "entity_kind": "location",
+      "name": "Blackreach Station",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 50,
+          "line_end": 50
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "mission_site",
+        "silent_dagger"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "space_station",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_contested_frontier_band": {
+      "entity_id": "loc_contested_frontier_band",
+      "entity_kind": "location",
+      "name": "Contested Frontier Band",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 29,
+          "line_end": 29
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_deep_space_listening_posts": {
+      "entity_id": "loc_deep_space_listening_posts",
+      "entity_kind": "location",
+      "name": "Deep-space listening posts",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 60,
+          "line_end": 60
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "distributed",
+        "node / region (TBD)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "node / region (TBD)",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_draskor_9": {
+      "entity_id": "loc_draskor_9",
+      "entity_kind": "location",
+      "name": "Draskor\u20119",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 46,
+          "line_end": 46
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Underbelly + pollution; verify corporate tie / corporate mining world; pollution; underbelly",
+        "world / corporate mining"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / corporate mining",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_dyson_sphere_frontier": {
+      "entity_id": "loc_dyson_sphere_frontier",
+      "entity_kind": "location",
+      "name": "Dyson Sphere Frontier",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_gu_core_01": {
+      "entity_id": "loc_gu_core_01",
+      "entity_kind": "location",
+      "name": "GU-CORE-01",
+      "aliases": [
+        "Galactic Union Administrative Core System"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 33,
+          "line_end": 33
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "Placed system placeholder; name pending ratification. Keep ID stable.",
+        "system (provisional ID)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "system (provisional ID)",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_gu_front_01": {
+      "entity_id": "loc_gu_front_01",
+      "entity_kind": "location",
+      "name": "GU-FRONT-01",
+      "aliases": [
+        "Union Frontier Bastion System"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 36,
+          "line_end": 36
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "Placed system placeholder; name pending ratification. Keep ID stable.",
+        "system (provisional ID)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "system (provisional ID)",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_gu_log_01": {
+      "entity_id": "loc_gu_log_01",
+      "entity_kind": "location",
+      "name": "GU-LOG-01",
+      "aliases": [
+        "Union Industrial & Fleet Hub System"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 34,
+          "line_end": 34
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "Placed system placeholder; name pending ratification. Keep ID stable.",
+        "system (provisional ID)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "system (provisional ID)",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_hollow_expanse": {
+      "entity_id": "loc_hollow_expanse",
+      "entity_kind": "location",
+      "name": "Hollow Expanse",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 39,
+          "line_end": 39
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Placement TBD; shadow logistics + safe zone / lawless / precursor-linked",
+        "region / lawless corridor"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / lawless corridor",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_inner_mid_disk_core_zone": {
+      "entity_id": "loc_inner_mid_disk_core_zone",
+      "entity_kind": "location",
+      "name": "Inner Mid\u2011Disk Core Zone",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 26,
+          "line_end": 26
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_kaelor_s_rift": {
+      "entity_id": "loc_kaelor_s_rift",
+      "entity_kind": "location",
+      "name": "Kaelor's Rift",
+      "aliases": [
+        "Kaelor Rift"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 40,
+          "line_end": 40
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Do not conflate with city\u2011state politics; placement TBD / FTL disruption",
+        "anomaly region"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "anomaly region",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_khalrix_3": {
+      "entity_id": "loc_khalrix_3",
+      "entity_kind": "location",
+      "name": "Khalrix\u20113",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 48,
+          "line_end": 48
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Toxic wasteland; cautionary parable / failed terraforming wasteland",
+        "world / terraforming failure"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / terraforming failure",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_marshal_academy": {
+      "entity_id": "loc_marshal_academy",
+      "entity_kind": "location",
+      "name": "Marshal Academy",
+      "aliases": [
+        "Marshal Academy on the capital planet"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 35,
+          "line_end": 35
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "institution",
+        "marshals"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "academy",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_nebular_hive_complex": {
+      "entity_id": "loc_nebular_hive_complex",
+      "entity_kind": "location",
+      "name": "Nebular Hive Complex",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 31,
+          "line_end": 31
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_prime_ascendancy": {
+      "entity_id": "loc_prime_ascendancy",
+      "entity_kind": "location",
+      "name": "Prime Ascendancy",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 53,
+          "line_end": 53
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "core world referenced in integration context",
+        "node / region (TBD)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "node / region (TBD)",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_rethos_iv": {
+      "entity_id": "loc_rethos_iv",
+      "entity_kind": "location",
+      "name": "Rethos IV",
+      "aliases": [
+        "Rethos 4"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 45,
+          "line_end": 45
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Black district; clarify jurisdiction / semi-independent trade hub; black district",
+        "world / semi\u2011unregulated hub"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / semi\u2011unregulated hub",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_shadow_reef_nebula": {
+      "entity_id": "loc_shadow_reef_nebula",
+      "entity_kind": "location",
+      "name": "Shadow Reef Nebula",
+      "aliases": [
+        "Shadow Reef"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 42,
+          "line_end": 42
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Energy\u2011based lifeforms interfere with ship systems / energy-lifeforms interfere with ships",
+        "nebula / xeno\u2011ecology zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "nebula / xeno\u2011ecology zone",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_silent_bastion": {
+      "entity_id": "loc_silent_bastion",
+      "entity_kind": "location",
+      "name": "Silent Bastion",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 59,
+          "line_end": 59
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "asteroid belt intelligence hub",
+        "node / region (TBD)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "node / region (TBD)",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_the_great_interstice": {
+      "entity_id": "loc_the_great_interstice",
+      "entity_kind": "location",
+      "name": "The Great Interstice",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 32,
+          "line_end": 32
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_torix_7": {
+      "entity_id": "loc_torix_7",
+      "entity_kind": "location",
+      "name": "Torix-7",
+      "aliases": [
+        "Crimson Abyss"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 57,
+          "line_end": 57
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "world / system (needs disambiguation)",
+        "\u2014"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "torix 7",
+          "entity_ids": [
+            "loc_torix_7",
+            "loc_torix_7_crimson_abyss"
+          ]
+        }
+      ],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / system (needs disambiguation)",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_torix_7_crimson_abyss": {
+      "entity_id": "loc_torix_7_crimson_abyss",
+      "entity_kind": "location",
+      "name": "Torix\u20117 (Crimson Abyss)",
+      "aliases": [
+        "Torix 7"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 51,
+          "line_end": 51
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Rapid evolution ecology; hazard tags needed",
+        "world / extreme jungle"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "torix 7",
+          "entity_ids": [
+            "loc_torix_7",
+            "loc_torix_7_crimson_abyss"
+          ]
+        }
+      ],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / extreme jungle",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_union_gradient_frontier": {
+      "entity_id": "loc_union_gradient_frontier",
+      "entity_kind": "location",
+      "name": "Union Gradient Frontier",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 27,
+          "line_end": 27
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_vaelos_iv": {
+      "entity_id": "loc_vaelos_iv",
+      "entity_kind": "location",
+      "name": "Vaelos IV",
+      "aliases": [
+        "Vaelos 4"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 50,
+          "line_end": 50
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Refuge for endangered sentients",
+        "world / refuge"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / refuge",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_veil_nebula": {
+      "entity_id": "loc_veil_nebula",
+      "entity_kind": "location",
+      "name": "Veil Nebula",
+      "aliases": [
+        "The Veil"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 41,
+          "line_end": 41
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Placement TBD / FTL disruption",
+        "nebula / anomaly"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "nebula / anomaly",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_vel_border_01": {
+      "entity_id": "loc_vel_border_01",
+      "entity_kind": "location",
+      "name": "VEL-BORDER-01",
+      "aliases": [
+        "Velar Border World System"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 37,
+          "line_end": 37
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "tags": [
+        "Placed system placeholder; name pending ratification. Keep ID stable.",
+        "system (provisional ID)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "system (provisional ID)",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_vel_core_01": {
+      "entity_id": "loc_vel_core_01",
+      "entity_kind": "location",
+      "name": "VEL-CORE-01",
+      "aliases": [
+        "Velar Core World System"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 38,
+          "line_end": 38
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "tags": [
+        "Placed system placeholder; name pending ratification. Keep ID stable.",
+        "system (provisional ID)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "system (provisional ID)",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_vel_surak": {
+      "entity_id": "loc_vel_surak",
+      "entity_kind": "location",
+      "name": "Vel-Surak",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 44,
+          "line_end": 44
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "tags": [
+        "trade hub / metro world",
+        "\u201cEconomic capital\u201d claim; placement TBD / economic capital"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "trade hub / metro world",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_vel_surak_megacity_infrastructure_gravity_atmosphere_districts": {
+      "entity_id": "loc_vel_surak_megacity_infrastructure_gravity_atmosphere_districts",
+      "entity_kind": "location",
+      "name": "Vel-Surak megacity infrastructure (gravity/atmosphere districts)",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 54,
+          "line_end": 54
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "tags": [
+        "node / region (TBD)",
+        "\u2014"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "node / region (TBD)",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_velar_crescent_post_imperial_fault_line": {
+      "entity_id": "loc_velar_crescent_post_imperial_fault_line",
+      "entity_kind": "location",
+      "name": "Velar Crescent (Post\u2011Imperial Fault Line)",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 28,
+          "line_end": 28
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "tags": [
+        "Macro-structure anchor zone from Source of Truth map.",
+        "region / macro-zone"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "region / macro-zone",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    },
+    "loc_velkaris_v": {
+      "entity_id": "loc_velkaris_v",
+      "entity_kind": "location",
+      "name": "Velkaris V",
+      "aliases": [
+        "Velkaris 5"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 47,
+          "line_end": 47
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Ice \u2192 agriculture; native species protests / terraformed agricultural hub; protests",
+        "world / terraforming success"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / terraforming success",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_viridian_sanctum": {
+      "entity_id": "loc_viridian_sanctum",
+      "entity_kind": "location",
+      "name": "Viridian Sanctum",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 49,
+          "line_end": 49
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Determine jurisdiction / protected biosphere",
+        "world/region preserve"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world/region preserve",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_xelvani_3": {
+      "entity_id": "loc_xelvani_3",
+      "entity_kind": "location",
+      "name": "Xelvani-3",
+      "aliases": [
+        "Silent Plains"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 58,
+          "line_end": 58
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "world / system (needs disambiguation)",
+        "\u2014"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "xelvani 3",
+          "entity_ids": [
+            "loc_xelvani_3",
+            "loc_xelvani_3_silent_plains"
+          ]
+        }
+      ],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / system (needs disambiguation)",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_xelvani_3_silent_plains": {
+      "entity_id": "loc_xelvani_3_silent_plains",
+      "entity_kind": "location",
+      "name": "Xelvani\u20113 (Silent Plains)",
+      "aliases": [
+        "Xelvani 3"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 52,
+          "line_end": 52
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "No animal life; organic structures still grow",
+        "world / anomalous ecology"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "xelvani 3",
+          "entity_ids": [
+            "loc_xelvani_3",
+            "loc_xelvani_3_silent_plains"
+          ]
+        }
+      ],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "world / anomalous ecology",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_xyphos_precursor_research_center": {
+      "entity_id": "loc_xyphos_precursor_research_center",
+      "entity_kind": "location",
+      "name": "Xyphos Precursor Research Center",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 56,
+          "line_end": 56
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "institution implies site access nearby/elsewhere",
+        "site / installation"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "site / installation",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_xyphos_prime_ruins": {
+      "entity_id": "loc_xyphos_prime_ruins",
+      "entity_kind": "location",
+      "name": "Xyphos Prime ruins",
+      "aliases": [
+        "Xyphos Ruins",
+        "Xyphos ruins"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 43,
+          "line_end": 43
+        },
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 55,
+          "line_end": 55
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "Confirm whether \u201cPrime\u201d is planet vs system / precursor-linked; staging claim",
+        "precursor site / restricted",
+        "protected precursor site",
+        "site / installation"
+      ],
+      "conflict_flags": [
+        {
+          "type": "field_conflict",
+          "field": "location_type",
+          "existing": "precursor site / restricted",
+          "incoming": "site / installation",
+          "source_ref": {
+            "source_id": "location_authority_table",
+            "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+            "line_start": 55,
+            "line_end": 55
+          }
+        }
+      ],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "precursor site / restricted",
+      "region_id": null,
+      "canonical_position_status": "staging"
+    },
+    "loc_zy_trade_01": {
+      "entity_id": "loc_zy_trade_01",
+      "entity_kind": "location",
+      "name": "ZY-TRADE-01",
+      "aliases": [
+        "Zyphari Primary Trade Nexus System"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "location_authority_table",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_MAP__LOCATION_AUTHORITY_TABLE__v0.1__2026-02-08__BAY02_0809.md",
+          "line_start": 35,
+          "line_end": 35
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "zyphari_compact"
+      ],
+      "tags": [
+        "Placed system placeholder; name pending ratification. Keep ID stable.",
+        "system (provisional ID)"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": null,
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": "system (provisional ID)",
+      "region_id": null,
+      "canonical_position_status": "canonical"
+    }
+  },
+  "organizations": {
+    "org_aegis_cybernetics": {
+      "entity_id": "org_aegis_cybernetics",
+      "entity_kind": "organization",
+      "name": "Aegis Cybernetics",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "obsidian_dawn_briefing",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Briefing.csv",
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "mission_log"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "industrial",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "org_armada_nova_systems": {
+      "entity_id": "org_armada_nova_systems",
+      "entity_kind": "organization",
+      "name": "Armada Nova Systems",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 39,
+          "line_end": 39
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "sentinel_tech"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "industrial",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "org_galactic_union": {
+      "entity_id": "org_galactic_union",
+      "entity_kind": "organization",
+      "name": "Galactic Union",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 284,
+          "line_end": 292
+        },
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 302,
+          "line_end": 310
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "polity",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "org_interceptor_squads": {
+      "entity_id": "org_interceptor_squads",
+      "entity_kind": "organization",
+      "name": "Interceptor Squads",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 126,
+          "line_end": 126
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "marshal_subunit"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "law_enforcement",
+      "jurisdiction": null,
+      "parent_org_id": "org_union_marshals",
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "org_office_of_strategic_diplomacy": {
+      "entity_id": "org_office_of_strategic_diplomacy",
+      "entity_kind": "organization",
+      "name": "Office of Strategic Diplomacy",
+      "aliases": [
+        "OSD"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "varek_norr_profile",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Director_Varek_Norr_-_Profile___Capabilities.csv",
+          "line_start": 2,
+          "line_end": 9
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "mission_log"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "diplomatic",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "org_prime_construct_polity": {
+      "entity_id": "org_prime_construct_polity",
+      "entity_kind": "organization",
+      "name": "Prime Construct Polity",
+      "aliases": [
+        "Prime Construct"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 223,
+          "line_end": 223
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "prime_construct"
+      ],
+      "tags": [
+        "recognized_statehood",
+        "world_bible"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "prime construct",
+          "entity_ids": [
+            "char_prime_construct",
+            "org_prime_construct_polity"
+          ]
+        }
+      ],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "ai_polity",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "org_tactical_enforcement_officers": {
+      "entity_id": "org_tactical_enforcement_officers",
+      "entity_kind": "organization",
+      "name": "Tactical Enforcement Officers",
+      "aliases": [
+        "TEOs"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 125,
+          "line_end": 125
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "marshal_subunit"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "law_enforcement",
+      "jurisdiction": null,
+      "parent_org_id": "org_union_marshals",
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "org_the_black_hand": {
+      "entity_id": "org_the_black_hand",
+      "entity_kind": "organization",
+      "name": "The Black Hand",
+      "aliases": [
+        "Covert Division"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 127,
+          "line_end": 127
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "covert",
+        "marshal_subunit"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "intelligence",
+      "jurisdiction": null,
+      "parent_org_id": "org_union_marshals",
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "org_union_intelligence_bureau": {
+      "entity_id": "org_union_intelligence_bureau",
+      "entity_kind": "organization",
+      "name": "Union Intelligence Bureau",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 338,
+          "line_end": 346
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "intelligence",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "org_union_marshals": {
+      "entity_id": "org_union_marshals",
+      "entity_kind": "organization",
+      "name": "Union Marshals",
+      "aliases": [
+        "Galactic Marshals"
+      ],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 320,
+          "line_end": 328
+        },
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 3,
+          "line_end": 3
+        },
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 25,
+          "line_end": 25
+        },
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 125,
+          "line_end": 125
+        },
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 126,
+          "line_end": 126
+        },
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 127,
+          "line_end": 127
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "ledger",
+        "marshals",
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "law_enforcement",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "org_union_naval_forces": {
+      "entity_id": "org_union_naval_forces",
+      "entity_kind": "organization",
+      "name": "Union Naval Forces",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 329,
+          "line_end": 337
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "military",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    },
+    "org_union_senate": {
+      "entity_id": "org_union_senate",
+      "entity_kind": "organization",
+      "name": "Union Senate",
+      "aliases": [],
+      "certainty": "STAGING",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 293,
+          "line_end": 301
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "legislative",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null
+    }
+  }
+}
