@@ -13,6 +13,10 @@ Perplexity project space.
 - `ORION__NAV__PERPLEXITY_SPACE_FRONT_DOOR__v2.0__2026-04-08.md` — navigation
   front-door spec from the same authoring pass (routing surface for the
   packets above).
+- `ORION__POLICY__CANON_PROTOCOL__v2.0__2026-04-08.md` — the Canon Protocol
+  v2.0 policy packet from the same authoring pass. Added 2026-11-28 from the
+  owner's local `intake/`, where it was the only one of the four not already
+  in this directory (see `../../../../reports/RECONCILIATION_REPORT__2026-11-28.md`).
 
 These packets postdate the Operational Library v2.2 (2026-02-08) and source
 from CloudBank `simulation/` surfaces. For promotion, reconcile against

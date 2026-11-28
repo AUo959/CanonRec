@@ -942,3 +942,10 @@
 - **Reproduction:** re-running `reconciliation_advisor.py` on the same entity and the same findings, varying only `origin_is_simulation`: `False` → `provenance_strength 0.80`, recommends `CANON_PROMOTE`; `True` → `provenance_strength 0.48`, recommends **`STAGING`**, with `CANON_PROMOTE` now Δ=0.96 behind. The entity originates in an ACE simulation world — Tertiary Canon under Canon Protocol §5 — so the flag should have been set.
 - **Resolution:** PENDING — owner decides. Either downgrade the candidate to `STAGING` to match its evidence, or record the approval that `CANON_PROMOTE` asserts. **Nothing was promoted, published, or written into `canon/` by this pass**; publication remains with the ACE delegated-publication path.
 - **Deliberately NOT asserted:** that the ACE review path is systematically mis-scoring simulation-origin entities. One packet was examined. Whether the flag defaults wrongly or was overridden for this run is undetermined, and is filed as an action item rather than a finding.
+
+## Drift Entry — 2026-11-28 (ORD drone fleet: two drones recast as data-pipeline roles)
+- **Source:** `staging/recovered_local_only__2026-11-28/apple_notes_recovery__2026-03-16/L1/ord_drone_fleet_v1.0.py` (formalized 2026-03-16 from a 2025-11-26 Apple Note)
+- **Type:** role drift
+- **Entities affected:** ORD-3 Shadowfax, ORD-4 Wisp (L1 station drones)
+- **Description:** Canon (`canon/L1/station/reference_sources/ORION_STATION_CREW_MANIFEST.md` §12) gives ORD-3 Shadowfax as Ethics Monitoring and ORD-4 Wisp as Communications. The recovered module implements the fleet as a request pipeline, with Shadowfax doing "response inspection & quarantine" and Wisp doing "secure transport". ORD-1 Gamma Swarm and ORD-2 Delta Scout remain compatible with canon.
+- **Resolution:** RESOLVED — defer to canon. The module stays in staging as an implementation sketch and is not promotable while it carries these roles. See `reports/RECONCILIATION_REPORT__2026-11-28.md` §2.
