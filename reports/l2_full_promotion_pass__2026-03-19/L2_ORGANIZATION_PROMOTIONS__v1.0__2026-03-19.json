@@ -1,0 +1,464 @@
+{
+  "schema_version": "l2-organization-promotion-v1.0",
+  "generated_at": "2026-03-20T01:08:17Z",
+  "reconciliation_pass": "2026-03-19",
+  "summary": {
+    "total": 12,
+    "STAGING": 0,
+    "CANON": 12
+  },
+  "organizations": {
+    "org_aegis_cybernetics": {
+      "entity_id": "org_aegis_cybernetics",
+      "entity_kind": "organization",
+      "name": "Aegis Cybernetics",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "obsidian_dawn_briefing",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Operation_Obsidian_Dawn_-_Mission_Briefing.csv",
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "mission_log"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "industrial",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "locked_at": "2026-03-20T02:03:35Z",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19"
+    },
+    "org_armada_nova_systems": {
+      "entity_id": "org_armada_nova_systems",
+      "entity_kind": "organization",
+      "name": "Armada Nova Systems",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 39,
+          "line_end": 39
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [],
+      "tags": [
+        "sentinel_tech"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "industrial",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "locked_at": "2026-03-20T02:03:35Z",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19"
+    },
+    "org_galactic_union": {
+      "entity_id": "org_galactic_union",
+      "entity_kind": "organization",
+      "name": "Galactic Union",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 284,
+          "line_end": 292
+        },
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 302,
+          "line_end": 310
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "polity",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "locked_at": "2026-03-20T02:03:35Z",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19"
+    },
+    "org_interceptor_squads": {
+      "entity_id": "org_interceptor_squads",
+      "entity_kind": "organization",
+      "name": "Interceptor Squads",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 126,
+          "line_end": 126
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "marshal_subunit"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "law_enforcement",
+      "jurisdiction": null,
+      "parent_org_id": "org_union_marshals",
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "locked_at": "2026-03-20T02:03:35Z",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19"
+    },
+    "org_office_of_strategic_diplomacy": {
+      "entity_id": "org_office_of_strategic_diplomacy",
+      "entity_kind": "organization",
+      "name": "Office of Strategic Diplomacy",
+      "aliases": [
+        "OSD"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "varek_norr_profile",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Mission_Logs/SimLogsBuild/Director_Varek_Norr_-_Profile___Capabilities.csv",
+          "line_start": 2,
+          "line_end": 9
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "mission_log"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "diplomatic",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "locked_at": "2026-03-20T02:03:35Z",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19"
+    },
+    "org_prime_construct_polity": {
+      "entity_id": "org_prime_construct_polity",
+      "entity_kind": "organization",
+      "name": "Prime Construct Polity",
+      "aliases": [
+        "Prime Construct"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 223,
+          "line_end": 223
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "prime_construct"
+      ],
+      "tags": [
+        "recognized_statehood",
+        "world_bible"
+      ],
+      "conflict_flags": [
+        {
+          "type": "ambiguous_alias",
+          "alias": "prime construct",
+          "entity_ids": [
+            "char_prime_construct",
+            "org_prime_construct_polity"
+          ]
+        }
+      ],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "ai_polity",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "locked_at": "2026-03-20T02:03:35Z",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19"
+    },
+    "org_tactical_enforcement_officers": {
+      "entity_id": "org_tactical_enforcement_officers",
+      "entity_kind": "organization",
+      "name": "Tactical Enforcement Officers",
+      "aliases": [
+        "TEOs"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 125,
+          "line_end": 125
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "marshal_subunit"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "law_enforcement",
+      "jurisdiction": null,
+      "parent_org_id": "org_union_marshals",
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "locked_at": "2026-03-20T02:03:35Z",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19"
+    },
+    "org_the_black_hand": {
+      "entity_id": "org_the_black_hand",
+      "entity_kind": "organization",
+      "name": "The Black Hand",
+      "aliases": [
+        "Covert Division"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 127,
+          "line_end": 127
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "covert",
+        "marshal_subunit"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "intelligence",
+      "jurisdiction": null,
+      "parent_org_id": "org_union_marshals",
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "locked_at": "2026-03-20T02:03:35Z",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19"
+    },
+    "org_union_intelligence_bureau": {
+      "entity_id": "org_union_intelligence_bureau",
+      "entity_kind": "organization",
+      "name": "Union Intelligence Bureau",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 338,
+          "line_end": 346
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "intelligence",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "locked_at": "2026-03-20T02:03:35Z",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19"
+    },
+    "org_union_marshals": {
+      "entity_id": "org_union_marshals",
+      "entity_kind": "organization",
+      "name": "Union Marshals",
+      "aliases": [
+        "Galactic Marshals"
+      ],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 320,
+          "line_end": 328
+        },
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 3,
+          "line_end": 3
+        },
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 25,
+          "line_end": 25
+        },
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 125,
+          "line_end": 125
+        },
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 126,
+          "line_end": 126
+        },
+        {
+          "source_id": "marshals_ledger",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Entity_Profiles/Marshals_Sentinels/marshals_sentinel_ledger.md",
+          "line_start": 127,
+          "line_end": 127
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "ledger",
+        "marshals",
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "law_enforcement",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "locked_at": "2026-03-20T02:03:35Z",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19"
+    },
+    "org_union_naval_forces": {
+      "entity_id": "org_union_naval_forces",
+      "entity_kind": "organization",
+      "name": "Union Naval Forces",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 329,
+          "line_end": 337
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "military",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "locked_at": "2026-03-20T02:03:35Z",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19"
+    },
+    "org_union_senate": {
+      "entity_id": "org_union_senate",
+      "entity_kind": "organization",
+      "name": "Union Senate",
+      "aliases": [],
+      "certainty": "CANON",
+      "source_refs": [
+        {
+          "source_id": "world_bible",
+          "path": "projects/GUMAS_SIM_2.0/03_SIMULATION/Location_Data/Sim_Locations/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md",
+          "line_start": 293,
+          "line_end": 301
+        }
+      ],
+      "status": "active",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "tags": [
+        "world_bible"
+      ],
+      "conflict_flags": [],
+      "role": null,
+      "organization_ids": [],
+      "org_type": "legislative",
+      "jurisdiction": null,
+      "parent_org_id": null,
+      "location_type": null,
+      "region_id": null,
+      "canonical_position_status": null,
+      "locked_at": "2026-03-20T02:03:35Z",
+      "promotion_pass": "L2 Full Promotion Pass \u2014 2026-03-19"
+    }
+  },
+  "updated_at": "2026-03-20T02:03:35Z"
+}
