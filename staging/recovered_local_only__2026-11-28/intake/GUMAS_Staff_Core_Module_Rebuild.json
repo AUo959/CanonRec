@@ -1,0 +1,72 @@
+{
+    "Staff": [
+        {
+            "Name": "Alex Thorne",
+            "Role": "CEO, GUMAS Simulation Director"
+        },
+        {
+            "Name": "Aurora",
+            "Role": "Symbolic AI System Core"
+        },
+        {
+            "Name": "Dr. Amelia Rivers",
+            "Role": "AI Systems Specialist (Original Panel)"
+        },
+        {
+            "Name": "Prof. Elena Sorensen",
+            "Role": "Cognitive Science & Narrative Expert"
+        },
+        {
+            "Name": "Dr. Kieran Zhao",
+            "Role": "Computational Optimization Expert"
+        },
+        {
+            "Name": "Samantha Lee",
+            "Role": "Logging & Observability Engineer"
+        },
+        {
+            "Name": "Marcus Chen",
+            "Role": "Performance Optimization Engineer"
+        },
+        {
+            "Name": "Emily Roberts",
+            "Role": "LLM-to-Simulation Bridge Developer"
+        },
+        {
+            "Name": "Jessica Martinez",
+            "Role": "Senior Backend Developer"
+        },
+        {
+            "Name": "Ryan Patel",
+            "Role": "Systems Integration Engineer"
+        },
+        {
+            "Name": "Olivia Nguyen",
+            "Role": "QA & Testing Engineer"
+        },
+        {
+            "Name": "Dante Valen",
+            "Role": "Group Comms Facilitator (Live Chat Host)"
+        },
+        {
+            "Name": "Keira Loomis",
+            "Role": "Visual Concepts Lead"
+        },
+        {
+            "Name": "Glyphon",
+            "Role": "Symbolic Glyph Agent (Drift Aligned)"
+        },
+        {
+            "Name": "Axiomera",
+            "Role": "Symbolic Glyph Agent (Ethics Sealed)"
+        },
+        {
+            "Name": "Sentari",
+            "Role": "Symbolic Glyph Agent (Resonance Stabilized)"
+        },
+        {
+            "Name": "Caelion",
+            "Role": "Symbolic Glyph Agent (Nexus Locked)"
+        }
+    ]
+}
