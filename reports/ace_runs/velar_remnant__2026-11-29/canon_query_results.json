@@ -1,0 +1,250 @@
+[
+  {
+    "id": "clm001_talvaren_org_ids",
+    "step": "step2",
+    "ok": true,
+    "status": "RETRIEVED_CANON",
+    "error": null,
+    "code": null,
+    "answer": "ACE retrieved one unambiguous committed canonical value for character.organization_ids from 1 supporting claim(s); no repository mutation occurred.",
+    "determination_id": "ace.determination.canon.ca7453ffbc7ab8fa61c9",
+    "value": [
+      []
+    ],
+    "blockers": [],
+    "conflicts": [],
+    "materialization": "not_required",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step2/clm001_talvaren_org_ids/determination_receipt.json"
+  },
+  {
+    "id": "clm001_loyalists_leadership",
+    "step": "step2",
+    "ok": true,
+    "status": "RETRIEVED_CANON",
+    "error": null,
+    "code": null,
+    "answer": "ACE retrieved one unambiguous committed canonical value for organization.leadership_status from 1 supporting claim(s); no repository mutation occurred.",
+    "determination_id": "ace.determination.canon.03e5d466ec06117e4554",
+    "value": [
+      "UNCONFIRMED linkage \u2014 the prose gives a surname only. Recorded as a claim, NOT written into a leadership_id field, because a surname is not identity evidence (cf. the Voss-Aurai / Lyra Voss mismatch)."
+    ],
+    "blockers": [],
+    "conflicts": [],
+    "materialization": "not_required",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step2/clm001_loyalists_leadership/determination_receipt.json"
+  },
+  {
+    "id": "clm010_tyren_org_ids",
+    "step": "step2",
+    "ok": true,
+    "status": "RETRIEVED_CANON",
+    "error": null,
+    "code": null,
+    "answer": "ACE retrieved one unambiguous committed canonical value for character.organization_ids from 1 supporting claim(s); no repository mutation occurred.",
+    "determination_id": "ace.determination.canon.11ab3fd0bcd4e7e34891",
+    "value": [
+      []
+    ],
+    "blockers": [],
+    "conflicts": [],
+    "materialization": "not_required",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step2/clm010_tyren_org_ids/determination_receipt.json"
+  },
+  {
+    "id": "a1_judicator_class_complement_fieldcert",
+    "step": "step3",
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "answer": "ACE found no authoritative committed claim for the requested field in the scoped evidence set.",
+    "determination_id": "ace.determination.canon.6e7cd97d1f9d5e171540",
+    "value": [
+      null
+    ],
+    "blockers": [
+      [
+        "semantic_coverage_incomplete",
+        "Route the unresolved field into the appropriate ACE completion/generation capability; do not invent a retrieved answer."
+      ]
+    ],
+    "conflicts": [],
+    "materialization": "blocked",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step3/a1_judicator_class_complement_fieldcert/determination_receipt.json"
+  },
+  {
+    "id": "a2_judicator_prime_crew",
+    "step": "step3",
+    "ok": true,
+    "status": "RETRIEVED_CANON",
+    "error": null,
+    "code": null,
+    "answer": "ACE retrieved one unambiguous committed canonical value for ship.crew_complement from 1 supporting claim(s); no repository mutation occurred.",
+    "determination_id": "ace.determination.canon.63bb0d5e603d8f075eff",
+    "value": [
+      12000
+    ],
+    "blockers": [],
+    "conflicts": [],
+    "materialization": "not_required",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step3/a2_judicator_prime_crew/determination_receipt.json"
+  },
+  {
+    "id": "a3_judicator_class_complement_recordcert",
+    "step": "step3",
+    "ok": true,
+    "status": "RETRIEVED_CANON",
+    "error": null,
+    "code": null,
+    "answer": "ACE retrieved one unambiguous committed canonical value for ship.crew_complement from 1 supporting claim(s); no repository mutation occurred.",
+    "determination_id": "ace.determination.canon.a181197dce8ce2b99559",
+    "value": [
+      2500
+    ],
+    "blockers": [],
+    "conflicts": [],
+    "materialization": "not_required",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step3/a3_judicator_class_complement_recordcert/determination_receipt.json"
+  },
+  {
+    "id": "b1_warspite_class",
+    "step": "step3",
+    "ok": true,
+    "status": "RETRIEVED_CANON",
+    "error": null,
+    "code": null,
+    "answer": "ACE retrieved one unambiguous committed canonical value for ship.class_id from 1 supporting claim(s); no repository mutation occurred.",
+    "determination_id": "ace.determination.canon.bb3d9e9ebad1c3507a65",
+    "value": [
+      null
+    ],
+    "blockers": [],
+    "conflicts": [],
+    "materialization": "not_required",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step3/b1_warspite_class/determination_receipt.json"
+  },
+  {
+    "id": "b2_indomitable_class",
+    "step": "step3",
+    "ok": true,
+    "status": "RETRIEVED_CANON",
+    "error": null,
+    "code": null,
+    "answer": "ACE retrieved one unambiguous committed canonical value for ship.class_id from 1 supporting claim(s); no repository mutation occurred.",
+    "determination_id": "ace.determination.canon.caec2735eb38d435bdf0",
+    "value": [
+      null
+    ],
+    "blockers": [],
+    "conflicts": [],
+    "materialization": "not_required",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step3/b2_indomitable_class/determination_receipt.json"
+  },
+  {
+    "id": "b3_reliant_class",
+    "step": "step3",
+    "ok": true,
+    "status": "RETRIEVED_CANON",
+    "error": null,
+    "code": null,
+    "answer": "ACE retrieved one unambiguous committed canonical value for ship.class_id from 1 supporting claim(s); no repository mutation occurred.",
+    "determination_id": "ace.determination.canon.30e34e61613077bd7e1a",
+    "value": [
+      null
+    ],
+    "blockers": [],
+    "conflicts": [],
+    "materialization": "not_required",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step3/b3_reliant_class/determination_receipt.json"
+  },
+  {
+    "id": "b4_three_vessels_class_entity",
+    "step": "step3",
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "answer": "ACE found no authoritative committed claim for the requested field in the scoped evidence set.",
+    "determination_id": "ace.determination.canon.fc7422f2478026c17729",
+    "value": [
+      null
+    ],
+    "blockers": [
+      [
+        "semantic_coverage_incomplete",
+        "Route the unresolved field into the appropriate ACE completion/generation capability; do not invent a retrieved answer."
+      ]
+    ],
+    "conflicts": [],
+    "materialization": "blocked",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step3/b4_three_vessels_class_entity/determination_receipt.json"
+  },
+  {
+    "id": "c1_umbra_stalker_complement",
+    "step": "step3",
+    "ok": true,
+    "status": "RETRIEVED_CANON",
+    "error": null,
+    "code": null,
+    "answer": "ACE retrieved one unambiguous committed canonical value for ship.crew_complement from 1 supporting claim(s); no repository mutation occurred.",
+    "determination_id": "ace.determination.canon.fc9e45ceda23448b66d7",
+    "value": [
+      450
+    ],
+    "blockers": [],
+    "conflicts": [],
+    "materialization": "not_required",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step3/c1_umbra_stalker_complement/determination_receipt.json"
+  },
+  {
+    "id": "c2_sentinel_class_complement",
+    "step": "step3",
+    "ok": true,
+    "status": "RETRIEVED_CANON",
+    "error": null,
+    "code": null,
+    "answer": "ACE retrieved one unambiguous committed canonical value for ship.crew_complement from 1 supporting claim(s); no repository mutation occurred.",
+    "determination_id": "ace.determination.canon.e6ad22ee54887486c5b4",
+    "value": [
+      450
+    ],
+    "blockers": [],
+    "conflicts": [],
+    "materialization": "not_required",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step3/c2_sentinel_class_complement/determination_receipt.json"
+  },
+  {
+    "id": "c3_sentinel_recovered_profile_crew",
+    "step": "step3",
+    "ok": true,
+    "status": "RETRIEVED_CANON",
+    "error": null,
+    "code": null,
+    "answer": "ACE retrieved one unambiguous committed canonical value for ship.crew_complement from 1 supporting claim(s); no repository mutation occurred.",
+    "determination_id": "ace.determination.canon.8d2d367aeef5d36ca313",
+    "value": [
+      "40 specialized operatives"
+    ],
+    "blockers": [],
+    "conflicts": [],
+    "materialization": "not_required",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step3/c3_sentinel_recovered_profile_crew/determination_receipt.json"
+  },
+  {
+    "id": "c4_umbra_stalker_vs_class_role",
+    "step": "step3",
+    "ok": true,
+    "status": "RETRIEVED_CANON",
+    "error": null,
+    "code": null,
+    "answer": "ACE retrieved one unambiguous committed canonical value for ship.role from 1 supporting claim(s); no repository mutation occurred.",
+    "determination_id": "ace.determination.canon.d19f326b1eced60c1e6c",
+    "value": [
+      "Covert operations, rapid Sentinel deployment, counterinsurgency"
+    ],
+    "blockers": [],
+    "conflicts": [],
+    "materialization": "not_required",
+    "receipt": "~/dev/aurora-ace-reviews/velar-remnant-20261129/step3/c4_umbra_stalker_vs_class_role/determination_receipt.json"
+  }
+]
