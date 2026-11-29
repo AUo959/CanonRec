@@ -1,0 +1,206 @@
+{
+  "schema": "aurora://canonrec/claim_ledger/v0.1",
+  "pass": "Velar Remnant Reconciliation — 2026-11-29",
+  "claims": [
+    {
+      "claim_id": "CLM-VELAR-REM-001",
+      "entity_id": "org_imperial_loyalists",
+      "claim_type": "relationship",
+      "value": "Leader: Lord Marshal Virex Tal'Varen (char_virex_talvaren). The Fracture-War outcome lists the faction as 'Imperial Loyalists: Centralized under Tal'Varen', and the same message names him in full ('Lord Marshal Virex Tal'Varen controls a militarized core territory under the pretense of \"interim restoration\"').",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0\", 2025-03-23: \"Velar Imperium: Historical Overview\" and Tal'Varen profile)",
+      "conflicts_with": null,
+      "notes": "Closes the UNCONFIRMED leadership linkage on org_imperial_loyalists.stance.leadership. That linkage was held because the prose gave a surname only; this source gives the full name and office in the same passage, which is the identity evidence the hold asked for."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-002",
+      "entity_id": "org_imperial_loyalists",
+      "claim_type": "attribute",
+      "value": "Base: older core-world houses, the legacy officer corps, and the security services. Strengths: institutional memory, symbols and ritual legitimacy, loyal fleets. Weaknesses: seen as fossils by frontier populations; infighting between houses.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"V0 GUMAS Specs\", 2026-01-27: \"Velar Dossier (Staging Packet)\", §C faction map \"Staging, but usable\", §F economy, §G military doctrine)",
+      "conflicts_with": null,
+      "notes": "Consistent with canon: High Houses command legacy fleets (polity_velar_imperium.social_structure); Tal'Varen cultivates internal divisions (virex_talvaren capsule)."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-003",
+      "entity_id": "org_imperial_loyalists",
+      "claim_type": "attribute",
+      "value": "Typical behaviours: purges framed as 'anti-corruption'; 'emergency restoration' rhetoric in crises; covert control preferred over open democracy.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"V0 GUMAS Specs\", 2026-01-27: \"Velar Dossier (Staging Packet)\", §C faction map \"Staging, but usable\", §F economy, §G military doctrine)",
+      "conflicts_with": null,
+      "notes": "Corroborated in-world by Syrix's purge of governors 'under the pretext of security breaches' and Tal'Varen's 'interim restoration'."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-004",
+      "entity_id": "org_imperial_loyalists",
+      "claim_type": "attribute",
+      "value": "Post-fracture military doctrine: fleet concentration and decapitation strikes.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"V0 GUMAS Specs\", 2026-01-27: \"Velar Dossier (Staging Packet)\", §C faction map \"Staging, but usable\", §F economy, §G military doctrine)",
+      "conflicts_with": null,
+      "notes": "Source labels this tier '(STAGING)' and the imperial-era tier '(KNOWN/CONSISTENT)'. No conflict. Battle-sim relevance: decapitation = attack on the enemy command node, the mechanism by which both canon fleet battles were decided."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-005",
+      "entity_id": "org_imperial_loyalists",
+      "claim_type": "attribute",
+      "value": "Tech posture: Imperial Loyalists embrace legacy military technology, while reformists partner with AI-driven systems.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0\", 2025-03-23: \"Velar Imperium: Historical Overview\" and Tal'Varen profile)",
+      "conflicts_with": null,
+      "notes": "Matches the reactivated 'ancient Velar fleets' (char_sira_velkonn, loc_nyros_expanse) and the 'legacy infrastructure' of the Crescent."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-006",
+      "entity_id": "org_imperial_loyalists",
+      "claim_type": "attribute",
+      "value": "Ground and internal-security arm: the Wardens under High Warden Kryss Varnai (planetary occupation forces, Deterrence Battalions); intelligence arm: the Imperial Intelligence Cohort under Mistress Daela Syrix.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0\", 2025-03-23: \"Velar Imperium: Historical Overview\" and Tal'Varen profile)",
+      "conflicts_with": null,
+      "notes": "See staging entities char_kryss_varnai, char_daela_syrix."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-007",
+      "entity_id": "org_outer_colony_warlords",
+      "claim_type": "attribute",
+      "value": "Base: resource planets, fortress-moons, abandoned shipyards, ex-legion enclaves. Strengths: ruthless pragmatism, local knowledge, irregular warfare. Weaknesses: fragmented; dependent on smuggling and mercenary deals.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"V0 GUMAS Specs\", 2026-01-27: \"Velar Dossier (Staging Packet)\", §C faction map \"Staging, but usable\", §F economy, §G military doctrine)",
+      "conflicts_with": null,
+      "notes": "Consistent with loc_velar_outer_colony_nodes and the Outer Creed ('loyalty is transactional')."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-008",
+      "entity_id": "org_outer_colony_warlords",
+      "claim_type": "attribute",
+      "value": "Typical behaviours: privatized navies; 'protection' rackets and forced labour; shifting alliances with pirates, rogue AI and corporate smugglers. Post-fracture military doctrine: raiding, ambush, hostage economies.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"V0 GUMAS Specs\", 2026-01-27: \"Velar Dossier (Staging Packet)\", §C faction map \"Staging, but usable\", §F economy, §G military doctrine)",
+      "conflicts_with": null,
+      "notes": "Matches polity_outer_colonies (insurrection-driven, contracted defence) and the canon 'Separatists and Warlords continue low-intensity skirmishes in the outer systems'."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-009",
+      "entity_id": "org_outer_colony_warlords",
+      "claim_type": "attribute",
+      "value": "Command culture: survival skill over noble lineage; tactical improvisation over formal doctrine; reputation through action, not titles. Leaders rise by seizing fragmented fleets and uniting rogue factions.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"GUMAS - Core Module Buildout\": Thalen Rynn encoding note, Kael'Vakar cultural premise)",
+      "conflicts_with": null,
+      "notes": "Same cultural premise that canon already cites for char_theryn_kaelvakar.rule_model; this claim records the doctrine half that the earlier pass left out."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-010",
+      "entity_id": "char_jaxx_tyren",
+      "claim_type": "relationship",
+      "value": "organization_ids += org_outer_colony_warlords: Jaxx Tyren is the Outer Colony Warlords' leading figure.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (Sira Velkonn profile and \"Foundations of the Velar Imperium\", 2025-03-23); \"Foundations\" political-spectrum table lists \"Outer Colony Warlords — Jaxx Tyren\"",
+      "conflicts_with": null,
+      "notes": "Inferred from canon and source together: his recorded role ('Warlord of the Outer Colonies'), his Ty- lineage prefix ('outworld colonials, often warlord-led'), his base ('Outer Colony militarists who reject imperial rule') and the table row. The table's 'candidate' marker is out-of-world sim status and was not promoted. Tyren keeps faction_bindings [outer_colonies]: a Velari-lineage warlord who operates inside the frontier bloc, which is what polity_outer_colonies already says ('Outer Colony Warlords hold local power'). He is the canon Velar separatist: he rejects imperial rule."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-011",
+      "entity_id": "org_republican_reformists",
+      "claim_type": "attribute",
+      "value": "Base: urban professional class, educators, some merchant blocs, parts of the younger officer corps. Military posture: defensive modernization and joint operations with the Union, i.e. planetary defence rather than an expeditionary fleet. Typical behaviours: trade concessions for reconstruction aid; truth-and-reconciliation pushes; professionalized policing under Union oversight.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"V0 GUMAS Specs\", 2026-01-27: \"Velar Dossier (Staging Packet)\", §C faction map \"Staging, but usable\", §F economy, §G military doctrine)",
+      "conflicts_with": null,
+      "notes": "Matches owner framing (2026-11-29): Reformists hold planetary defence only."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-012",
+      "entity_id": "polity_velar_imperium",
+      "claim_type": "attribute",
+      "value": "Imperial-era doctrine: siegecraft, long campaigns, occupation logistics; psychological warfare and prestige victories ('symbols are strategic terrain'). Military identity often outranks civic identity; officers trained as administrators; coup risk is constant and loyalty is managed through rivalry.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"V0 GUMAS Specs\", 2026-01-27: \"Velar Dossier (Staging Packet)\", §C faction map \"Staging, but usable\", §F economy, §G military doctrine)",
+      "conflicts_with": null,
+      "notes": "Source marks the imperial-era doctrine KNOWN/CONSISTENT. Consistent with the gravitic-drive conquest era and the divide-and-rule canon."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-013",
+      "entity_id": "polity_velar_imperium",
+      "claim_type": "attribute",
+      "value": "Economic and industrial legacy: shipbuilding tradition, especially retrofits and modular hull work; high-end materials engineering; export of mercenary officer training and security contracting.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"V0 GUMAS Specs\", 2026-01-27: \"Velar Dossier (Staging Packet)\", §C faction map \"Staging, but usable\", §F economy, §G military doctrine)",
+      "conflicts_with": null,
+      "notes": "Grounds the Velar fleet question: remnant hulls are legacy hulls kept in service by retrofit, which is what the CloudBank draft classes assume."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-014",
+      "entity_id": "polity_velar_imperium",
+      "claim_type": "attribute",
+      "value": "Fracture War detail: key systems that declared independence were in some cases backed by rogue Sentinels or external AI factions. Aftermath: the Imperium became a patchwork of fortresses, puppet governments and corporate protectorates; the Union absorbed some core worlds and holds formal embassies on Velari worlds.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0\", 2025-03-23: \"Velar Imperium: Historical Overview\" and Tal'Varen profile)",
+      "conflicts_with": null,
+      "notes": "Consistent with successor_and_remnant_disposition. 'Rogue Sentinels' here are Velar-era Sentinels (see CLM-015), not Union Marshal Sentinels."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-015",
+      "entity_id": "polity_velar_imperium",
+      "claim_type": "attribute",
+      "value": "Sentinel lineage is older than the Union program: the Celestial Surge produced 'early Sentinel prototypes' (canon timeline), Sentinels backed breakaway systems in the Fracture War, and Tal'Varen 'favors Sentinel-style command structures modeled after Galactic Union military systems'.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0\", 2025-03-23: \"Velar Imperium: Historical Overview\" and Tal'Varen profile); canon/L2/timeline/GUMAS_Galactic_Timeline_Detailed_Enhanced.json (Celestial Surge)",
+      "conflicts_with": null,
+      "notes": "Owner ruling 2026-11-29: Velar-era prototypes are depth, not a conflict with the Union Sentinel genesis (~8 years). Reading: the concept originated Velar-side ~150 years ago; the Union fielded its own modern program; the Loyalist command now borrows the Union's structure back. Gives the Loyalists a canon basis for a boarding and decapitation capability without asserting suit hardware."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-016",
+      "entity_id": "char_virex_talvaren",
+      "claim_type": "attribute",
+      "value": "Contingencies: if the Imperium fractures further, a 'Second Consolidation' purge of reformists and warlords alike; if threatened by a coup, retreat into a hardened command citadel and activate succession contingencies. Recent: 'The Restoration Protocol' propaganda campaign; rival governors installed across the Outer Colonies to foster dependence on central military aid.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0\", 2025-03-23: \"Velar Imperium: Historical Overview\" and Tal'Varen profile)",
+      "conflicts_with": null,
+      "notes": "Enrichment of existing canon. 'Supreme Leader / de facto head of state' in the source is consistent with Sira Velkonn as Heir-Apparent: an uncrowned heir under a military regent. No relationship between the two is asserted."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-017",
+      "entity_id": "char_sira_velkonn",
+      "claim_type": "attribute",
+      "value": "Commands loyal noble houses and dormant fleets.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"GUMAS - Core Module Buildout\": Thalen Rynn encoding note, Kael'Vakar cultural premise)",
+      "conflicts_with": null,
+      "notes": "Corroborates canon (rallied the loyalist houses; reactivated ancient fleets in the Nyros Expanse). 'Dormant' adds that the fleets were laid up, not destroyed — consistent with legacy hulls."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-018",
+      "entity_id": "char_theryn_kaelvakar",
+      "claim_type": "relationship",
+      "value": "Hunted by Velar Loyalists; occasional correspondence with Sira Velkonn; former ally of Vailen Rix (PMC). Allegiance in source: 'Velar Imperium — Outer Colony Rogue Leader'.",
+      "certainty": "STAGING",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"GUMAS - Core Module Buildout\": Thalen Rynn encoding note, Kael'Vakar cultural premise)",
+      "conflicts_with": null,
+      "notes": "Places the Pirate Queen as a fourth remnant-adjacent power, not one of the three factions. faction_bindings [outer_colonies] is unchanged."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-019",
+      "entity_id": "vessel_oc_001",
+      "claim_type": "attribute",
+      "value": "The Khar'Thyrix is a legacy Velar warship.",
+      "certainty": "UNCONFIRMED",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0\", 2025-03-23: \"Velar Imperium: Historical Overview\" and Tal'Varen profile) (narrative hook: \"a pirate queen from the Outer Colonies wielding a legacy Velar warship\")",
+      "conflicts_with": null,
+      "notes": "Held UNCONFIRMED: the line is a design hook offered before Kael'Vakar existed, not a statement in her profile. It is plausible (Velari-lineage captain, seized fragmented fleets) but is not established in-world."
+    },
+    {
+      "claim_id": "CLM-VELAR-REM-020",
+      "entity_id": "polity_velar_imperium",
+      "claim_type": "attribute",
+      "value": "A 'ghost officer', loyal to the old emperor, is rumoured to lead phantom fleets through uncharted systems.",
+      "certainty": "UNCONFIRMED",
+      "doc_source": "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0\", 2025-03-23: \"Velar Imperium: Historical Overview\" and Tal'Varen profile) (narrative hook list)",
+      "conflicts_with": null,
+      "notes": "Unselected design hook. Not recorded as LEGEND_CONTESTED because no in-world rumour is attested; only the hook is."
+    }
+  ]
+}

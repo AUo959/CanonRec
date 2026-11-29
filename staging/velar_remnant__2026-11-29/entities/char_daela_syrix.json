@@ -1,0 +1,90 @@
+{
+  "entity_kind": "character",
+  "entity_id": "char_daela_syrix",
+  "canonical_id": "char_daela_syrix",
+  "name": "Mistress Daela Syrix",
+  "canonical_name": "Mistress Daela Syrix",
+  "aliases": [
+    "Daela Syrix",
+    "Syrix"
+  ],
+  "certainty": "STAGING",
+  "status": "active",
+  "faction_bindings": [
+    "velar_imperium"
+  ],
+  "faction": "velar_imperium",
+  "organization_ids": [
+    "org_imperial_loyalists"
+  ],
+  "polity_id": "polity_velar_imperium",
+  "role": "Velar High Operative; Chief of Imperial Intelligence (the Imperial Intelligence Cohort)",
+  "title": "Mistress",
+  "allegiance": "Velar Imperium — Imperial Loyalist",
+  "traits": [
+    "Manipulative Strategist",
+    "Obsessive Analyzer",
+    "Fanatically Loyal to the Imperium",
+    "Calculating and Cold Under Pressure"
+  ],
+  "reputation": "+9 Intelligence Control, +5 Elite Circle Influence, −6 Reformist Trust",
+  "relationships_detail": {
+    "loyal_to": {
+      "entity_id": "char_virex_talvaren",
+      "relation": "Directly loyal to Tal'Varen; secretly cultivates blackmail against other councillors."
+    },
+    "rival": {
+      "entity_id": "char_kryss_varnai",
+      "relation": "Sees High Warden Kryss Varnai as brutish and uncontrolled."
+    },
+    "mistrusts": {
+      "name": "Praetor Halvek",
+      "entity_id": null,
+      "relation": "Mistrusts military elites (as recorded in source). Halvek has no entity record; see report §3."
+    }
+  },
+  "recent_actions": [
+    "Initiated surveillance programs on Republican Reformist cells.",
+    "Eliminated suspected double agents in the Outer Colonies.",
+    "Orchestrated a purge of disloyal governors under the pretext of security breaches."
+  ],
+  "decision_style": "Prefers control over open power; uses fear and information to shape outcomes.",
+  "adaptive_evolution": "Will become increasingly paranoid if challenged by internal rivals or if surveillance fails; may develop a secretive faction of her own if Tal'Varen's trust wavers.",
+  "corroboration": "Canon already holds an 'Imperial Intelligence Factions' ally in the faction relationship web (canon/L2/factions/GUMAS_Faction_Relationship_Web.html), and the Origin Thread Synthesis lists 'Mistress (intelligence)' as a Velar status title. This record supplies the office-holder for both.",
+  "excluded": [
+    "personal_depth backstory ('fractured psyche shaped by betrayal in her early service years') — generative characterization with no in-world event behind it; left UNDETERMINED, the same rule applied to Sira Velkonn's proposed backstory."
+  ],
+  "location_binding": {
+    "type": "undetermined",
+    "target_id": null,
+    "basis": "No seat, world or vessel is named."
+  },
+  "selection_status": {
+    "selected_in_world": true,
+    "basis": "First offered as one of three design options, but the owner SELECTED it (the thread records: 'User has chosen to develop Mistress Daela Syrix ... followed by High Warden Kryss Varnai'), a full profile was generated, the owner re-pasted that profile into a later build thread, and the Origin Thread Synthesis §16.1 lists the character among the 'Key figures already on record' in the same list that carries the canonical Tal'Varen and Kael'Vakar. This is the difference from char_vaxtan_rhel, which was an unselected 'Option 3' and is held UNCONFIRMED."
+  },
+  "doc_sources": [
+    "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0 — Velar Imperium Faction Genesis & Cultural Expansion\", 2025-03-23)",
+    "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"GUMAS - Core Module Buildout\": owner re-pastes the profile and the build log lists it among characters \"developed in prior sessions\")",
+    "canon/L1/station/operational_library_v2_2/ORION__L2_GUMAS_ORIGIN_THREAD_SYNTHESIS__v0.5.1.md §16.1 (Key figures already on record: Tal'Varen, Syrix, Varnai, Kael'Vakar)"
+  ],
+  "sources": [
+    "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0 — Velar Imperium Faction Genesis & Cultural Expansion\", 2025-03-23)"
+  ],
+  "naming_exemption": {
+    "type": "recovered_source",
+    "reason": "Name \"Daela Syrix\" and title \"Mistress\" preserved verbatim from the cited archive; not hand-minted.",
+    "authority": "Velar Remnant Reconciliation — 2026-11-29 (recovered-source preservation)",
+    "source_refs": [
+      "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0 — Velar Imperium Faction Genesis & Cultural Expansion\", 2025-03-23)",
+      "canon/L1/station/operational_library_v2_2/ORION__L2_GUMAS_ORIGIN_THREAD_SYNTHESIS__v0.5.1.md §16.1 (Key figures already on record: Tal'Varen, Syrix, Varnai, Kael'Vakar)"
+    ]
+  },
+  "notes": "Recovered Velar Imperial Loyalist intelligence chief, Varnai's designed rival. Included because Varnai's record cannot be read correctly without her: Tal'Varen's divide-and-rule (canon) is exercised through this pair. Conflict scan CLEAN. STAGING by owner direction for this pass.",
+  "tags": [
+    "velar_imperium",
+    "velar_remnant_reconciliation_2026_11_29",
+    "prose_recovered"
+  ],
+  "updated_at": "2026-11-29"
+}

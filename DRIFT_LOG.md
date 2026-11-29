@@ -949,3 +949,17 @@
 - **Entities affected:** ORD-3 Shadowfax, ORD-4 Wisp (L1 station drones)
 - **Description:** Canon (`canon/L1/station/reference_sources/ORION_STATION_CREW_MANIFEST.md` §12) gives ORD-3 Shadowfax as Ethics Monitoring and ORD-4 Wisp as Communications. The recovered module implements the fleet as a request pipeline, with Shadowfax doing "response inspection & quarantine" and Wisp doing "secure transport". ORD-1 Gamma Swarm and ORD-2 Delta Scout remain compatible with canon.
 - **Resolution:** RESOLVED — defer to canon. The module stays in staging as an implementation sketch and is not promotable while it carries these roles. See `reports/RECONCILIATION_REPORT__2026-11-28.md` §2.
+
+## Drift Entry — 2026-11-29 (Velar v2 prototype: an emperor and a throne fleet the fractured Imperium does not have)
+- **Source:** ORIONCORE `archives/recovered_prototypes/gumas_v2_tactical/modules/gumas/scenarios.py` (leader `emperor_kalas_vex`, fleet `fleet_velar_hammer` at node `velar_throne`)
+- **Type:** conflicting role / ghost entity
+- **Entities affected:** "Emperor Kalas Vex", "Velar Hammer Fleet" (neither has a canon record); `polity_velar_imperium`, `char_virex_talvaren`, `char_sira_velkonn`
+- **Description:** The prototype seeds the Velar Imperium as a unified state under a reigning emperor with a throne-world fleet. Canon records the Imperium as fractured since the Fracture War (~90–100 years ago). Its military head is Supreme Military Commander Virex Tal'Varen, Sira Velkonn is Heir-Apparent with no throne, and no throne world exists.
+- **Resolution:** RESOLVED — defer to canon. Both names are excluded from the Velar remnant pass. See `reports/RECONCILIATION_REPORT__2026-11-29__VELAR_REMNANT.md` §2.
+
+## Drift Entry — 2026-11-29 (Velari lifespan in the V0 Velar dossier)
+- **Source:** raw archive `9c9ce296…/conversations.json`, "V0 GUMAS Specs" (2026-01-27), "Velar Dossier (Staging Packet)" §A
+- **Type:** conflicting attribute
+- **Entities affected:** `species_velari`
+- **Description:** The dossier gives Velari lifespan as "longer than baseline humans by ~20–40% (UNCONFIRMED)". Canon (`species_velari.biology`, from the earlier "Foundations" blueprint) records about 200 years.
+- **Resolution:** RESOLVED — defer to canon. The dossier's own UNCONFIRMED tag is honoured, and the item is not landed.

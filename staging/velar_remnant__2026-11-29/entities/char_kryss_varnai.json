@@ -1,0 +1,108 @@
+{
+  "entity_kind": "character",
+  "entity_id": "char_kryss_varnai",
+  "canonical_id": "char_kryss_varnai",
+  "name": "High Warden Kryss Varnai",
+  "canonical_name": "High Warden Kryss Varnai",
+  "aliases": [
+    "Kryss Varnai",
+    "Varnai"
+  ],
+  "certainty": "STAGING",
+  "status": "active",
+  "faction_bindings": [
+    "velar_imperium"
+  ],
+  "faction": "velar_imperium",
+  "organization_ids": [
+    "org_imperial_loyalists"
+  ],
+  "polity_id": "polity_velar_imperium",
+  "role": "Supreme Commander of the Velar Internal Security Arm (the Wardens); head of the Lord Marshal's planetary occupation forces",
+  "title": "High Warden",
+  "allegiance": "Velar Imperium — Imperial Loyalist",
+  "traits": [
+    "Militaristic Enforcer",
+    "Brutally Efficient",
+    "Utterly Loyal in Public, Calculating in Private",
+    "Despises Weakness, Reveres Strength"
+  ],
+  "reputation": "+12 Military Control, +6 Fear-Based Influence, −8 Public Sentiment (Tyranny Allegations)",
+  "relationships_detail": {
+    "sworn_to": {
+      "entity_id": "char_virex_talvaren",
+      "relation": "Sworn to Tal'Varen's Order. Tal'Varen keeps Varnai and Syrix in deliberate conflict so neither can consolidate power beneath him."
+    },
+    "rival": {
+      "entity_id": "char_daela_syrix",
+      "relation": "Views Mistress Daela Syrix as duplicitous and weak; blocked her agents from several key military sectors."
+    },
+    "opposed": {
+      "entity_id": "org_republican_reformists",
+      "relation": "Rival of any Reformist leadership."
+    },
+    "ties": "Keeps close ties with planetary militia commanders."
+  },
+  "command": {
+    "institution": "Velar Internal Security Arm — 'the Wardens'",
+    "forces": [
+      "Planetary occupation forces (source: 'the brutal head of Tal'Varen's planetary occupation forces')",
+      "'Deterrence Battalions' deployed to outer provinces suspected of sedition",
+      "Ties to planetary militia commanders"
+    ],
+    "domain": "Ground, internal-security and occupation forces. Nothing in source gives Varnai a fleet or a ship. He is NOT a fleet commander, and a GUMAS naval battle should not field him as one."
+  },
+  "recent_actions": [
+    "Oversaw the suppression of a Republican uprising on Vel-5A using neural shock tactics.",
+    "Deployed 'Deterrence Battalions' to outer provinces suspected of sedition.",
+    "Blocked Syrix's agents from operating within several key military sectors under the guise of 'disciplinary noncompliance'."
+  ],
+  "decision_style": "Prefers overwhelming force and visible displays of power to enforce loyalty; sees fear as more reliable than loyalty.",
+  "personal_depth": "Believes in order through discipline and sees most civilian life as disorganized and undeserving of autonomy; in rare moments of solitude, haunted by the bloodshed sanctioned.",
+  "adaptive_evolution": "If undermined by Syrix or sidelined by Tal'Varen, may consider a military coup or form an 'Emergency Security State' to 'protect the Imperium from itself'.",
+  "naming_corroboration": "The surname carries the Varn- prefix, which polity_velar_imperium.naming_conventions records as a 'military-class bloodline'. Canon was not written from this character, so the agreement is independent corroboration, the same test that confirmed Rynn-/Ty-/Vel- against Thalen Rynn, Jaxx Tyren and the Velkonns.",
+  "disambiguation": {
+    "term": "Warden",
+    "distinct_from": [
+      "Warden-Class Cruiser (Union Marshal starship class, canon/L2/marshals_sentinels/Marshal_Starship_Classes.csv)",
+      "Sentinel-Warden (Union Sentinel suit variant, canon/L2/marshals_sentinels/marshals_sentinel_ledger.md)"
+    ],
+    "ruling": "Velar 'Wardens' / 'High Warden' are a Velar internal-security institution. The shared word with Union Marshal hardware is coincidental, the same disposition canon already applies to the Velar 'Lord Marshal' vs the Union Marshals (ARCHIVE_MINING_ADDENDUM__2026-07-20.md)."
+  },
+  "unplaced_referents": {
+    "Vel-5A": "Named world of the Republican uprising. No location record exists; not minted here. Queued, not placed."
+  },
+  "location_binding": {
+    "type": "undetermined",
+    "target_id": null,
+    "basis": "No seat, world or vessel is named for the High Warden."
+  },
+  "selection_status": {
+    "selected_in_world": true,
+    "basis": "First offered as one of three design options, but the owner SELECTED it (the thread records: 'User has chosen to develop Mistress Daela Syrix ... followed by High Warden Kryss Varnai'), a full profile was generated, the owner re-pasted that profile into a later build thread, and the Origin Thread Synthesis §16.1 lists the character among the 'Key figures already on record' in the same list that carries the canonical Tal'Varen and Kael'Vakar. This is the difference from char_vaxtan_rhel, which was an unselected 'Option 3' and is held UNCONFIRMED."
+  },
+  "doc_sources": [
+    "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0 — Velar Imperium Faction Genesis & Cultural Expansion\", 2025-03-23)",
+    "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"GUMAS - Core Module Buildout\": owner re-pastes the profile and the build log lists it among characters \"developed in prior sessions\")",
+    "canon/L1/station/operational_library_v2_2/ORION__L2_GUMAS_ORIGIN_THREAD_SYNTHESIS__v0.5.1.md §16.1 (Key figures already on record: Tal'Varen, Syrix, Varnai, Kael'Vakar)"
+  ],
+  "sources": [
+    "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0 — Velar Imperium Faction Genesis & Cultural Expansion\", 2025-03-23)"
+  ],
+  "naming_exemption": {
+    "type": "recovered_source",
+    "reason": "Name \"Kryss Varnai\" and title \"High Warden\" preserved verbatim from the cited archive; not hand-minted.",
+    "authority": "Velar Remnant Reconciliation — 2026-11-29 (recovered-source preservation)",
+    "source_refs": [
+      "archives/unzipped/ZIP_Archives/9c9ce296c28a97c4989049becd7bc7f9b5cc9aedf8fa86e51a9f7f82e35342be-2026-02-05-19-12-28-22da4e485f0b487cae0716c77b02b379/conversations.json (\"[Character & Lore Thread] v1.0.0 — Velar Imperium Faction Genesis & Cultural Expansion\", 2025-03-23)",
+      "canon/L1/station/operational_library_v2_2/ORION__L2_GUMAS_ORIGIN_THREAD_SYNTHESIS__v0.5.1.md §16.1 (Key figures already on record: Tal'Varen, Syrix, Varnai, Kael'Vakar)"
+    ]
+  },
+  "notes": "Recovered Velar Imperial Loyalist enforcer. Every field above is verbatim or near-verbatim from the selected profile; nothing invented. Conflict scan CLEAN (no name/alias collision; all referenced entities exist in canon except the unplaced world Vel-5A). Landed at STAGING by owner direction for this pass; the advisor score is in reports/RECONCILIATION_REPORT__2026-11-29__VELAR_REMNANT.md.",
+  "tags": [
+    "velar_imperium",
+    "velar_remnant_reconciliation_2026_11_29",
+    "prose_recovered"
+  ],
+  "updated_at": "2026-11-29"
+}
