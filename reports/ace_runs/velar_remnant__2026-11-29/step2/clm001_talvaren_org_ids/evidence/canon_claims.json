@@ -1,0 +1,19 @@
+{
+  "canonical_claim_count": 1,
+  "claims": [
+    {
+      "canonical": true,
+      "certainty": "CANON",
+      "certainty_path": "certainty",
+      "claim_path": "organization_ids",
+      "claim_ref": "CanonRec:canon/L2/entities/characters/char_virex_talvaren.json#organization_ids",
+      "source_ref": "canon/L2/entities/characters/char_virex_talvaren.json",
+      "source_sha256": "770a534ac7315a3262ca5529c44e1143fba75811688a3615a36bb38b6904225d",
+      "value": [],
+      "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  ],
+  "field_path": "character.organization_ids",
+  "skipped_sources": [],
+  "subject_ref": "char_virex_talvaren"
+}

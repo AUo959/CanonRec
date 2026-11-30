@@ -1,0 +1,9 @@
+{
+  "subject_ref": "vessel_gu_indomitable",
+  "evidence_refs": [
+    "canon/L2/entities/mobile_assets/vessel_gu_indomitable.json"
+  ],
+  "layers": [
+    "L2"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "canonical_claim_count": 1,
+  "claims": [
+    {
+      "canonical": true,
+      "certainty": "CANON",
+      "certainty_path": "certainty",
+      "claim_path": "recovered_profile.crew_complement",
+      "claim_ref": "CanonRec:canon/L2/entities/ship_classes/cls_sentinel.json#recovered_profile.crew_complement",
+      "source_ref": "canon/L2/entities/ship_classes/cls_sentinel.json",
+      "source_sha256": "78a84d1b7894f32424ce21a96e44190854fe3e9d1c74d74f2b9c54b67dc14030",
+      "value": "40 specialized operatives",
+      "value_sha256": "74e580dd8c0258798561820efd247574faf9715437b30db07104552dbd5391c8"
+    }
+  ],
+  "field_path": "ship.crew_complement",
+  "skipped_sources": [],
+  "subject_ref": "cls_sentinel"
+}

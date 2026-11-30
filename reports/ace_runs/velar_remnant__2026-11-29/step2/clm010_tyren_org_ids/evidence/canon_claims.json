@@ -1,0 +1,19 @@
+{
+  "canonical_claim_count": 1,
+  "claims": [
+    {
+      "canonical": true,
+      "certainty": "CANON",
+      "certainty_path": "certainty",
+      "claim_path": "organization_ids",
+      "claim_ref": "CanonRec:canon/L2/entities/characters/char_jaxx_tyren.json#organization_ids",
+      "source_ref": "canon/L2/entities/characters/char_jaxx_tyren.json",
+      "source_sha256": "54359769c1ef473e8c6c1f538ccbca593cbccfff2cdabd9604222b30afe6f4d0",
+      "value": [],
+      "value_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  ],
+  "field_path": "character.organization_ids",
+  "skipped_sources": [],
+  "subject_ref": "char_jaxx_tyren"
+}

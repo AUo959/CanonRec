@@ -1,0 +1,9 @@
+{
+  "subject_ref": "char_virex_talvaren",
+  "evidence_refs": [
+    "canon/L2/entities/characters/char_virex_talvaren.json"
+  ],
+  "layers": [
+    "L2"
+  ]
+}
