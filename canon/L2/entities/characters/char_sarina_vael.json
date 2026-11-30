@@ -1,8 +1,6 @@
 {
   "entity_kind": "character",
-  "conflict_flags": [
-    "gsb_uib_directorship"
-  ],
+  "conflict_flags": [],
   "org_type": null,
   "parent_org_id": null,
   "location_type": null,
@@ -12,7 +10,8 @@
   "locked_at": "2026-07-21T00:00:00Z",
   "doc_sources": [
     "projects (root): GUI_Cloudhub/…/Aurora_Master_Knowledge_Core_v2.2.6b_CLEANED.md (early-gen knowledge core, 2025-04)",
-    "reports (root): l2_character_salvage_supplement__2026-07-21.md"
+    "reports (root): l2_character_salvage_supplement__2026-07-21.md",
+    "archives/unzipped/Complete Archive 4_19 copy/conversations.json ('MAS - Glactic Union': GSB and Sarina Vael 2025-03-12..15; Union Intelligence Bureau and Callan Deyrus from 2025-03-18)"
   ],
   "entity_id": "char_sarina_vael",
   "name": "Sarina Vael",
@@ -49,10 +48,10 @@
     "conflict_scan": "zero name/office collisions; fabric linter clean; position axis unchanged",
     "at": "2026-07-21"
   },
-  "updated_at": "2026-08-15",
+  "updated_at": "2026-11-30",
   "agency_name_conflict": {
     "question": "Two canon records head the same intelligence agency under different names: char_sarina_vael is \"Director of the Galactic Security Bureau (GSB)\" and char_callan_deyrus is \"Head of Union Intelligence Bureau (UIB)\". Canon rules GSB a SUPERSEDED draft name for the UIB.",
-    "status": "UNRESOLVED — recorded, not decided.",
+    "status": "RESOLVED 2026-11-30: sequence.",
     "how_it_survived": "char_sarina_vael was promoted on 2026-07-21 with a conflict scan recording \"zero name/office collisions\". The GSB->UIB superseded-draft ruling is dated 2026-07-20 — one day earlier. The scan did not consult it, which is why her own notes read \"No GSB org record exists yet\": there is no GSB record because GSB is not a canonical agency.",
     "possible_readings": [
       "Sequence: she is an earlier-era director under the earlier agency name, and Deyrus is the current head — exactly the shape of the Durn -> Saros case, where \"Director of the Galactic Marshals\" was retitled \"Chief Marshal\" and the two holders were sequential.",
@@ -62,6 +61,80 @@
     "why_not_decided": "The Durn/Saros parallel is suggestive, not evidence. That case was settled by an explicit owner retcon ruling naming both holders and the retitling; nothing comparable exists here. Choosing sequence would invent a tenure, and choosing duplication would delete a salvaged character.",
     "authority": "canon/L2/marshals_sentinels/ARCHIVE_MINING_ADDENDUM__2026-07-20.md (superseded-draft notes: early agency name \"Galactic Security Bureau\" -> canonical Union Intelligence Bureau)",
     "routing": "aurora-canon-reconciler conflict scan; queued as gsb-uib-directorship-conflict.",
-    "detected": "2026-08-15 prose-claim ledger reconciliation (Union Intelligence pass)"
+    "detected": "2026-08-15 prose-claim ledger reconciliation (Union Intelligence pass)",
+    "resolution": "Owner ruling: Sarina Vael directed the agency earlier, under its earlier name, the Galactic Security Bureau. Callan Deyrus is the current head under the canonical name, the Union Intelligence Bureau. This is the same shape as the Durn to Saros succession.",
+    "ruling_ref": "RULING-GSB-UIB-DIRECTOR-SEQUENCE (owner decision, thread 'Repair ACE and reconcile canon gaps', 2026-11-30)"
+  },
+  "ace_field_revisions": [
+    {
+      "basis": "Owner ruling on the GSB/UIB directorship: sequence. In the source conversation the agency appears as the GSB, with Vael, before it appears as the UIB, with Deyrus. Vael's acts stay canon as her tenure under the earlier name.",
+      "changes": [
+        {
+          "field": "agency_name_conflict",
+          "prior_value": {
+            "authority": "canon/L2/marshals_sentinels/ARCHIVE_MINING_ADDENDUM__2026-07-20.md (superseded-draft notes: early agency name \"Galactic Security Bureau\" -> canonical Union Intelligence Bureau)",
+            "detected": "2026-08-15 prose-claim ledger reconciliation (Union Intelligence pass)",
+            "how_it_survived": "char_sarina_vael was promoted on 2026-07-21 with a conflict scan recording \"zero name/office collisions\". The GSB->UIB superseded-draft ruling is dated 2026-07-20 — one day earlier. The scan did not consult it, which is why her own notes read \"No GSB org record exists yet\": there is no GSB record because GSB is not a canonical agency.",
+            "possible_readings": [
+              "Sequence: she is an earlier-era director under the earlier agency name, and Deyrus is the current head — exactly the shape of the Durn -> Saros case, where \"Director of the Galactic Marshals\" was retitled \"Chief Marshal\" and the two holders were sequential.",
+              "Duplication: two salvage generations produced two heads of one agency, and one record should be superseded.",
+              "Distinct bodies: GSB and UIB were genuinely different organs and the superseded-draft note is too broad."
+            ],
+            "question": "Two canon records head the same intelligence agency under different names: char_sarina_vael is \"Director of the Galactic Security Bureau (GSB)\" and char_callan_deyrus is \"Head of Union Intelligence Bureau (UIB)\". Canon rules GSB a SUPERSEDED draft name for the UIB.",
+            "routing": "aurora-canon-reconciler conflict scan; queued as gsb-uib-directorship-conflict.",
+            "status": "UNRESOLVED — recorded, not decided.",
+            "why_not_decided": "The Durn/Saros parallel is suggestive, not evidence. That case was settled by an explicit owner retcon ruling naming both holders and the retitling; nothing comparable exists here. Choosing sequence would invent a tenure, and choosing duplication would delete a salvaged character."
+          },
+          "value": {
+            "authority": "canon/L2/marshals_sentinels/ARCHIVE_MINING_ADDENDUM__2026-07-20.md (superseded-draft notes: early agency name \"Galactic Security Bureau\" -> canonical Union Intelligence Bureau)",
+            "detected": "2026-08-15 prose-claim ledger reconciliation (Union Intelligence pass)",
+            "how_it_survived": "char_sarina_vael was promoted on 2026-07-21 with a conflict scan recording \"zero name/office collisions\". The GSB->UIB superseded-draft ruling is dated 2026-07-20 — one day earlier. The scan did not consult it, which is why her own notes read \"No GSB org record exists yet\": there is no GSB record because GSB is not a canonical agency.",
+            "possible_readings": [
+              "Sequence: she is an earlier-era director under the earlier agency name, and Deyrus is the current head — exactly the shape of the Durn -> Saros case, where \"Director of the Galactic Marshals\" was retitled \"Chief Marshal\" and the two holders were sequential.",
+              "Duplication: two salvage generations produced two heads of one agency, and one record should be superseded.",
+              "Distinct bodies: GSB and UIB were genuinely different organs and the superseded-draft note is too broad."
+            ],
+            "question": "Two canon records head the same intelligence agency under different names: char_sarina_vael is \"Director of the Galactic Security Bureau (GSB)\" and char_callan_deyrus is \"Head of Union Intelligence Bureau (UIB)\". Canon rules GSB a SUPERSEDED draft name for the UIB.",
+            "resolution": "Owner ruling: Sarina Vael directed the agency earlier, under its earlier name, the Galactic Security Bureau. Callan Deyrus is the current head under the canonical name, the Union Intelligence Bureau. This is the same shape as the Durn to Saros succession.",
+            "routing": "aurora-canon-reconciler conflict scan; queued as gsb-uib-directorship-conflict.",
+            "ruling_ref": "RULING-GSB-UIB-DIRECTOR-SEQUENCE (owner decision, thread 'Repair ACE and reconcile canon gaps', 2026-11-30)",
+            "status": "RESOLVED 2026-11-30: sequence.",
+            "why_not_decided": "The Durn/Saros parallel is suggestive, not evidence. That case was settled by an explicit owner retcon ruling naming both holders and the retitling; nothing comparable exists here. Choosing sequence would invent a tenure, and choosing duplication would delete a salvaged character."
+          }
+        },
+        {
+          "field": "conflict_flags",
+          "prior_value": [
+            "gsb_uib_directorship"
+          ],
+          "value": []
+        },
+        {
+          "field": "office_tenure",
+          "prior_value": null,
+          "value": {
+            "note": "GSB is the agency's earlier name; the office continues as Head of the Union Intelligence Bureau (UIB).",
+            "office": "Director of the Galactic Security Bureau (GSB)",
+            "successor_id": "char_callan_deyrus",
+            "tenure": "former"
+          }
+        }
+      ],
+      "policy_ref": "ace.policy.l2.existing-record-field-completion.v1",
+      "query_id": "ace.query.field.8cb38e003ba7fe9f7d56",
+      "resolved_undetermined": [],
+      "ruling_ref": "RULING-GSB-UIB-DIRECTOR-SEQUENCE (owner decision, thread 'Repair ACE and reconcile canon gaps', 2026-11-30)",
+      "source_refs": [
+        "archives/unzipped/Complete Archive 4_19 copy/conversations.json ('MAS - Glactic Union': GSB and Sarina Vael 2025-03-12..15; Union Intelligence Bureau and Callan Deyrus from 2025-03-18)"
+      ],
+      "source_determination_id": "ace.determination.field.e143d72525a559447e63",
+      "materialization_authority_ref": "travis:decision-cards-2026-11-30:vanguard-sentinel-gsb-uib"
+    }
+  ],
+  "office_tenure": {
+    "note": "GSB is the agency's earlier name; the office continues as Head of the Union Intelligence Bureau (UIB).",
+    "office": "Director of the Galactic Security Bureau (GSB)",
+    "successor_id": "char_callan_deyrus",
+    "tenure": "former"
   }
 }
