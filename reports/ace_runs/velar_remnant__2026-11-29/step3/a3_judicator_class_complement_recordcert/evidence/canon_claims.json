@@ -1,0 +1,19 @@
+{
+  "canonical_claim_count": 1,
+  "claims": [
+    {
+      "canonical": true,
+      "certainty": "CANON",
+      "certainty_path": "certainty",
+      "claim_path": "typical_complement",
+      "claim_ref": "CanonRec:canon/L2/entities/ship_classes/cls_judicator.json#typical_complement",
+      "source_ref": "canon/L2/entities/ship_classes/cls_judicator.json",
+      "source_sha256": "37c4677da15cd1fe0376e42c57f814c15e250070ffdb425886acb549c431d34c",
+      "value": 2500,
+      "value_sha256": "5a0b83e19c5750eed6d8d46cb858d15c956a657093c08afa53133c0fbe5f04fb"
+    }
+  ],
+  "field_path": "ship.crew_complement",
+  "skipped_sources": [],
+  "subject_ref": "cls_judicator"
+}

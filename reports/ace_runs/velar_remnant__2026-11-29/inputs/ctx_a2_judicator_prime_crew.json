@@ -1,0 +1,10 @@
+{
+  "subject_ref": "vessel_gu_001",
+  "evidence_refs": [
+    "canon/L2/entities/ship_classes/cls_judicator.json",
+    "canon/L2/entities/mobile_assets/vessel_gu_001.json"
+  ],
+  "layers": [
+    "L2"
+  ]
+}

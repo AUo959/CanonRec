@@ -1,0 +1,149 @@
+{
+  "answer_contract": {
+    "compiler_version": "ace-answer-contract-canon-resolution-0.3.0",
+    "coverage_policy": "all_mandatory_semantics_satisfied",
+    "interpretation_basis": [
+      "query:canon_resolution",
+      "evidence:explicit_canonrec_paths",
+      "claim_path:class_id",
+      "derivation_rule:none"
+    ],
+    "requirements": [
+      {
+        "acceptable_origins": [
+          "retrieved",
+          "deterministic_derivation"
+        ],
+        "accepts_connective_rendering": false,
+        "accepts_state_derived": false,
+        "description": "Resolve the requested field only from explicitly scoped committed CanonRec evidence.",
+        "minimum_evidence": [
+          "canonrec_commit_baseline",
+          "source_file_hash",
+          "claim_path"
+        ],
+        "required": true,
+        "requirement_id": "ace.semantic.canon.authoritative_evidence",
+        "semantic_type": "committed_canonical_evidence"
+      },
+      {
+        "acceptable_origins": [
+          "retrieved",
+          "deterministic_derivation"
+        ],
+        "accepts_connective_rendering": false,
+        "accepts_state_derived": false,
+        "description": "Do not choose among incompatible committed canonical scalar claims without an authorized rule.",
+        "minimum_evidence": [
+          "all_scoped_canonical_claims"
+        ],
+        "required": true,
+        "requirement_id": "ace.semantic.canon.conflict_integrity",
+        "semantic_type": "mutually_exclusive_claim_detection"
+      }
+    ]
+  },
+  "baselines": [
+    {
+      "authority_role": "control_plane",
+      "commit_sha": "8b8c2e39b7d56f4da909df962a509cf0e872c196",
+      "path": ".",
+      "repository": "root"
+    },
+    {
+      "authority_role": "canon",
+      "commit_sha": "0d065b38a8506f0b1190743e5677467b2645670b",
+      "path": "GUMAS_SIM_2.5/CanonRec",
+      "repository": "CanonRec"
+    },
+    {
+      "authority_role": "runtime",
+      "commit_sha": "b68c4717332f57b5bca0d07e06b448380ad3b76d",
+      "path": "GUMAS_SIM_2.5/Aurora_Sim_Architecture/aurora-cloudbank-symbolic-main",
+      "repository": "aurora-cloudbank-symbolic-main"
+    }
+  ],
+  "created_at": "2026-11-29T23:54:39.958969Z",
+  "execution_policy": {
+    "allowed_side_effects": [],
+    "budgets": {
+      "max_new_entities": 0,
+      "max_output_bytes": 524288,
+      "max_tool_calls": 2,
+      "max_wall_seconds": 20
+    },
+    "delegation_policy_ref": null,
+    "mode": "read_only"
+  },
+  "generation_policy": {
+    "analytical_simulation_allowed": false,
+    "canonical_completion_allowed": false,
+    "connective_synthesis_policy": "disabled",
+    "constitutive_simulation_allowed": false,
+    "deterministic_required": true,
+    "prefer_existing_specialists": true,
+    "reserved_decision_policy_ref": "ace.policy.true-conflict.fail-closed.v1",
+    "stable_seed": null
+  },
+  "query_id": "ace.query.canon.f175ab6d31ed8537c6a7",
+  "query_kind": "retrieve",
+  "question": "What class is G.U.S. Indomitable?",
+  "record_type": "ace_query_envelope",
+  "requested_outputs": [
+    {
+      "description": "Canonical value, deterministic derivation, or explicit true-conflict determination.",
+      "field_path": "ship.class_id",
+      "preferred_capability_refs": [
+        "ace.capability.canonrec.retrieve.claims"
+      ],
+      "required": true
+    }
+  ],
+  "requester": {
+    "kind": "agent",
+    "requester_id": "claude-code",
+    "session_ref": null
+  },
+  "response_policy": {
+    "include_execution_plan": true,
+    "include_field_provenance": true,
+    "include_human_answer": true,
+    "include_replay_command": true
+  },
+  "schema_version": "0.1.1",
+  "scope": {
+    "layers": [
+      "L2"
+    ],
+    "repositories": [
+      "CanonRec"
+    ],
+    "target_paths": [],
+    "target_repository": null,
+    "temporal_basis": "explicit_commit_set"
+  },
+  "subject": {
+    "context": {
+      "canonical_certainty_values": [
+        "CANON"
+      ],
+      "certainty_path": "certainty",
+      "claim_path": "class_id",
+      "derivation_rule": null,
+      "evidence_refs": [
+        "canon/L2/entities/mobile_assets/vessel_gu_indomitable.json"
+      ],
+      "field_path": "ship.class_id",
+      "layers": [
+        "L2"
+      ],
+      "subject_ref": "vessel_gu_indomitable"
+    },
+    "contextual_refs": [
+      "canon/L2/entities/mobile_assets/vessel_gu_indomitable.json"
+    ],
+    "entity_type": "canon_fact",
+    "existence_status": "known",
+    "subject_ref": "vessel_gu_indomitable"
+  }
+}

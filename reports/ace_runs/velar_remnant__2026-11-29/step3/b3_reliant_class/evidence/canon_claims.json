@@ -1,0 +1,19 @@
+{
+  "canonical_claim_count": 1,
+  "claims": [
+    {
+      "canonical": true,
+      "certainty": "CANON",
+      "certainty_path": "certainty",
+      "claim_path": "class_id",
+      "claim_ref": "CanonRec:canon/L2/entities/mobile_assets/vessel_gu_reliant.json#class_id",
+      "source_ref": "canon/L2/entities/mobile_assets/vessel_gu_reliant.json",
+      "source_sha256": "505460fad2504bc5fb9b9f1d96ad4f985eed70df285ae8b9a301ff8596266e17",
+      "value": null,
+      "value_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+    }
+  ],
+  "field_path": "ship.class_id",
+  "skipped_sources": [],
+  "subject_ref": "vessel_gu_reliant"
+}

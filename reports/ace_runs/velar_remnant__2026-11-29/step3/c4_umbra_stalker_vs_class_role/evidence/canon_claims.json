@@ -1,0 +1,19 @@
+{
+  "canonical_claim_count": 1,
+  "claims": [
+    {
+      "canonical": true,
+      "certainty": "CANON",
+      "certainty_path": "certainty",
+      "claim_path": "derived_capabilities.class_role",
+      "claim_ref": "CanonRec:canon/L2/entities/mobile_assets/vessel_gu_002.json#derived_capabilities.class_role",
+      "source_ref": "canon/L2/entities/mobile_assets/vessel_gu_002.json",
+      "source_sha256": "0d328e498817e34d7077f9954c78bade4b8d855fc6e49fc0aa492fb17bd85319",
+      "value": "Covert operations, rapid Sentinel deployment, counterinsurgency",
+      "value_sha256": "fc90cf565d0e7b24844f247584c77198c1b664c0d2641d506c731cd5e3a46eef"
+    }
+  ],
+  "field_path": "ship.role",
+  "skipped_sources": [],
+  "subject_ref": "vessel_gu_002"
+}

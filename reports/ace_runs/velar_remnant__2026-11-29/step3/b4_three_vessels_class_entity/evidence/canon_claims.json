@@ -1,0 +1,20 @@
+{
+  "canonical_claim_count": 0,
+  "claims": [],
+  "field_path": "ship.class_entity_id",
+  "skipped_sources": [
+    {
+      "reason": "missing claim_path class_entity_id",
+      "source_ref": "canon/L2/entities/mobile_assets/vessel_gu_warspite.json"
+    },
+    {
+      "reason": "missing claim_path class_entity_id",
+      "source_ref": "canon/L2/entities/mobile_assets/vessel_gu_indomitable.json"
+    },
+    {
+      "reason": "missing claim_path class_entity_id",
+      "source_ref": "canon/L2/entities/mobile_assets/vessel_gu_reliant.json"
+    }
+  ],
+  "subject_ref": "vessel_gu_warspite"
+}
