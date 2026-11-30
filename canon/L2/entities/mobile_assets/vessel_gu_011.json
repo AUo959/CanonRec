@@ -5,7 +5,7 @@
   "vessel_id": "VESSEL-GU-011",
   "name": "G.U.S. Valiant Spear",
   "aliases": [],
-  "class_id": "CLASS-VANGUARD-01",
+  "class_id": "CLASS-VANGUARD-BB-01",
   "allegiance": "galactic_union",
   "commanding_officer_id": "char_mara_velthis",
   "narrative_significance": "notable",
@@ -15,25 +15,17 @@
   "doc_sources": [
     "L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md",
     "canon/L2/entities/ship_classes/cls_vanguard.json",
-    "canon/L2/fleet/L2_GUMAS_SHIP_REGISTRY__v1.0.md"
+    "canon/L2/fleet/L2_GUMAS_SHIP_REGISTRY__v1.0.md",
+    "canon/L2/world_bible/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md#5.2 (G.U.S. Valiant Spear — Class: Vanguard-Class Battleship)",
+    "archives/unzipped/Complete Archive 4_19 copy/galactic_union_core_ships_module (1).py (Union_Vanguard_Battleship)"
   ],
   "record_path": "L2_CANON__2026-03-19/mobile_assets/vessel_gu_011.json",
   "locked_at": "2026-03-20T02:03:35Z",
   "promotion_pass": "L2 Full Promotion Pass — 2026-03-19",
   "notes": "Fleet Modernization flagship; cutting-edge heavy combat vessel.",
   "placement_rule": "no_fixed_coordinates: mobile asset holds no map placement; position is asserted per-event with a canonical route/drive citation and validated at reconciliation (P2, FABRIC_INVARIANTS v0.1; RULING-FABRIC-SCHEMA 2026-07-21)",
-  "updated_at": "2026-08-09",
-  "class_entity_id": "cls_vanguard",
-  "derived_capabilities": {
-    "basis": "Extrapolated from the vessel's canonical class (cls_vanguard, Vanguard-Class) per the reconciliation principle: a vessel inherits its class's established role, features, and complement unless a vessel-specific source overrides.",
-    "class_role": "Patrol, anti-piracy, high-speed interception, frontier security",
-    "class_key_features": [
-      "High-speed sublight engines",
-      "Reinforced hull for boarding",
-      "Hybrid energy/projectile weapons"
-    ],
-    "class_typical_complement": 180
-  },
+  "updated_at": "2026-11-30",
+  "class_entity_id": "cls_vanguard_battleship",
   "identity_key_note": "entity_id added 2026-08-09 (canon-identity-key-unification). mobile_asset records historically keyed identity as canonical_id while the other 166 canon records use entity_id, so any tool indexing only entity_id silently skipped every vessel. Both keys hold the same value; canonical_id is retained for back-compat with readers that depend on it (e.g. tools/character_capsule_adapter.py).",
   "commanding_officer": "Captain Mara Velthis",
   "recovered_profile": {
@@ -60,5 +52,47 @@
   "equipment_ids": [
     "eq_valr_99"
   ],
-  "referent_closure_note": "Its recent_actions named the Battle of Tevrak’s Gate and the integrated combat AI VALR-99; both now have records (2026-08-09 naming batch)."
+  "referent_closure_note": "Its recent_actions named the Battle of Tevrak’s Gate and the integrated combat AI VALR-99; both now have records (2026-08-09 naming batch).",
+  "ace_field_revisions": [
+    {
+      "basis": "Owner ruling: the Vanguard battleship is a separate class from the Vanguard-Class frigate. The World Bible names Valiant Spear a Vanguard-Class Battleship, so it moves to cls_vanguard_battleship. Its derived_capabilities were extrapolated from the frigate class and no longer apply.",
+      "changes": [
+        {
+          "field": "class_entity_id",
+          "prior_value": "cls_vanguard",
+          "value": "cls_vanguard_battleship"
+        },
+        {
+          "field": "class_id",
+          "prior_value": "CLASS-VANGUARD-01",
+          "value": "CLASS-VANGUARD-BB-01"
+        },
+        {
+          "field": "derived_capabilities",
+          "prior_value": {
+            "basis": "Extrapolated from the vessel's canonical class (cls_vanguard, Vanguard-Class) per the reconciliation principle: a vessel inherits its class's established role, features, and complement unless a vessel-specific source overrides.",
+            "class_key_features": [
+              "High-speed sublight engines",
+              "Reinforced hull for boarding",
+              "Hybrid energy/projectile weapons"
+            ],
+            "class_role": "Patrol, anti-piracy, high-speed interception, frontier security",
+            "class_typical_complement": 180
+          },
+          "removed": true,
+          "value": null
+        }
+      ],
+      "policy_ref": "ace.policy.l2.existing-record-field-completion.v1",
+      "query_id": "ace.query.field.df7ef5ef8e89c727a467",
+      "resolved_undetermined": [],
+      "ruling_ref": "RULING-VANGUARD-BATTLESHIP-CLASS (owner decision, thread 'Repair ACE and reconcile canon gaps', 2026-11-30)",
+      "source_refs": [
+        "canon/L2/world_bible/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md#5.2 (G.U.S. Valiant Spear — Class: Vanguard-Class Battleship)",
+        "archives/unzipped/Complete Archive 4_19 copy/galactic_union_core_ships_module (1).py (Union_Vanguard_Battleship)"
+      ],
+      "source_determination_id": "ace.determination.field.26a60d057aef230a7326",
+      "materialization_authority_ref": "travis:decision-cards-2026-11-30:vanguard-sentinel-gsb-uib"
+    }
+  ]
 }
