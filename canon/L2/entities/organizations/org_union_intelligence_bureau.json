@@ -21,14 +21,7 @@
   "tags": [
     "world_bible"
   ],
-  "conflict_flags": [
-    {
-      "flag": "gsb_uib_directorship",
-      "detail": "char_sarina_vael heads this agency under its superseded draft name (GSB) while char_callan_deyrus heads it under the canonical name. Both character records already carry this flag; the agency record now carries it too, with the attested GSB phrasing in gsb_relationship_evidence.",
-      "detected": "2026-08-27",
-      "pass": "Prose-Claim Ledger Reconciliation — org_union_intelligence_bureau, 2026-08-27"
-    }
-  ],
+  "conflict_flags": [],
   "role": null,
   "organization_ids": [],
   "org_type": "intelligence",
@@ -47,7 +40,15 @@
     "recorded_role": "Head of Union Intelligence Bureau (UIB)",
     "note": "event_debate_at_tkaras records him as \"Union Intelligence officer Deyrus\" and states the depth of his involvement is not established. The prose consistently titles him Director across five independent claims, which is what the character record already carries.",
     "source": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
-    "pass": "Prose-Claim Ledger Reconciliation — org_union_intelligence_bureau, 2026-08-27"
+    "pass": "Prose-Claim Ledger Reconciliation — org_union_intelligence_bureau, 2026-08-27",
+    "former_heads": [
+      {
+        "character_id": "char_sarina_vael",
+        "note": "Held the office under the agency's earlier name.",
+        "ruling_ref": "RULING-GSB-UIB-DIRECTOR-SEQUENCE (owner decision, thread 'Repair ACE and reconcile canon gaps', 2026-11-30)",
+        "title": "Director of the Galactic Security Bureau (GSB)"
+      }
+    ]
   },
   "operations": {
     "covert_action": "Runs covert operations to secure relics capable of destabilising the balance of power.",
@@ -100,5 +101,71 @@
     "event_debate_at_tkaras",
     "event_operation_silent_dagger"
   ],
-  "updated_at": "2026-08-27"
+  "updated_at": "2026-11-30",
+  "ace_field_revisions": [
+    {
+      "basis": "Owner ruling on the GSB/UIB directorship: sequence. The GSB is the agency's earlier name, Sarina Vael its earlier director, and Callan Deyrus the current head. This clears the gsb_uib_directorship flag.",
+      "changes": [
+        {
+          "field": "conflict_flags",
+          "prior_value": [
+            {
+              "detail": "char_sarina_vael heads this agency under its superseded draft name (GSB) while char_callan_deyrus heads it under the canonical name. Both character records already carry this flag; the agency record now carries it too, with the attested GSB phrasing in gsb_relationship_evidence.",
+              "detected": "2026-08-27",
+              "flag": "gsb_uib_directorship",
+              "pass": "Prose-Claim Ledger Reconciliation — org_union_intelligence_bureau, 2026-08-27"
+            }
+          ],
+          "value": []
+        },
+        {
+          "field": "former_names",
+          "prior_value": null,
+          "value": [
+            "Galactic Security Bureau (GSB)"
+          ]
+        },
+        {
+          "field": "leadership",
+          "prior_value": {
+            "head": "char_callan_deyrus",
+            "note": "event_debate_at_tkaras records him as \"Union Intelligence officer Deyrus\" and states the depth of his involvement is not established. The prose consistently titles him Director across five independent claims, which is what the character record already carries.",
+            "pass": "Prose-Claim Ledger Reconciliation — org_union_intelligence_bureau, 2026-08-27",
+            "recorded_role": "Head of Union Intelligence Bureau (UIB)",
+            "source": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
+            "title_in_source": "Director Callan Deyrus (Union Intelligence)"
+          },
+          "value": {
+            "former_heads": [
+              {
+                "character_id": "char_sarina_vael",
+                "note": "Held the office under the agency's earlier name.",
+                "ruling_ref": "RULING-GSB-UIB-DIRECTOR-SEQUENCE (owner decision, thread 'Repair ACE and reconcile canon gaps', 2026-11-30)",
+                "title": "Director of the Galactic Security Bureau (GSB)"
+              }
+            ],
+            "head": "char_callan_deyrus",
+            "note": "event_debate_at_tkaras records him as \"Union Intelligence officer Deyrus\" and states the depth of his involvement is not established. The prose consistently titles him Director across five independent claims, which is what the character record already carries.",
+            "pass": "Prose-Claim Ledger Reconciliation — org_union_intelligence_bureau, 2026-08-27",
+            "recorded_role": "Head of Union Intelligence Bureau (UIB)",
+            "source": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
+            "title_in_source": "Director Callan Deyrus (Union Intelligence)"
+          }
+        }
+      ],
+      "policy_ref": "ace.policy.l2.existing-record-field-completion.v1",
+      "query_id": "ace.query.field.86ad87c956caa2850c05",
+      "resolved_undetermined": [],
+      "ruling_ref": "RULING-GSB-UIB-DIRECTOR-SEQUENCE (owner decision, thread 'Repair ACE and reconcile canon gaps', 2026-11-30)",
+      "source_refs": [
+        "archives/unzipped/Complete Archive 4_19 copy/conversations.json ('MAS - Glactic Union': GSB and Sarina Vael 2025-03-12..15; Union Intelligence Bureau and Callan Deyrus from 2025-03-18)",
+        "canon/L2/marshals_sentinels/ARCHIVE_MINING_ADDENDUM__2026-07-20.md (superseded-draft note: GSB -> UIB)"
+      ],
+      "source_determination_id": "ace.determination.field.4964a22fdc54773256cb",
+      "materialization_authority_ref": "travis:decision-cards-2026-11-30:vanguard-sentinel-gsb-uib"
+    }
+  ],
+  "former_names": [
+    "Galactic Security Bureau (GSB)"
+  ]
 }

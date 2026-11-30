@@ -1,0 +1,112 @@
+{
+  "ace_provenance": {
+    "generation_policy_ref": "ace.policy.l2.generic-native-entity-completion.v1",
+    "materialization_authority_ref": "travis:decision-cards-2026-11-30:vanguard-sentinel-gsb-uib",
+    "materializer_version": "0.11.0",
+    "query_id": "ace.query.entity.66821d7ff4acb3708c24",
+    "source_determination_id": "ace.determination.entity.e8ea245219379e9818cb"
+  },
+  "aliases": [],
+  "certainty": "CANON",
+  "class_id": "CLASS-SENTINEL-HUNTER-01",
+  "distinct_from": {
+    "cls_sentinel": "Sentinel-Class (World Bible \u00a75.1) is the special-operations carrier with about 450 crew. This hunter line shares the Sentinel name but is a separate covert strike class."
+  },
+  "division": "covert_strike",
+  "doc_sources": [
+    "archives/unzipped/Complete Archive 4_19 copy/galactic_union_core_ships_module (1).py (Sentinel_Hunter_Vessel: Name 'Sentinel-Class Hunter Vessel', Class 'Covert Strike Ship (Top-Secret)', Allegiance 'Galactic Union \u2013 Sentinel Operations Division')"
+  ],
+  "entity_id": "cls_sentinel_hunter",
+  "entity_kind": "ship_class",
+  "equipment_ids": [
+    "eq_sentinel_ghost_v37"
+  ],
+  "faction_bindings": [
+    "galactic_union"
+  ],
+  "location_refs": [
+    "loc_kaelor_shadow_ring"
+  ],
+  "name": "Sentinel-Class Hunter Vessel",
+  "naming_receipt": {
+    "aliases": [],
+    "candidate_set": [
+      "Sentinel-Class Hunter Vessel"
+    ],
+    "canonical_name": "Sentinel-Class Hunter Vessel",
+    "collisions_checked": 244,
+    "protocol": "GUMAS_NAMING_PROTOCOL_v0.1",
+    "receipt_version": "1.0",
+    "registry_digest": "f04d85be6a07f7cd79339fd553c33044562a7bb2adf5bacff2b9235d952f3693",
+    "rejected_candidates": [],
+    "request": {
+      "constraints": {
+        "candidate": "Sentinel-Class Hunter Vessel",
+        "max_warnings": 128
+      },
+      "entity_id": "cls_sentinel_hunter",
+      "entity_type": "SHIP",
+      "faction_context": null,
+      "region_context": null,
+      "register": "FORMAL",
+      "seed_hint": null
+    },
+    "selection_mode": "generated",
+    "signature": {
+      "cadence": {
+        "initials": "schv",
+        "terminal": "el",
+        "token_count": 4,
+        "token_lengths": [
+          8,
+          5,
+          6,
+          6
+        ],
+        "vowel_groups": [
+          3,
+          1,
+          2,
+          2
+        ]
+      },
+      "normalized": "sentinelclasshuntervessel",
+      "phonetic_key": "sntnlklshn",
+      "root": "vessel",
+      "seed": 13823124799009961046,
+      "warnings": [
+        {
+          "entity_id": "ace.occupancy.6cdbe5aa2323b92e",
+          "kind": "root",
+          "level": "WARN",
+          "name": "Dark Star Vessel"
+        }
+      ]
+    }
+  },
+  "notes": "Constitutive ACE completion under ace.policy.l2.generic-native-entity-completion.v1.",
+  "operating_division": "Galactic Union \u2013 Sentinel Operations Division",
+  "provenance_note": "This profile was attached to cls_sentinel on 2026-08-09. It moved here under the owner ruling because the archive labels it a separate Covert Strike Ship.",
+  "recovered_profile": {
+    "adaptive_evolution": "Modifies tactics in response to enemy cyberdefenses and fleet patterns",
+    "core_directives": "Covert Surveillance, High-Value Target Elimination, AI Network Infiltration",
+    "crew_complement": "40 specialized operatives",
+    "key_systems": {
+      "Cyberwarfare_Suite": "Black ICE Subroutines, Deep Infiltration AI (Sentinel Ghost v3.7)",
+      "Defensive_Capabilities": "Phase-Shift Cloaking, Hull-Embedded Reactive Stealth Armor",
+      "Primary_Weapons": "Twin Plasma Lances & Precision Railgun Array",
+      "Propulsion": "Quantum Pulse Drive with Silent Warp Signature Masking",
+      "Support_Craft": "2 Micro-Infiltration Pods, 1 Automated Extraction Drone"
+    },
+    "recent_actions": "Disrupted PMC blacksite operations in the Kaelor Shadow Ring",
+    "reputation": "Classified: Confirmed Kill Record (Unreleased); High Clearance Use Only",
+    "source": "archives/unzipped/Complete Archive 4_19 copy/galactic_union_core_ships_module (1).py",
+    "traits": "Stealth Infiltration, Adaptive Combat, Autonomous Intelligence"
+  },
+  "role": "Covert strike ship: covert surveillance, high-value target elimination, AI network infiltration",
+  "ruling_ref": "RULING-SENTINEL-HUNTER-CLASS (owner decision, thread 'Repair ACE and reconcile canon gaps', 2026-11-30)",
+  "security_classification": "Top-Secret",
+  "status": "active",
+  "typical_complement": 40,
+  "typical_complement_basis": "Archived class profile: '40 specialized operatives'."
+}
