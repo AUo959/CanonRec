@@ -15,7 +15,7 @@
   "allegiance": "galactic_union",
   "location_type": "moving",
   "home_port": null,
-  "class_id": "cls_aegis",
+  "class_id": "CLASS-AEGIS-01",
   "commanding_officer_id": null,
   "role": "Union warship in the Kaelor’s Rift order of battle",
   "battle_record": "Fought a broadside duel against the AI dreadnoughts alongside the Warspite in Phase One. No further fate recorded.",
@@ -36,7 +36,9 @@
   "doc_sources": [
     "archives/.../conversations.json (Captain’s Log — Fleet Date 4913.19, Battle of Kaelor’s Rift); see event_battle_of_kaelors_rift",
     "archives/unzipped/Complete Archive 4_19 copy/conversations.json (MAS - Glactic Union: Captain's Log — Fleet Date 4913.11, Battle of Outpost Theta: 'The battlecruisers G.U.S. Warspite, G.U.S. Indomitable, and G.U.S. Reliant')",
-    "canon/L2/world_bible/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md#5.1 (Complete Fleet Registry: Aegis-Class is the only Battlecruiser division class)"
+    "canon/L2/world_bible/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md#5.1 (Complete Fleet Registry: Aegis-Class is the only Battlecruiser division class)",
+    "canon/L2/entities/ship_classes/cls_aegis.json (entity_id cls_aegis, class_id CLASS-AEGIS-01)",
+    "canon/L2/entities/mobile_assets/vessel_gu_003.json (class_id CLASS-AEGIS-01, class_entity_id cls_aegis: the registry convention)"
   ],
   "promotion_pass": "L2 Naming Admission — recovered-source batch closure — 2026-08-09",
   "locked_at": "2026-08-09T00:00:00Z",
@@ -79,6 +81,32 @@
       ],
       "source_determination_id": "ace.determination.field.4baab34691e6eeaf6b4e",
       "materialization_authority_ref": "travis:thread-decision-2026-11-30:A-then-B"
+    },
+    {
+      "basis": "Link normalization only: CanonRec #18 recorded the Aegis class entity id in class_id. Registry vessels carry the class code in class_id and the class record id in class_entity_id, so this restores that convention without changing the class.",
+      "changes": [
+        {
+          "field": "class_entity_id",
+          "prior_value": null,
+          "value": "cls_aegis"
+        },
+        {
+          "field": "class_id",
+          "prior_value": "cls_aegis",
+          "value": "CLASS-AEGIS-01"
+        }
+      ],
+      "policy_ref": "ace.policy.l2.existing-record-field-completion.v1",
+      "query_id": "ace.query.field.7657a99cc895a40c526c",
+      "resolved_undetermined": [],
+      "ruling_ref": "CLEANUP-VESSEL-CLASS-LINKS (owner approval of the ACE cleanup pass, 2026-11-30)",
+      "source_refs": [
+        "canon/L2/entities/ship_classes/cls_aegis.json (entity_id cls_aegis, class_id CLASS-AEGIS-01)",
+        "canon/L2/entities/mobile_assets/vessel_gu_003.json (class_id CLASS-AEGIS-01, class_entity_id cls_aegis: the registry convention)"
+      ],
+      "source_determination_id": "ace.determination.field.cb1e238322ec28e04ee8",
+      "materialization_authority_ref": "travis:thread-approval-2026-11-30:ace-cleanup-pass"
     }
-  ]
+  ],
+  "class_entity_id": "cls_aegis"
 }
