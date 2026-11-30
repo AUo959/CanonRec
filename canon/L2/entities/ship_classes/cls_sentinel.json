@@ -34,38 +34,13 @@
   "doc_sources": [
     "canon/L2/fleet/L2_GUMAS_SHIP_REGISTRY__v1.0.md",
     "canon/L2/fleet/ (registry landed 2026-07-21)",
-    "reports (root): judicator_prime_context_report__2026-07-21.md"
+    "reports (root): judicator_prime_context_report__2026-07-21.md",
+    "archives/unzipped/Complete Archive 4_19 copy/galactic_union_core_ships_module (1).py (Sentinel_Hunter_Vessel: Class 'Covert Strike Ship (Top-Secret)')"
   ],
   "promotion_pass": "Judicator Prime Promotion Pass — Fleet Class Records — 2026-07-21",
   "locked_at": "2026-07-21T00:00:00Z",
   "notes": "Ship-class record created from the L2 GUMAS Ship Registry v1.0 (landed in CanonRec by this pass, RULING-SHIP-REGISTRY). typical_complement is the CLASS baseline and is APPROX; individual vessels may differ — where a vessel states its own crew figure, the vessel figure governs (RULING-JUDICATOR-CREW-COUNT, owner 2026-07-21).",
-  "recovered_profile": {
-    "traits": "Stealth Infiltration, Adaptive Combat, Autonomous Intelligence",
-    "reputation": "Classified: Confirmed Kill Record (Unreleased); High Clearance Use Only",
-    "crew_complement": "40 specialized operatives",
-    "key_systems": {
-      "Primary_Weapons": "Twin Plasma Lances & Precision Railgun Array",
-      "Defensive_Capabilities": "Phase-Shift Cloaking, Hull-Embedded Reactive Stealth Armor",
-      "Propulsion": "Quantum Pulse Drive with Silent Warp Signature Masking",
-      "Support_Craft": "2 Micro-Infiltration Pods, 1 Automated Extraction Drone",
-      "Cyberwarfare_Suite": "Black ICE Subroutines, Deep Infiltration AI (Sentinel Ghost v3.7)"
-    },
-    "recent_actions": "Disrupted PMC blacksite operations in the Kaelor Shadow Ring",
-    "core_directives": "Covert Surveillance, High-Value Target Elimination, AI Network Infiltration",
-    "adaptive_evolution": "Modifies tactics in response to enemy cyberdefenses and fleet patterns",
-    "source": "archives/unzipped/Complete Archive 4_19 copy/galactic_union_core_ships_module (1).py",
-    "pass": "Archive Ship-Profile Reconciliation — 2026-08-09",
-    "basis": "Recovered verbatim from the archived core-ship-profiles module; non-conflicting discovered detail, reconciled per the standing rule.",
-    "note": "The archived entry is a CLASS profile (\"Sentinel-Class Hunter Vessel\"), not a named ship, so it reconciles onto the class record. Vessels of this class (e.g. vessel_gu_002 Umbra Stalker) already derive capabilities from here."
-  },
-  "updated_at": "2026-08-27",
-  "location_refs": [
-    "loc_kaelor_shadow_ring"
-  ],
-  "equipment_ids": [
-    "eq_sentinel_ghost_v37"
-  ],
-  "referent_closure_note": "Its recent_actions named the Kaelor Shadow Ring and the deep-infiltration AI Sentinel Ghost v3.7; both now have records (2026-08-09 naming batch).",
+  "updated_at": "2026-11-30",
   "doctrinal_use": {
     "marshal_support": "The Marshals often operate with Sentinel-class support as part of their doctrine.",
     "consistency": "Coheres with the recorded class role — covert operations, rapid Sentinel deployment, counterinsurgency — and with org_union_marshals deploying Sentinel-Class operators as a top-tier capability.",
@@ -86,5 +61,77 @@
     "excluded": "Two production prompts asking which topic to develop next.",
     "pass": "Prose-Claim Ledger Reconciliation — cls_sentinel, 2026-08-27",
     "recorded": "2026-08-27"
-  }
+  },
+  "ace_field_revisions": [
+    {
+      "basis": "Owner ruling: the 40-operative Sentinel-Class Hunter Vessel is a separate covert strike class. Its archived profile, and the equipment and location references taken from it, move to cls_sentinel_hunter. The carrier keeps its World Bible role and 450 complement.",
+      "changes": [
+        {
+          "field": "related_class_ids",
+          "prior_value": null,
+          "value": [
+            "cls_sentinel_hunter"
+          ]
+        },
+        {
+          "field": "recovered_profile",
+          "prior_value": {
+            "adaptive_evolution": "Modifies tactics in response to enemy cyberdefenses and fleet patterns",
+            "basis": "Recovered verbatim from the archived core-ship-profiles module; non-conflicting discovered detail, reconciled per the standing rule.",
+            "core_directives": "Covert Surveillance, High-Value Target Elimination, AI Network Infiltration",
+            "crew_complement": "40 specialized operatives",
+            "key_systems": {
+              "Cyberwarfare_Suite": "Black ICE Subroutines, Deep Infiltration AI (Sentinel Ghost v3.7)",
+              "Defensive_Capabilities": "Phase-Shift Cloaking, Hull-Embedded Reactive Stealth Armor",
+              "Primary_Weapons": "Twin Plasma Lances & Precision Railgun Array",
+              "Propulsion": "Quantum Pulse Drive with Silent Warp Signature Masking",
+              "Support_Craft": "2 Micro-Infiltration Pods, 1 Automated Extraction Drone"
+            },
+            "note": "The archived entry is a CLASS profile (\"Sentinel-Class Hunter Vessel\"), not a named ship, so it reconciles onto the class record. Vessels of this class (e.g. vessel_gu_002 Umbra Stalker) already derive capabilities from here.",
+            "pass": "Archive Ship-Profile Reconciliation — 2026-08-09",
+            "recent_actions": "Disrupted PMC blacksite operations in the Kaelor Shadow Ring",
+            "reputation": "Classified: Confirmed Kill Record (Unreleased); High Clearance Use Only",
+            "source": "archives/unzipped/Complete Archive 4_19 copy/galactic_union_core_ships_module (1).py",
+            "traits": "Stealth Infiltration, Adaptive Combat, Autonomous Intelligence"
+          },
+          "removed": true,
+          "value": null
+        },
+        {
+          "field": "equipment_ids",
+          "prior_value": [
+            "eq_sentinel_ghost_v37"
+          ],
+          "removed": true,
+          "value": null
+        },
+        {
+          "field": "location_refs",
+          "prior_value": [
+            "loc_kaelor_shadow_ring"
+          ],
+          "removed": true,
+          "value": null
+        },
+        {
+          "field": "referent_closure_note",
+          "prior_value": "Its recent_actions named the Kaelor Shadow Ring and the deep-infiltration AI Sentinel Ghost v3.7; both now have records (2026-08-09 naming batch).",
+          "removed": true,
+          "value": null
+        }
+      ],
+      "policy_ref": "ace.policy.l2.existing-record-field-completion.v1",
+      "query_id": "ace.query.field.96601b713287b7ae1b44",
+      "resolved_undetermined": [],
+      "ruling_ref": "RULING-SENTINEL-HUNTER-CLASS (owner decision, thread 'Repair ACE and reconcile canon gaps', 2026-11-30)",
+      "source_refs": [
+        "archives/unzipped/Complete Archive 4_19 copy/galactic_union_core_ships_module (1).py (Sentinel_Hunter_Vessel: Class 'Covert Strike Ship (Top-Secret)')"
+      ],
+      "source_determination_id": "ace.determination.field.cd6fd37ebf13369c6047",
+      "materialization_authority_ref": "travis:decision-cards-2026-11-30:vanguard-sentinel-gsb-uib"
+    }
+  ],
+  "related_class_ids": [
+    "cls_sentinel_hunter"
+  ]
 }
