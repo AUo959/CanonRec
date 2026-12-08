@@ -1,0 +1,212 @@
+{
+  "answer": {
+    "fields": [
+      {
+        "canon_target_ref": null,
+        "constraint_refs": [
+          "ace.policy.true-conflict.fail-closed.v1"
+        ],
+        "field_path": "ship.class_id",
+        "origin": "retrieved",
+        "producer_refs": [
+          "ace.capability.canonrec.retrieve.claims"
+        ],
+        "run_receipt_refs": [
+          "evidence/canon_claims.json"
+        ],
+        "source_refs": [
+          "canon/L2/entities/mobile_assets/vessel_gu_reliant.json"
+        ],
+        "value": "cls_aegis"
+      }
+    ],
+    "no_prior_record": false,
+    "summary": "ACE retrieved one unambiguous committed canonical value for ship.class_id from 1 supporting claim(s); no repository mutation occurred.",
+    "supersedes_determination_refs": []
+  },
+  "answer_contract": {
+    "compiler_version": "ace-answer-contract-canon-resolution-0.3.3",
+    "coverage": [
+      {
+        "field_refs": [
+          "ship.class_id"
+        ],
+        "producer_refs": [
+          "ace.capability.canonrec.retrieve.claims"
+        ],
+        "reason": "At least one accepted committed canonical claim was found.",
+        "requirement_id": "ace.semantic.canon.authoritative_evidence",
+        "status": "satisfied"
+      },
+      {
+        "field_refs": [
+          "ship.class_id"
+        ],
+        "producer_refs": [
+          "ace.capability.canonrec.retrieve.claims"
+        ],
+        "reason": "No unresolved mutually exclusive authoritative scalar claim was silently selected.",
+        "requirement_id": "ace.semantic.canon.conflict_integrity",
+        "status": "satisfied"
+      }
+    ],
+    "overall_status": "complete"
+  },
+  "baselines": [
+    {
+      "authority_role": "control_plane",
+      "commit_sha": "d3daad754370a9879a0ea72f67013801b770b26c",
+      "repository": "root"
+    },
+    {
+      "authority_role": "canon",
+      "commit_sha": "509d577f77a6e321246d80477abc39dcb03d5dd3",
+      "repository": "CanonRec"
+    },
+    {
+      "authority_role": "runtime",
+      "commit_sha": "b68c4717332f57b5bca0d07e06b448380ad3b76d",
+      "repository": "aurora-cloudbank-symbolic-main"
+    }
+  ],
+  "blockers": [],
+  "conflicts": [],
+  "created_at": "2026-11-30T13:22:04.271200Z",
+  "determination_id": "ace.determination.canon.1d95397cc60c3ee763ef",
+  "engine": {
+    "contract_ref": "catalog/contracts/aurora_ace_contract_v0_1.json",
+    "engine_id": "aurora_ace",
+    "engine_version": "0.1.0",
+    "execution_mode": "read_only"
+  },
+  "integrity": {
+    "answer_sha256": "59a2192a4134f7269f993f25e0a5841029e14a56f9d9ef804b5698cb35f795a1",
+    "artifact_sha256s": [
+      "e5160e6ef09b39117552b30bac05d71ec017897317c1d429645f7c4b0717e142",
+      "225e5090ea6a90a4c7bb884df70e9a010c120e7e023a80491544e4fddbb9f2df",
+      "97339042d630a60deb062a1dbee805313aaf85c6b6feebe1c8727dd611ef46bd"
+    ],
+    "capability_manifest_sha256s": [
+      "a40cdc885d5f589007b726ae826fb1f1e63e9b31ed00982f299f2d5d1c870f50"
+    ],
+    "prior_determination_digest": null,
+    "query_sha256": "c3a7a45010b96433db6dddca75e130b92ed99c9349a084edeb5ba8a822bdb828",
+    "semantic_answer_sha256": "59a2192a4134f7269f993f25e0a5841029e14a56f9d9ef804b5698cb35f795a1",
+    "semantic_digest_policy_ref": "ace.policy.semantic-digest.exclude-volatile-v1"
+  },
+  "materialization": {
+    "commit_ready_packet_ref": null,
+    "commit_sha": null,
+    "gate_policy_ref": null,
+    "status": "not_required",
+    "target_paths": [],
+    "target_repository": null
+  },
+  "plan": {
+    "plan_id": "ace.plan.canon.6d378913de1af6d0",
+    "rejected_capability_refs": [],
+    "selection_basis": [
+      "specialist_first",
+      "explicit_canonrec_evidence",
+      "read_only"
+    ],
+    "steps": [
+      {
+        "artifact_output_sha256": "11783093c54a45b4078547d0bd72a31b989703280666fb26ac82c0a4aa942c9b",
+        "capability_id": "ace.capability.canonrec.retrieve.claims",
+        "consumes": [
+          "query.subject.context.evidence_refs"
+        ],
+        "depends_on": [],
+        "duration_ms": 0.0,
+        "manifest_sha256": "a40cdc885d5f589007b726ae826fb1f1e63e9b31ed00982f299f2d5d1c870f50",
+        "output_sha256": "11783093c54a45b4078547d0bd72a31b989703280666fb26ac82c0a4aa942c9b",
+        "produces": [
+          "evidence/canon_claims.json"
+        ],
+        "repository_sha": "d3daad754370a9879a0ea72f67013801b770b26c",
+        "run_receipt_ref": "evidence/canon_claims.json",
+        "seed": null,
+        "semantic_output_sha256": "11783093c54a45b4078547d0bd72a31b989703280666fb26ac82c0a4aa942c9b",
+        "side_effects_observed": [],
+        "status": "succeeded",
+        "step_id": "ace.step.canon.retrieve",
+        "tool_native_statuses": {},
+        "tool_run_id": "ace-run-canon-retrieve",
+        "volatile_output_fields": []
+      }
+    ]
+  },
+  "projections": [
+    {
+      "collapsed_row_count": 0,
+      "membership_receipt_ref": "evidence/canon_claims.json",
+      "projected_member_count": 1,
+      "projection_id": "ace.projection.canon.claims.42378dc72c30ee81",
+      "projection_sha256": "42378dc72c30ee819282791a8322a54704a1dd01ea221995990e5062d658837f",
+      "projection_type": "raw_evidence_index",
+      "source_commit_sha": "509d577f77a6e321246d80477abc39dcb03d5dd3",
+      "source_member_count": 1,
+      "source_repository": "CanonRec",
+      "source_semantic_sha256": "42378dc72c30ee819282791a8322a54704a1dd01ea221995990e5062d658837f",
+      "transform_id": "ace.transform.explicit_canon_claim_projection",
+      "transform_version": "0.3.3",
+      "unresolved_relation_count": 0
+    }
+  ],
+  "query_id": "ace.query.canon.a36461bc6744dbab2e73",
+  "record_type": "ace_determination_receipt",
+  "replay": {
+    "deterministic": true,
+    "non_replayable_reasons": [],
+    "replay_command": "python3 tools/aurora_ace.py resolve --query query_envelope.json --out <new-output-directory>",
+    "replayable": true,
+    "required_artifact_refs": [
+      "query_envelope.json",
+      "capability_index.json",
+      "evidence/canon_claims.json"
+    ]
+  },
+  "schema_version": "0.1.1",
+  "simulation_mode": "not_applicable",
+  "status": "RETRIEVED_CANON",
+  "subject_refs": [
+    "vessel_gu_reliant"
+  ],
+  "transactions": [],
+  "validation": {
+    "gates": [
+      {
+        "finding_codes": [],
+        "gate_id": "canon_evidence_scope",
+        "receipt_refs": [
+          "evidence/canon_claims.json"
+        ],
+        "status": "pass",
+        "summary": "Only explicitly declared CanonRec JSON paths were read and every source hash was recorded.",
+        "validator_ref": "aurora_ace.validation.explicit_canonrec_scope"
+      },
+      {
+        "finding_codes": [],
+        "gate_id": "canon_mutation_boundary",
+        "receipt_refs": [
+          "evidence/canon_claims.json"
+        ],
+        "status": "pass",
+        "summary": "Retrieval, derivation, and conflict detection performed no repository or runtime mutation.",
+        "validator_ref": "aurora_ace.validation.read_only_no_materialization"
+      },
+      {
+        "finding_codes": [],
+        "gate_id": "canon_answer_coverage",
+        "receipt_refs": [
+          "evidence/canon_claims.json"
+        ],
+        "status": "pass",
+        "summary": "The terminal state accounts for every accepted canonical claim in the scoped evidence set.",
+        "validator_ref": "aurora_ace.validation.canon_answer_contract"
+      }
+    ],
+    "overall_status": "pass"
+  }
+}

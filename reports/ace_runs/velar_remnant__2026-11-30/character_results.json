@@ -1,0 +1,104 @@
+[
+  {
+    "id": "kryss_retrieval",
+    "rc": 0,
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "status_receipt": "EXECUTION_BLOCKED",
+    "blockers": [
+      {
+        "blocker_id": "ace.blocker.character.no-existing-record.7666c8b18925",
+        "capability_ref": "ace.capability.canonrec.retrieve.character",
+        "kind": "semantic_coverage_incomplete",
+        "reason": "No matching canonical character identity is present at the registered CanonRec baseline.",
+        "recovery_action": "If the referent is confirmed unrecorded, compile the normal specialist-first character completion flow."
+      }
+    ],
+    "materialization": "blocked"
+  },
+  {
+    "id": "kryss_completion",
+    "rc": 0,
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "canonical_id": "char_supreme_commander_of_the_velar_i_6ede14669b7a",
+    "canonical_name": "High Warden Kryss Varnai",
+    "aliases": [],
+    "name_provenance": {
+      "admission": "NameService forced candidate; collision analysis applied, no name generated",
+      "basis": "Name recovered verbatim from the owner's 2025-03 Character & Lore Thread; staged as char_kryss_varnai.canonical_name in CanonRec staging/velar_remnant__2026-11-29.",
+      "mode": "recovered_source",
+      "source_refs": [
+        "CanonRec:staging/velar_remnant__2026-11-29/entities/char_kryss_varnai.json",
+        "owner 2025-03 [Character & Lore Thread] v1.0.0 \u2014 Velar Imperium Faction Genesis & Cultural Expansion (2025-03-23)"
+      ]
+    },
+    "selection_mode": "generated",
+    "status_receipt": "EXECUTION_BLOCKED",
+    "blockers": [
+      {
+        "blocker_id": "ace.blocker.materialization-authority",
+        "capability_ref": "ace.capability.canonrec.materialize.entity",
+        "kind": "materialization_authority_missing",
+        "reason": "This invocation was authorized to implement and test ACE, not to write or commit CanonRec canon.",
+        "recovery_action": "Review and commit the exact commit-ready packet through the authorized CanonRec workflow."
+      }
+    ],
+    "materialization": "commit_ready"
+  },
+  {
+    "id": "daela_retrieval",
+    "rc": 0,
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "status_receipt": "EXECUTION_BLOCKED",
+    "blockers": [
+      {
+        "blocker_id": "ace.blocker.character.no-existing-record.eba21f351e4d",
+        "capability_ref": "ace.capability.canonrec.retrieve.character",
+        "kind": "semantic_coverage_incomplete",
+        "reason": "No matching canonical character identity is present at the registered CanonRec baseline.",
+        "recovery_action": "If the referent is confirmed unrecorded, compile the normal specialist-first character completion flow."
+      }
+    ],
+    "materialization": "blocked"
+  },
+  {
+    "id": "daela_completion",
+    "rc": 0,
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "canonical_id": "char_velar_high_operative_chief_of_im_a2901e6f7a27",
+    "canonical_name": "Mistress Daela Syrix",
+    "aliases": [],
+    "name_provenance": {
+      "admission": "NameService forced candidate; collision analysis applied, no name generated",
+      "basis": "Name recovered verbatim from the owner's 2025-03 Character & Lore Thread; staged as char_daela_syrix.canonical_name in CanonRec staging/velar_remnant__2026-11-29.",
+      "mode": "recovered_source",
+      "source_refs": [
+        "CanonRec:staging/velar_remnant__2026-11-29/entities/char_daela_syrix.json",
+        "owner 2025-03 [Character & Lore Thread] v1.0.0 \u2014 Velar Imperium Faction Genesis & Cultural Expansion (2025-03-23)"
+      ]
+    },
+    "selection_mode": "generated",
+    "status_receipt": "EXECUTION_BLOCKED",
+    "blockers": [
+      {
+        "blocker_id": "ace.blocker.materialization-authority",
+        "capability_ref": "ace.capability.canonrec.materialize.entity",
+        "kind": "materialization_authority_missing",
+        "reason": "This invocation was authorized to implement and test ACE, not to write or commit CanonRec canon.",
+        "recovery_action": "Review and commit the exact commit-ready packet through the authorized CanonRec workflow."
+      }
+    ],
+    "materialization": "commit_ready"
+  }
+]

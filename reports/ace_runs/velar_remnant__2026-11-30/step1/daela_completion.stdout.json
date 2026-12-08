@@ -1,0 +1,11 @@
+{
+  "answer": "No prior character record was supplied. ACE instantiated Mistress Daela Syrix as Velar High Operative; Chief Of Imperial Intelligence for Velar Imperium, generated a verified CharForge capsule, and produced a CanonRec-valid commit-ready entity packet.",
+  "invocation_id": "ace.invocation.interactive.1b12d651a356b7e6ea05",
+  "invocation_mode": "interactive",
+  "invocation_sidecar": "~/dev/aurora-ace-reviews/velar-remnant-20261130/step1/daela_completion.ace-invocation.json",
+  "materialization": "commit_ready",
+  "ok": true,
+  "packet": "~/dev/aurora-ace-reviews/velar-remnant-20261130/step1/daela_completion",
+  "status": "EXECUTION_BLOCKED",
+  "subject_type": "character"
+}

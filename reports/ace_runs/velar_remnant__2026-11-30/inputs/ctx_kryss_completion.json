@@ -1,0 +1,31 @@
+{
+  "subject_ref": "char_kryss_varnai",
+  "name": "High Warden Kryss Varnai",
+  "canonical_name": "High Warden Kryss Varnai",
+  "aliases": [
+    "Kryss Varnai",
+    "Varnai"
+  ],
+  "role": "Supreme Commander of the Velar Internal Security Arm (the Wardens)",
+  "faction_id": "velar_imperium",
+  "location_type": "velar_crescent",
+  "existence_status": "confirmed_unrecorded",
+  "origin_is_simulation": false,
+  "origin": "owner 2025-03 Character & Lore Thread (recovered source)",
+  "contextual_refs": [
+    "CanonRec:staging/velar_remnant__2026-11-29/entities/char_kryss_varnai.json",
+    "CanonRec:reports/RECONCILIATION_REPORT__2026-11-29__VELAR_REMNANT.md",
+    "char_virex_talvaren",
+    "char_daela_syrix",
+    "org_imperial_loyalists",
+    "polity_velar_imperium"
+  ],
+  "sourced_name": {
+    "name": "High Warden Kryss Varnai",
+    "source_refs": [
+      "CanonRec:staging/velar_remnant__2026-11-29/entities/char_kryss_varnai.json",
+      "owner 2025-03 [Character & Lore Thread] v1.0.0 \u2014 Velar Imperium Faction Genesis & Cultural Expansion (2025-03-23)"
+    ],
+    "basis": "Name recovered verbatim from the owner's 2025-03 Character & Lore Thread; staged as char_kryss_varnai.canonical_name in CanonRec staging/velar_remnant__2026-11-29."
+  }
+}

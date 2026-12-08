@@ -1,0 +1,37 @@
+{
+  "canonical_claim_count": 1,
+  "claims": [
+    {
+      "canonical": false,
+      "certainty": "SUPERSEDED",
+      "certainty_path": "typical_complement_certainty",
+      "claim_path": "typical_complement",
+      "claim_ref": "CanonRec:canon/L2/entities/ship_classes/cls_judicator.json#typical_complement",
+      "equivalence": "primary",
+      "source_ref": "canon/L2/entities/ship_classes/cls_judicator.json",
+      "source_sha256": "37c4677da15cd1fe0376e42c57f814c15e250070ffdb425886acb549c431d34c",
+      "value": 2500,
+      "value_sha256": "5a0b83e19c5750eed6d8d46cb858d15c956a657093c08afa53133c0fbe5f04fb"
+    },
+    {
+      "canonical": true,
+      "certainty": "CANON",
+      "certainty_path": "certainty",
+      "claim_path": "recovered_profile.crew_complement",
+      "claim_ref": "CanonRec:canon/L2/entities/mobile_assets/vessel_gu_001.json#recovered_profile.crew_complement",
+      "equivalence": "declared_equivalent",
+      "source_ref": "canon/L2/entities/mobile_assets/vessel_gu_001.json",
+      "source_sha256": "b5f0a7453a23f885a92d9d2fdb9ffda978485fccd4bff1306caa7fc3e4ba4eb2",
+      "value": "3,500+ personnel, including Fleet Admiral, AI Analysts, and Carrier Division",
+      "value_sha256": "e4713fc0f965de60d5bbc3bc9261a0a18090ceb3e1b13cfb031d01b55c0579a3"
+    }
+  ],
+  "field_path": "ship.crew_complement",
+  "skipped_sources": [
+    {
+      "reason": "missing claim_path typical_complement",
+      "source_ref": "canon/L2/entities/mobile_assets/vessel_gu_001.json"
+    }
+  ],
+  "subject_ref": "cls_judicator"
+}

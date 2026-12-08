@@ -1,0 +1,9 @@
+{
+  "subject_ref": "cls_sentinel",
+  "evidence_refs": [
+    "canon/L2/entities/ship_classes/cls_sentinel.json"
+  ],
+  "layers": [
+    "L2"
+  ]
+}
