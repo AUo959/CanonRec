@@ -1,0 +1,11 @@
+{
+  "answer": "No prior character record was supplied. ACE instantiated High Warden Kryss Varnai as Supreme Commander Of The Velar Internal Security Arm (The Wardens) for Velar Imperium, generated a verified CharForge capsule, and produced a CanonRec-valid commit-ready entity packet.",
+  "invocation_id": "ace.invocation.interactive.d780ce81871da0cddbf6",
+  "invocation_mode": "interactive",
+  "invocation_sidecar": "~/dev/aurora-ace-reviews/velar-remnant-20261130/step1/kryss_completion.ace-invocation.json",
+  "materialization": "commit_ready",
+  "ok": true,
+  "packet": "~/dev/aurora-ace-reviews/velar-remnant-20261130/step1/kryss_completion",
+  "status": "EXECUTION_BLOCKED",
+  "subject_type": "character"
+}

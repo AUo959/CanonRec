@@ -1,0 +1,9 @@
+{
+  "subject_ref": "org_imperial_loyalists",
+  "evidence_refs": [
+    "canon/L2/entities/organizations/org_imperial_loyalists.json"
+  ],
+  "layers": [
+    "L2"
+  ]
+}

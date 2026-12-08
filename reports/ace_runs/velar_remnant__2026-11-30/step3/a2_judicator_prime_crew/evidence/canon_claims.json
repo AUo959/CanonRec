@@ -1,0 +1,27 @@
+{
+  "canonical_claim_count": 0,
+  "claims": [
+    {
+      "canonical": false,
+      "certainty": "CANON",
+      "certainty_path": "certainty",
+      "claim_path": "crew_approx",
+      "claim_ref": "CanonRec:canon/L2/entities/mobile_assets/vessel_gu_001.json#crew_approx",
+      "equivalence": "primary",
+      "field_certainty": "APPROX",
+      "field_certainty_path": "crew_approx_certainty",
+      "source_ref": "canon/L2/entities/mobile_assets/vessel_gu_001.json",
+      "source_sha256": "b5f0a7453a23f885a92d9d2fdb9ffda978485fccd4bff1306caa7fc3e4ba4eb2",
+      "value": 12000,
+      "value_sha256": "c5d1866aabc15dda07995e73b08c4ccb514947dcd3a621cea851af5fe366f11b"
+    }
+  ],
+  "field_path": "ship.crew_complement",
+  "skipped_sources": [
+    {
+      "reason": "missing claim_path crew_approx",
+      "source_ref": "canon/L2/entities/ship_classes/cls_judicator.json"
+    }
+  ],
+  "subject_ref": "vessel_gu_001"
+}

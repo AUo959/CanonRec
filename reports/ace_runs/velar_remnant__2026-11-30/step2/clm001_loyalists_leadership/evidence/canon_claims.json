@@ -1,0 +1,20 @@
+{
+  "canonical_claim_count": 1,
+  "claims": [
+    {
+      "canonical": true,
+      "certainty": "CANON",
+      "certainty_path": "certainty",
+      "claim_path": "stance.leadership.status",
+      "claim_ref": "CanonRec:canon/L2/entities/organizations/org_imperial_loyalists.json#stance.leadership.status",
+      "equivalence": "primary",
+      "source_ref": "canon/L2/entities/organizations/org_imperial_loyalists.json",
+      "source_sha256": "55d24c963e7dcfc51bf314cf6fda35cdb90f137f50ad0eafaa9c352ba8f0e86d",
+      "value": "UNCONFIRMED linkage — the prose gives a surname only. Recorded as a claim, NOT written into a leadership_id field, because a surname is not identity evidence (cf. the Voss-Aurai / Lyra Voss mismatch).",
+      "value_sha256": "14da571063dc026012c8b26113935c3e9fa90cdb8791b3d0a3f49d2ccd0af412"
+    }
+  ],
+  "field_path": "organization.leadership_status",
+  "skipped_sources": [],
+  "subject_ref": "org_imperial_loyalists"
+}

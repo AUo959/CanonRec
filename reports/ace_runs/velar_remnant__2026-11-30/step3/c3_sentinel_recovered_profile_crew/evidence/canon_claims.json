@@ -1,0 +1,27 @@
+{
+  "canonical_claim_count": 0,
+  "claims": [
+    {
+      "canonical": false,
+      "certainty": "CANON",
+      "certainty_path": "certainty",
+      "claim_path": "typical_complement",
+      "claim_ref": "CanonRec:canon/L2/entities/ship_classes/cls_sentinel.json#typical_complement",
+      "equivalence": "declared_equivalent",
+      "field_certainty": "APPROX",
+      "field_certainty_path": "typical_complement_certainty",
+      "source_ref": "canon/L2/entities/ship_classes/cls_sentinel.json",
+      "source_sha256": "3117dc27a1bdbaa625ab6db84be5b375b274dd23575bf0837d56b971afd75ccb",
+      "value": 450,
+      "value_sha256": "83151157c10d85af7c84657c71c3e3603d955160f0526fce672481da83a2e090"
+    }
+  ],
+  "field_path": "ship.crew_complement",
+  "skipped_sources": [
+    {
+      "reason": "missing claim_path recovered_profile.crew_complement",
+      "source_ref": "canon/L2/entities/ship_classes/cls_sentinel.json"
+    }
+  ],
+  "subject_ref": "cls_sentinel"
+}

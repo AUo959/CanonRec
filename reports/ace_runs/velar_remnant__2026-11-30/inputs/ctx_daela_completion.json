@@ -1,0 +1,31 @@
+{
+  "subject_ref": "char_daela_syrix",
+  "name": "Mistress Daela Syrix",
+  "canonical_name": "Mistress Daela Syrix",
+  "aliases": [
+    "Daela Syrix",
+    "Syrix"
+  ],
+  "role": "Velar High Operative; Chief of Imperial Intelligence",
+  "faction_id": "velar_imperium",
+  "location_type": "velar_crescent",
+  "existence_status": "confirmed_unrecorded",
+  "origin_is_simulation": false,
+  "origin": "owner 2025-03 Character & Lore Thread (recovered source)",
+  "contextual_refs": [
+    "CanonRec:staging/velar_remnant__2026-11-29/entities/char_daela_syrix.json",
+    "CanonRec:reports/RECONCILIATION_REPORT__2026-11-29__VELAR_REMNANT.md",
+    "char_virex_talvaren",
+    "char_kryss_varnai",
+    "org_imperial_loyalists",
+    "polity_velar_imperium"
+  ],
+  "sourced_name": {
+    "name": "Mistress Daela Syrix",
+    "source_refs": [
+      "CanonRec:staging/velar_remnant__2026-11-29/entities/char_daela_syrix.json",
+      "owner 2025-03 [Character & Lore Thread] v1.0.0 \u2014 Velar Imperium Faction Genesis & Cultural Expansion (2025-03-23)"
+    ],
+    "basis": "Name recovered verbatim from the owner's 2025-03 Character & Lore Thread; staged as char_daela_syrix.canonical_name in CanonRec staging/velar_remnant__2026-11-29."
+  }
+}

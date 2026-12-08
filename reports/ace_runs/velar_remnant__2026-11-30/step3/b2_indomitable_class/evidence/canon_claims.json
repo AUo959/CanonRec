@@ -1,0 +1,20 @@
+{
+  "canonical_claim_count": 1,
+  "claims": [
+    {
+      "canonical": true,
+      "certainty": "CANON",
+      "certainty_path": "certainty",
+      "claim_path": "class_id",
+      "claim_ref": "CanonRec:canon/L2/entities/mobile_assets/vessel_gu_indomitable.json#class_id",
+      "equivalence": "primary",
+      "source_ref": "canon/L2/entities/mobile_assets/vessel_gu_indomitable.json",
+      "source_sha256": "2a145f42fcc93c601abdde70e1b2acbe8e6be8db47274133e6228333f7bdb3c3",
+      "value": "cls_aegis",
+      "value_sha256": "934e5840c7e39fccc54582e1624f1b54f3b17766babbb92765fe1ae3a79af4ec"
+    }
+  ],
+  "field_path": "ship.class_id",
+  "skipped_sources": [],
+  "subject_ref": "vessel_gu_indomitable"
+}

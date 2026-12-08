@@ -1,0 +1,187 @@
+{
+  "answer_contract": {
+    "compiler_version": "ace-answer-contract-character-retrieval-0.4.0",
+    "coverage_policy": "all_mandatory_semantics_satisfied",
+    "interpretation_basis": [
+      "question:existing_character_identity",
+      "retrieval:first",
+      "evidence:canonrec_character_capsules",
+      "relations:role_faction_location"
+    ],
+    "requirements": [
+      {
+        "acceptable_origins": [
+          "retrieved"
+        ],
+        "accepts_connective_rendering": false,
+        "accepts_state_derived": false,
+        "description": "Resolve a unique committed identity before any character generation is allowed.",
+        "minimum_evidence": [
+          "canonical_identity_record",
+          "identity_source_hash"
+        ],
+        "required": true,
+        "requirement_id": "ace.semantic.character.existing_identity",
+        "semantic_type": "existing_character_identity"
+      },
+      {
+        "acceptable_origins": [
+          "retrieved"
+        ],
+        "accepts_connective_rendering": false,
+        "accepts_state_derived": false,
+        "description": "Use role/faction/location relations to disambiguate identity anchors; never use relation-only evidence as silent identity equivalence.",
+        "minimum_evidence": [
+          "relation_match_receipt"
+        ],
+        "required": true,
+        "requirement_id": "ace.semantic.character.relation_disambiguation",
+        "semantic_type": "committed_relation_evidence"
+      }
+    ]
+  },
+  "baselines": [
+    {
+      "authority_role": "control_plane",
+      "commit_sha": "d3daad754370a9879a0ea72f67013801b770b26c",
+      "path": ".",
+      "repository": "root"
+    },
+    {
+      "authority_role": "canon",
+      "commit_sha": "509d577f77a6e321246d80477abc39dcb03d5dd3",
+      "path": "GUMAS_SIM_2.5/CanonRec",
+      "repository": "CanonRec"
+    },
+    {
+      "authority_role": "runtime",
+      "commit_sha": "b68c4717332f57b5bca0d07e06b448380ad3b76d",
+      "path": "GUMAS_SIM_2.5/Aurora_Sim_Architecture/aurora-cloudbank-symbolic-main",
+      "repository": "aurora-cloudbank-symbolic-main"
+    }
+  ],
+  "created_at": "2026-11-30T13:22:59.064576Z",
+  "execution_policy": {
+    "allowed_side_effects": [],
+    "budgets": {
+      "max_new_entities": 0,
+      "max_output_bytes": 1048576,
+      "max_tool_calls": 4,
+      "max_wall_seconds": 20
+    },
+    "delegation_policy_ref": null,
+    "mode": "read_only"
+  },
+  "generation_policy": {
+    "analytical_simulation_allowed": false,
+    "canonical_completion_allowed": false,
+    "connective_synthesis_policy": "disabled",
+    "constitutive_simulation_allowed": false,
+    "deterministic_required": true,
+    "prefer_existing_specialists": true,
+    "reserved_decision_policy_ref": "ace.policy.character-retrieval-first.v1",
+    "stable_seed": 808
+  },
+  "query_id": "ace.query.character.retrieve.56fb8e02a577d604900f",
+  "query_kind": "retrieve",
+  "question": "Resolve the existing Velar character daela for the Velar remnant pass",
+  "record_type": "ace_query_envelope",
+  "requested_outputs": [
+    {
+      "description": "Existing canonical identity and naming data if the referent is established.",
+      "field_path": "character.identity",
+      "preferred_capability_refs": [
+        "ace.capability.canonrec.retrieve.character"
+      ],
+      "required": true
+    },
+    {
+      "description": "Committed role, faction, location, and contextual relation evidence used for disambiguation.",
+      "field_path": "character.relations",
+      "preferred_capability_refs": [
+        "ace.capability.canonrec.enrich.character_relations"
+      ],
+      "required": true
+    },
+    {
+      "description": "Existing capsule knowledge/traits evidence where present; never generated on this path.",
+      "field_path": "character.background_and_traits",
+      "preferred_capability_refs": [
+        "ace.capability.canonrec.retrieve.character"
+      ],
+      "required": false
+    }
+  ],
+  "requester": {
+    "kind": "agent",
+    "requester_id": "claude-code",
+    "session_ref": null
+  },
+  "response_policy": {
+    "include_execution_plan": true,
+    "include_field_provenance": true,
+    "include_human_answer": true,
+    "include_replay_command": true
+  },
+  "schema_version": "0.1.1",
+  "scope": {
+    "layers": [
+      "L2"
+    ],
+    "repositories": [
+      "root",
+      "CanonRec"
+    ],
+    "target_paths": [],
+    "target_repository": null,
+    "temporal_basis": "explicit_commit_set"
+  },
+  "subject": {
+    "context": {
+      "aliases": [
+        "Daela Syrix",
+        "Syrix"
+      ],
+      "canonical_name": "Mistress Daela Syrix",
+      "contextual_refs": [
+        "CanonRec:staging/velar_remnant__2026-11-29/entities/char_daela_syrix.json",
+        "CanonRec:reports/RECONCILIATION_REPORT__2026-11-29__VELAR_REMNANT.md",
+        "char_virex_talvaren",
+        "char_kryss_varnai",
+        "org_imperial_loyalists",
+        "polity_velar_imperium"
+      ],
+      "existence_status": "known",
+      "faction_id": "velar_imperium",
+      "location_type": "undetermined",
+      "name": "Mistress Daela Syrix",
+      "origin": "owner 2025-03 Character & Lore Thread (recovered source)",
+      "origin_is_simulation": false,
+      "retrieval_preflight": {
+        "candidate_digest": "df3e65dc823cc8894d56d6a858eaff56ebfd00a3dd2f207fb3595310f82c95ff",
+        "direct_candidates": [],
+        "identity_anchor_present": true,
+        "normalized_name_anchors": [
+          "daelasyrix",
+          "mistressdaelasyrix",
+          "syrix"
+        ],
+        "relation_only_candidates": [],
+        "subject_ref": "char_daela_syrix"
+      },
+      "role": "Velar High Operative; Chief of Imperial Intelligence",
+      "subject_ref": "char_daela_syrix"
+    },
+    "contextual_refs": [
+      "CanonRec:staging/velar_remnant__2026-11-29/entities/char_daela_syrix.json",
+      "CanonRec:reports/RECONCILIATION_REPORT__2026-11-29__VELAR_REMNANT.md",
+      "char_virex_talvaren",
+      "char_kryss_varnai",
+      "org_imperial_loyalists",
+      "polity_velar_imperium"
+    ],
+    "entity_type": "character",
+    "existence_status": "contextual_unresolved",
+    "subject_ref": "char_daela_syrix"
+  }
+}

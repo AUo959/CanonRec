@@ -1,0 +1,762 @@
+{
+  "answer": {
+    "fields": [
+      {
+        "canon_target_ref": "CanonRec:canon/L2/entities/char_supreme_commander_of_the_velar_i_6ede14669b7a",
+        "constraint_refs": [
+          "ace.policy.contextual-referent-id.v1"
+        ],
+        "field_path": "character.canonical_id",
+        "origin": "deterministic_derivation",
+        "producer_refs": [
+          "ace.capability.identity.allocate"
+        ],
+        "run_receipt_refs": [
+          "receipts/character_state.json"
+        ],
+        "source_refs": [
+          "ace.query.character.d0ffc65415250faf5478"
+        ],
+        "value": "char_supreme_commander_of_the_velar_i_6ede14669b7a"
+      },
+      {
+        "canon_target_ref": "CanonRec:canon/L2/entities/char_supreme_commander_of_the_velar_i_6ede14669b7a",
+        "constraint_refs": [
+          "GUMAS_NAMING_PROTOCOL_v0.1"
+        ],
+        "field_path": "character.canonical_name",
+        "origin": "specialist_tool_output",
+        "producer_refs": [
+          "ace.capability.gumas.naming.resolve"
+        ],
+        "run_receipt_refs": [
+          "receipts/naming_receipt.json"
+        ],
+        "source_refs": [
+          "CanonRec:staging/velar_remnant__2026-11-29/entities/char_kryss_varnai.json",
+          "CanonRec:reports/RECONCILIATION_REPORT__2026-11-29__VELAR_REMNANT.md",
+          "char_virex_talvaren",
+          "char_daela_syrix",
+          "org_imperial_loyalists",
+          "polity_velar_imperium",
+          "velar_imperium",
+          "velar_crescent"
+        ],
+        "value": "High Warden Kryss Varnai"
+      },
+      {
+        "canon_target_ref": "CanonRec:canon/L2/entities/char_supreme_commander_of_the_velar_i_6ede14669b7a",
+        "constraint_refs": [
+          "velar_imperium"
+        ],
+        "field_path": "character.role",
+        "origin": "retrieved",
+        "producer_refs": [
+          "ace.capability.context.resolve"
+        ],
+        "run_receipt_refs": [
+          "query_envelope.json"
+        ],
+        "source_refs": [
+          "CanonRec:staging/velar_remnant__2026-11-29/entities/char_kryss_varnai.json",
+          "CanonRec:reports/RECONCILIATION_REPORT__2026-11-29__VELAR_REMNANT.md",
+          "char_virex_talvaren",
+          "char_daela_syrix",
+          "org_imperial_loyalists",
+          "polity_velar_imperium",
+          "velar_imperium",
+          "velar_crescent"
+        ],
+        "value": "Supreme Commander Of The Velar Internal Security Arm (The Wardens)"
+      },
+      {
+        "canon_target_ref": "CanonRec:canon/L2/entities/char_supreme_commander_of_the_velar_i_6ede14669b7a",
+        "constraint_refs": [
+          "ace.policy.connective-synthesis.v1"
+        ],
+        "field_path": "character.background",
+        "origin": "connective_synthesis",
+        "producer_refs": [
+          "ace.capability.quantum_forge.charforge.generate_capsule",
+          "ace.capability.context.resolve"
+        ],
+        "run_receipt_refs": [
+          "receipts/character_state.json"
+        ],
+        "source_refs": [
+          "artifacts/charforge",
+          "CanonRec:staging/velar_remnant__2026-11-29/entities/char_kryss_varnai.json",
+          "CanonRec:reports/RECONCILIATION_REPORT__2026-11-29__VELAR_REMNANT.md",
+          "char_virex_talvaren",
+          "char_daela_syrix",
+          "org_imperial_loyalists",
+          "polity_velar_imperium",
+          "velar_imperium",
+          "velar_crescent"
+        ],
+        "value": "High Warden Kryss Varnai holds the role of Supreme Commander Of The Velar Internal Security Arm (The Wardens) within Velar Imperium (federation). Dominant cognitive profile: hyper_rationalism_bias (intensity 0.56, plasticity 0.47). Legitimacy: 0.57; elite support: 0.52; institutional control: 0.52. Decision-making archetype: hyper_rationalism_bias. Tone: analytical; cadence: precise. Risk tolerance: 0.53; diplomacy openness: 0.65; escalation threshold: 0.66; oversight resistance: 0.30."
+      },
+      {
+        "canon_target_ref": "CanonRec:canon/L2/entities/char_supreme_commander_of_the_velar_i_6ede14669b7a/capsule/traits.json",
+        "constraint_refs": [
+          "ORION Capsule Bundle Standard v0.2.0"
+        ],
+        "field_path": "character.traits",
+        "origin": "specialist_tool_output",
+        "producer_refs": [
+          "ace.capability.quantum_forge.charforge.generate_capsule"
+        ],
+        "run_receipt_refs": [
+          "artifacts/charforge/char_supreme_commander_of_the_velar_i_6ede14669b7a/BUILD_RECEIPT.json"
+        ],
+        "source_refs": [
+          "artifacts/charforge/char_supreme_commander_of_the_velar_i_6ede14669b7a/capsule/traits.json"
+        ],
+        "value": {
+          "bias_intensity": 0.565,
+          "constraints": {
+            "ethics_gate": "Picard_Delta_3",
+            "no_filesystem_write_except": [
+              "capsule/state.bin"
+            ],
+            "no_internet_by_default": true
+          },
+          "dominant_bias": "hyper_rationalism_bias",
+          "secondary_biases": [],
+          "values": [
+            "consensus",
+            "rule_of_law",
+            "collective_security"
+          ],
+          "voice": {
+            "avoid": [
+              "emotional appeals",
+              "intuitive reasoning",
+              "ambiguous claims"
+            ],
+            "cadence": "precise",
+            "tone": "analytical"
+          }
+        }
+      },
+      {
+        "canon_target_ref": "CanonRec:canon/L2/entities/char_supreme_commander_of_the_velar_i_6ede14669b7a/naming_receipt.json",
+        "constraint_refs": [
+          "GUMAS_NAMING_PROTOCOL_v0.1"
+        ],
+        "field_path": "character.naming_receipt",
+        "origin": "specialist_tool_output",
+        "producer_refs": [
+          "ace.capability.gumas.naming.resolve"
+        ],
+        "run_receipt_refs": [
+          "receipts/naming_receipt.json"
+        ],
+        "source_refs": [
+          "evidence/name_reservation_projection.json"
+        ],
+        "value": {
+          "aliases": [],
+          "candidate_set": [
+            "High Warden Kryss Varnai"
+          ],
+          "canonical_name": "High Warden Kryss Varnai",
+          "collisions_checked": 245,
+          "protocol": "GUMAS_NAMING_PROTOCOL_v0.1",
+          "receipt_version": "1.0",
+          "registry_digest": "0424fd8423c5530eafed0238a60c8c1a19ecae7f5f74d71697ae165f4fe4c95c",
+          "rejected_candidates": [],
+          "request": {
+            "constraints": {
+              "candidate": "High Warden Kryss Varnai",
+              "max_warnings": 128
+            },
+            "entity_id": "char_supreme_commander_of_the_velar_i_6ede14669b7a",
+            "entity_type": "PERSON",
+            "faction_context": "velar_imperium",
+            "region_context": "velar_crescent",
+            "register": "FORMAL",
+            "seed_hint": 908765527120370848
+          },
+          "selection_mode": "generated",
+          "signature": {
+            "cadence": {
+              "initials": "hwkv",
+              "terminal": "ai",
+              "token_count": 4,
+              "token_lengths": [
+                4,
+                6,
+                5,
+                6
+              ],
+              "vowel_groups": [
+                1,
+                2,
+                1,
+                2
+              ]
+            },
+            "normalized": "highwardenkryssvarnai",
+            "phonetic_key": "hghwrdnkrs",
+            "root": "varnai",
+            "seed": 908765527120370848,
+            "warnings": []
+          }
+        }
+      },
+      {
+        "canon_target_ref": "CanonRec:canon/L2/entities/char_supreme_commander_of_the_velar_i_6ede14669b7a",
+        "constraint_refs": [
+          "ace.policy.delegated-routine-character-completion.v1"
+        ],
+        "field_path": "character.canonical_target",
+        "origin": "deterministic_derivation",
+        "producer_refs": [
+          "ace.capability.canonrec.materialize.entity"
+        ],
+        "run_receipt_refs": [
+          "candidate/char_supreme_commander_of_the_velar_i_6ede14669b7a.json"
+        ],
+        "source_refs": [
+          "query_envelope.json"
+        ],
+        "value": "canon/L2/entities/char_supreme_commander_of_the_velar_i_6ede14669b7a"
+      }
+    ],
+    "no_prior_record": true,
+    "summary": "No prior character record was supplied. ACE instantiated High Warden Kryss Varnai as Supreme Commander Of The Velar Internal Security Arm (The Wardens) for Velar Imperium, generated a verified CharForge capsule, and produced a CanonRec-valid commit-ready entity packet.",
+    "supersedes_determination_refs": []
+  },
+  "answer_contract": {
+    "compiler_version": "ace-answer-contract-0.1.1",
+    "coverage": [
+      {
+        "field_refs": [
+          "character.canonical_id",
+          "character.canonical_name"
+        ],
+        "producer_refs": [
+          "ace.capability.identity.allocate",
+          "ace.capability.gumas.naming.resolve"
+        ],
+        "reason": "Stable ID allocation and the live naming receipt cover identity.",
+        "requirement_id": "ace.semantic.character.identity",
+        "status": "satisfied"
+      },
+      {
+        "field_refs": [
+          "character.role",
+          "character.background"
+        ],
+        "producer_refs": [
+          "ace.capability.context.resolve",
+          "ace.capability.quantum_forge.charforge.generate_capsule"
+        ],
+        "reason": "Resolved context and the CharForge identity synopsis cover role, faction, and duty context.",
+        "requirement_id": "ace.semantic.character.current_context",
+        "status": "satisfied"
+      },
+      {
+        "field_refs": [
+          "character.background"
+        ],
+        "producer_refs": [
+          "ace.capability.quantum_forge.charforge.generate_capsule"
+        ],
+        "reason": "The background is rendered only from context and CharForge knowledge records.",
+        "requirement_id": "ace.semantic.character.operational_background",
+        "status": "satisfied"
+      },
+      {
+        "field_refs": [
+          "character.traits"
+        ],
+        "producer_refs": [
+          "ace.capability.quantum_forge.charforge.generate_capsule"
+        ],
+        "reason": "CharForge traits and state vector cover values and decision tendencies.",
+        "requirement_id": "ace.semantic.character.behavioral_profile",
+        "status": "satisfied"
+      },
+      {
+        "field_refs": [],
+        "producer_refs": [],
+        "reason": "This MVP query requests operational background, not a separate formative biography.",
+        "requirement_id": "ace.semantic.character.formative_biography",
+        "status": "not_applicable"
+      }
+    ],
+    "overall_status": "complete"
+  },
+  "baselines": [
+    {
+      "authority_role": "control_plane",
+      "commit_sha": "d3daad754370a9879a0ea72f67013801b770b26c",
+      "repository": "root"
+    },
+    {
+      "authority_role": "canon",
+      "commit_sha": "509d577f77a6e321246d80477abc39dcb03d5dd3",
+      "repository": "CanonRec"
+    },
+    {
+      "authority_role": "runtime",
+      "commit_sha": "b68c4717332f57b5bca0d07e06b448380ad3b76d",
+      "repository": "aurora-cloudbank-symbolic-main"
+    }
+  ],
+  "blockers": [
+    {
+      "blocker_id": "ace.blocker.materialization-authority",
+      "capability_ref": "ace.capability.canonrec.materialize.entity",
+      "kind": "materialization_authority_missing",
+      "reason": "This invocation was authorized to implement and test ACE, not to write or commit CanonRec canon.",
+      "recovery_action": "Review and commit the exact commit-ready packet through the authorized CanonRec workflow."
+    }
+  ],
+  "conflicts": [],
+  "created_at": "2026-11-30T13:22:58.713303Z",
+  "determination_id": "ace.determination.character.d0ffc65415250faf5478",
+  "engine": {
+    "contract_ref": "catalog/contracts/aurora_ace_contract_v0_1.json",
+    "engine_id": "aurora_ace",
+    "engine_version": "0.1.0",
+    "execution_mode": "commit_ready"
+  },
+  "integrity": {
+    "answer_sha256": "1f59b3c6e5f324c7df817ecd8a06bec1259fdef026acc7975fc001a06470b654",
+    "artifact_sha256s": [
+      "12ef8d8359710379ac72d20fcad631c86f7831e1a693a18678b447c585a8a16f",
+      "2bb1c7c11fee3b6aa84a518abec3edcc07d475f665409a5220a4b1d84471c163",
+      "367464eb38115848ff03979879d0452df4449a7cd83598ee836ab6baafa456ac",
+      "39d4e053dc4f2897a20aaf5f1bcb60d8c5783c6620483bd6763999ee811f30a5",
+      "3b4ea7be774560d9c1a6d681ed621df7bcd5173dc7c8e1eb3ea106cda4787328",
+      "413b5fae8792bce104a6f1d094f2159369a746eaee81d29558348371589d27c6",
+      "50aa010e06418a6d49fc05a65c37fcd9df80c5d0bee86d86abe11bb1ec79257e",
+      "66d44ff50c96d61856e0d7d70a820e3c93dc74fe54788d5984a3e3d0a248839c",
+      "846369c35647bd14073bf3a72648acaaee9a7de2c1ec07a389c0e7b1cd9cf240",
+      "858fc554656c411b73d4d7fac8fe02a735afbb0fb58c8fe6698f1da8948fba04",
+      "8c5209b60d08857e9cf55986e64e61d8b2512b9a954cc745214bfac95a2300eb",
+      "9c01781209ff373394a88abbdd79254d0242d4082bf6be08cda28eb72e8c1f2a",
+      "a1b7d212fc4e68d3e610963ef27c5bdb301b30f2c4b729b5dac587533406f076",
+      "a53dc78bbd227ba354454081cef00f0047d6808b4ce8863ae41a7ae60fa0c31b",
+      "a753a3297c1054d6ff15cc93a6842d1f63583b690ed3e0b028547e788fd10235",
+      "abc9c31186019d0762b3c41139b6247100718a87ba1efe3849f4fbf473a97b35",
+      "b77d0c98a07c10fd9cef1f90e477a182f103b8aadc986fc615cf4eedcf2dea7c",
+      "bd74e6617d78ef75cd27c70865017c635dc997ae1e51417e52b12e7be6a5a6b4",
+      "c37508bf9cc76e5ff8b7a7db0a4c2c4a1323e5429cec21b34190b389273bf617",
+      "c385f79463ce9d653078984449b5db75ede96f1ed4fec9030fbed23b081cabd4",
+      "c4340b02e476d1991c5ce60284b098674faa8e7e122815109c4f9de650277abe",
+      "d6be5631dae716d872416bff5b47601b1de104c66d06787b25f569569bb497fe",
+      "e87b5ebe9a30ae69f81240225525429b494d2baa42a98df328ba5b559a6e6f73"
+    ],
+    "capability_manifest_sha256s": [
+      "0bd5b56d47b70a720e7f2fbb41af52c2ea3ec1094a2903f7fa5f4882c7765854",
+      "10451879ca498967da2029e22d00d8784c2af7cec0624ccd7364aaf5432e5d06",
+      "641db16ad86c6a4173ef6a76bb7221b934906e6be953bc620395a4a460385d57",
+      "69e16a2a91447903343bbd9058c452206a8bdba27813c6a5ac3edcbd009b2040",
+      "6c9ca8a2f6e7fcef1e1105d1e5b6d779f5b55d40721feed6dedbf07b63bcc64d",
+      "6d520291d91626b8df5dc043c34d46a2b423d7e413e0e303cb1f2db50ba2ee43",
+      "9190e7674c44fa62317a8edf4069bf5c23de529e90dc6ce38277329e528ef6e3",
+      "bb627019d96d28dec2ec008269b65a7b840f5c457bc35a5e10257cf3cab86eee"
+    ],
+    "prior_determination_digest": null,
+    "query_sha256": "77bccef41d970e4a192a81116b6ea21fdd0c9e0a17153c9631d4b4246640e8f7",
+    "semantic_answer_sha256": "1f59b3c6e5f324c7df817ecd8a06bec1259fdef026acc7975fc001a06470b654",
+    "semantic_digest_policy_ref": "ace.policy.semantic-digest.v1"
+  },
+  "materialization": {
+    "commit_ready_packet_ref": ".",
+    "commit_sha": null,
+    "gate_policy_ref": "ace.policy.delegated-routine-character-completion.v1",
+    "status": "commit_ready",
+    "target_paths": [
+      "canon/L2/entities/char_supreme_commander_of_the_velar_i_6ede14669b7a"
+    ],
+    "target_repository": "CanonRec"
+  },
+  "plan": {
+    "plan_id": "ace.plan.character.d0ffc65415250faf5478",
+    "rejected_capability_refs": [],
+    "selection_basis": [
+      "specialist_first",
+      "registered_fleet_only",
+      "deterministic_replay",
+      "minimal_connective_synthesis"
+    ],
+    "steps": [
+      {
+        "artifact_output_sha256": "550aafb3ba2ccd1ba456be2343e68b715c4d7bd7be1a303d6a24fe67d4a58d8b",
+        "capability_id": "ace.capability.context.resolve",
+        "consumes": [
+          "query.question",
+          "query.subject.context"
+        ],
+        "depends_on": [],
+        "duration_ms": 0.0,
+        "manifest_sha256": "10451879ca498967da2029e22d00d8784c2af7cec0624ccd7364aaf5432e5d06",
+        "output_sha256": "550aafb3ba2ccd1ba456be2343e68b715c4d7bd7be1a303d6a24fe67d4a58d8b",
+        "produces": [
+          "resolved_context"
+        ],
+        "repository_sha": "d3daad754370a9879a0ea72f67013801b770b26c",
+        "run_receipt_ref": "query_envelope.json",
+        "seed": null,
+        "semantic_output_sha256": "550aafb3ba2ccd1ba456be2343e68b715c4d7bd7be1a303d6a24fe67d4a58d8b",
+        "side_effects_observed": [],
+        "status": "succeeded",
+        "step_id": "ace.step.character.context",
+        "tool_native_statuses": {},
+        "tool_run_id": "ace-run-character-context",
+        "volatile_output_fields": []
+      },
+      {
+        "artifact_output_sha256": "a7eab635049eedb45ffa8a511e666261a54d2293ca55e3bd5c66dde0318091af",
+        "capability_id": "ace.capability.identity.allocate",
+        "consumes": [
+          "resolved_context"
+        ],
+        "depends_on": [
+          "ace.step.character.context"
+        ],
+        "duration_ms": 0.0,
+        "manifest_sha256": "641db16ad86c6a4173ef6a76bb7221b934906e6be953bc620395a4a460385d57",
+        "output_sha256": "a7eab635049eedb45ffa8a511e666261a54d2293ca55e3bd5c66dde0318091af",
+        "produces": [
+          "character.canonical_id"
+        ],
+        "repository_sha": "d3daad754370a9879a0ea72f67013801b770b26c",
+        "run_receipt_ref": "receipts/character_state.json",
+        "seed": 808,
+        "semantic_output_sha256": "a7eab635049eedb45ffa8a511e666261a54d2293ca55e3bd5c66dde0318091af",
+        "side_effects_observed": [],
+        "status": "succeeded",
+        "step_id": "ace.step.character.identity",
+        "tool_native_statuses": {},
+        "tool_run_id": "ace-run-character-identity",
+        "volatile_output_fields": []
+      },
+      {
+        "artifact_output_sha256": "d10e17985fc0a6e7b443b5530c43c219325381adeeb22b8eabd832fced37ff00",
+        "capability_id": "ace.capability.canonrec.project.name_reservations",
+        "consumes": [
+          "canonrec_raw_name_registry"
+        ],
+        "depends_on": [
+          "ace.step.character.context"
+        ],
+        "duration_ms": 0.0,
+        "manifest_sha256": "6d520291d91626b8df5dc043c34d46a2b423d7e413e0e303cb1f2db50ba2ee43",
+        "output_sha256": "d10e17985fc0a6e7b443b5530c43c219325381adeeb22b8eabd832fced37ff00",
+        "produces": [
+          "name_reservation_projection",
+          "projection_membership_map"
+        ],
+        "repository_sha": "d3daad754370a9879a0ea72f67013801b770b26c",
+        "run_receipt_ref": "evidence/name_projection_membership.json",
+        "seed": null,
+        "semantic_output_sha256": "d10e17985fc0a6e7b443b5530c43c219325381adeeb22b8eabd832fced37ff00",
+        "side_effects_observed": [],
+        "status": "succeeded",
+        "step_id": "ace.step.character.name-projection",
+        "tool_native_statuses": {},
+        "tool_run_id": "ace-run-character-name-projection",
+        "volatile_output_fields": []
+      },
+      {
+        "artifact_output_sha256": "4b616c8aa62034824a87e0c5f9cab4b7710242876b128d27cea90f44cbe47885",
+        "capability_id": "ace.capability.gumas.naming.resolve",
+        "consumes": [
+          "character.canonical_id",
+          "name_reservation_projection"
+        ],
+        "depends_on": [
+          "ace.step.character.identity",
+          "ace.step.character.name-projection"
+        ],
+        "duration_ms": 0.269,
+        "manifest_sha256": "0bd5b56d47b70a720e7f2fbb41af52c2ea3ec1094a2903f7fa5f4882c7765854",
+        "output_sha256": "4b616c8aa62034824a87e0c5f9cab4b7710242876b128d27cea90f44cbe47885",
+        "produces": [
+          "character.canonical_name",
+          "character.naming_receipt"
+        ],
+        "repository_sha": "b68c4717332f57b5bca0d07e06b448380ad3b76d",
+        "run_receipt_ref": "receipts/naming_receipt.json",
+        "seed": 808,
+        "semantic_output_sha256": "4b616c8aa62034824a87e0c5f9cab4b7710242876b128d27cea90f44cbe47885",
+        "side_effects_observed": [
+          "reserved_generated_name_in_isolated_working_registry"
+        ],
+        "status": "succeeded",
+        "step_id": "ace.step.character.name",
+        "tool_native_statuses": {},
+        "tool_run_id": "ace-run-character-name",
+        "volatile_output_fields": []
+      },
+      {
+        "artifact_output_sha256": "3c10747efa89b2daab5d9413e33d67afeaa7806ae7bba781079a32848573c0f9",
+        "capability_id": "ace.capability.gumas.state.build_character",
+        "consumes": [
+          "resolved_context",
+          "character.canonical_name"
+        ],
+        "depends_on": [
+          "ace.step.character.identity",
+          "ace.step.character.name"
+        ],
+        "duration_ms": 0.181,
+        "manifest_sha256": "6c9ca8a2f6e7fcef1e1105d1e5b6d779f5b55d40721feed6dedbf07b63bcc64d",
+        "output_sha256": "3c10747efa89b2daab5d9413e33d67afeaa7806ae7bba781079a32848573c0f9",
+        "produces": [
+          "leader_state",
+          "faction_state"
+        ],
+        "repository_sha": "d3daad754370a9879a0ea72f67013801b770b26c",
+        "run_receipt_ref": "receipts/character_state.json",
+        "seed": 808,
+        "semantic_output_sha256": "3c10747efa89b2daab5d9413e33d67afeaa7806ae7bba781079a32848573c0f9",
+        "side_effects_observed": [],
+        "status": "succeeded",
+        "step_id": "ace.step.character.state",
+        "tool_native_statuses": {},
+        "tool_run_id": "ace-run-character-state",
+        "volatile_output_fields": []
+      },
+      {
+        "artifact_output_sha256": "6760378d3b910cc0ab676c00ad1ad6a2e8c92b895f23f609ec087da06c38cd2e",
+        "capability_id": "ace.capability.quantum_forge.charforge.generate_capsule",
+        "consumes": [
+          "leader_state",
+          "faction_state"
+        ],
+        "depends_on": [
+          "ace.step.character.state"
+        ],
+        "duration_ms": 1.771,
+        "manifest_sha256": "69e16a2a91447903343bbd9058c452206a8bdba27813c6a5ac3edcbd009b2040",
+        "output_sha256": "6760378d3b910cc0ab676c00ad1ad6a2e8c92b895f23f609ec087da06c38cd2e",
+        "produces": [
+          "character.capsule",
+          "character.traits",
+          "character.background_knowledge"
+        ],
+        "repository_sha": "d3daad754370a9879a0ea72f67013801b770b26c",
+        "run_receipt_ref": "artifacts/charforge/char_supreme_commander_of_the_velar_i_6ede14669b7a/BUILD_RECEIPT.json",
+        "seed": 808,
+        "semantic_output_sha256": "6760378d3b910cc0ab676c00ad1ad6a2e8c92b895f23f609ec087da06c38cd2e",
+        "side_effects_observed": [
+          "wrote_capsule_bundle_to_transaction_workspace"
+        ],
+        "status": "succeeded",
+        "step_id": "ace.step.character.charforge",
+        "tool_native_statuses": {
+          "identity.certainty": "CANON_PROMOTE"
+        },
+        "tool_run_id": "ace-run-character-charforge",
+        "volatile_output_fields": [
+          "generated_at"
+        ]
+      },
+      {
+        "artifact_output_sha256": "ef033e97c16fc2f763c0a44ed414d2f7ad8807f71c5c8afdc321087e261cc58e",
+        "capability_id": "ace.capability.canonrec.validate.entity",
+        "consumes": [
+          "canonical_entity_candidate"
+        ],
+        "depends_on": [
+          "ace.step.character.charforge"
+        ],
+        "duration_ms": 384.328,
+        "manifest_sha256": "9190e7674c44fa62317a8edf4069bf5c23de529e90dc6ce38277329e528ef6e3",
+        "output_sha256": "ef033e97c16fc2f763c0a44ed414d2f7ad8807f71c5c8afdc321087e261cc58e",
+        "produces": [
+          "entity_validation_receipt"
+        ],
+        "repository_sha": "509d577f77a6e321246d80477abc39dcb03d5dd3",
+        "run_receipt_ref": "receipts/entity_validation.json",
+        "seed": null,
+        "semantic_output_sha256": "0d129607992eaeadb264f60f09fa679b8c362d82a7687002dfb6bb5744aeb2cd",
+        "side_effects_observed": [],
+        "status": "succeeded",
+        "step_id": "ace.step.character.validate-entity",
+        "tool_native_statuses": {},
+        "tool_run_id": "ace-run-character-validate-entity",
+        "volatile_output_fields": []
+      },
+      {
+        "artifact_output_sha256": "e8b3c4cac578a19afc21cfff9038d7768a0983a5fc0af215249c67315fe0a6be",
+        "capability_id": "ace.capability.canonrec.validate.naming_receipt",
+        "consumes": [
+          "canonical_entity_candidate",
+          "canonrec_raw_name_registry"
+        ],
+        "depends_on": [
+          "ace.step.character.name",
+          "ace.step.character.validate-entity"
+        ],
+        "duration_ms": 26.808,
+        "manifest_sha256": "bb627019d96d28dec2ec008269b65a7b840f5c457bc35a5e10257cf3cab86eee",
+        "output_sha256": "e8b3c4cac578a19afc21cfff9038d7768a0983a5fc0af215249c67315fe0a6be",
+        "produces": [
+          "naming_validation_receipt"
+        ],
+        "repository_sha": "509d577f77a6e321246d80477abc39dcb03d5dd3",
+        "run_receipt_ref": "receipts/naming_validation.json",
+        "seed": null,
+        "semantic_output_sha256": "e8b3c4cac578a19afc21cfff9038d7768a0983a5fc0af215249c67315fe0a6be",
+        "side_effects_observed": [],
+        "status": "succeeded",
+        "step_id": "ace.step.character.validate-name",
+        "tool_native_statuses": {},
+        "tool_run_id": "ace-run-character-validate-name",
+        "volatile_output_fields": []
+      },
+      {
+        "artifact_output_sha256": null,
+        "capability_id": "ace.capability.canonrec.materialize.entity",
+        "consumes": [
+          "canonical_entity_candidate",
+          "entity_validation_receipt",
+          "naming_validation_receipt"
+        ],
+        "depends_on": [
+          "ace.step.character.validate-entity",
+          "ace.step.character.validate-name"
+        ],
+        "duration_ms": null,
+        "manifest_sha256": "f5527b39da79ca31387cd7203e60f7936c390a183d06f544c1baa08a4b974be8",
+        "output_sha256": null,
+        "produces": [],
+        "repository_sha": "509d577f77a6e321246d80477abc39dcb03d5dd3",
+        "run_receipt_ref": null,
+        "seed": null,
+        "semantic_output_sha256": null,
+        "side_effects_observed": [],
+        "status": "blocked",
+        "step_id": "ace.step.character.materialize",
+        "tool_native_statuses": {},
+        "tool_run_id": null,
+        "volatile_output_fields": []
+      }
+    ]
+  },
+  "projections": [
+    {
+      "collapsed_row_count": 50,
+      "membership_receipt_ref": "evidence/name_projection_membership.json",
+      "projected_member_count": 245,
+      "projection_id": "ace.projection.name_reservation_occupancy.v0.1.1",
+      "projection_sha256": "ac21a30fdf45f1cb7aa5fc9aa221ba97316e54bdc52421c8b8600007228ca1d3",
+      "projection_type": "name_reservation_occupancy",
+      "source_commit_sha": "509d577f77a6e321246d80477abc39dcb03d5dd3",
+      "source_member_count": 295,
+      "source_repository": "CanonRec",
+      "source_semantic_sha256": "5a4efe4df684ab77ec70aa956a8e8d540607dd8da60ddc1f8a94e5ce9720e62d",
+      "transform_id": "ace.transform.connected_name_occupancy",
+      "transform_version": "0.1.1",
+      "unresolved_relation_count": 40
+    }
+  ],
+  "query_id": "ace.query.character.d0ffc65415250faf5478",
+  "record_type": "ace_determination_receipt",
+  "replay": {
+    "deterministic": true,
+    "non_replayable_reasons": [],
+    "replay_command": "python3 tools/aurora_ace.py resolve --query ~/dev/aurora-ace-reviews/velar-remnant-20261130/step1/kryss_completion/query_envelope.json --out ~/dev/aurora-ace-reviews/velar-remnant-20261130/step1/kryss_completion-replay",
+    "replayable": true,
+    "required_artifact_refs": [
+      "query_envelope.json",
+      "capability_index.json"
+    ]
+  },
+  "schema_version": "0.1.1",
+  "simulation_mode": "constitutive_generation",
+  "status": "EXECUTION_BLOCKED",
+  "subject_refs": [
+    "char_supreme_commander_of_the_velar_i_6ede14669b7a",
+    "CanonRec:staging/velar_remnant__2026-11-29/entities/char_kryss_varnai.json",
+    "CanonRec:reports/RECONCILIATION_REPORT__2026-11-29__VELAR_REMNANT.md",
+    "char_virex_talvaren",
+    "char_daela_syrix",
+    "org_imperial_loyalists",
+    "polity_velar_imperium",
+    "velar_imperium",
+    "velar_crescent"
+  ],
+  "transactions": [
+    {
+      "baseline_sha256": "0424fd8423c5530eafed0238a60c8c1a19ecae7f5f74d71697ae165f4fe4c95c",
+      "concurrency_policy": "sequential_working_state",
+      "kind": "naming_reservation",
+      "receipt_ref": "receipts/naming_transaction.json",
+      "result_sha256": "d027bf36e205142065b6f0cdff8d0523d6660a21666debf55afb06c608264c1d",
+      "revalidation_status": "pass",
+      "scope": "CanonRec:L2:canonical_name_reservations",
+      "side_effects": [
+        "reserved_generated_name_in_isolated_working_registry"
+      ],
+      "transaction_id": "ace.transaction.naming.d0ffc65415250faf5478"
+    }
+  ],
+  "validation": {
+    "gates": [
+      {
+        "finding_codes": [],
+        "gate_id": "query_schema",
+        "receipt_refs": [
+          "receipts/query_schema_validation.json"
+        ],
+        "status": "pass",
+        "summary": "The compiled query satisfies the ACE query-envelope schema.",
+        "validator_ref": "catalog/schemas/aurora_ace_query_envelope.schema.json"
+      },
+      {
+        "finding_codes": [],
+        "gate_id": "entity_schema",
+        "receipt_refs": [
+          "receipts/entity_validation.json"
+        ],
+        "status": "pass",
+        "summary": "CanonRec accepted the L2 character candidate without blocking findings.",
+        "validator_ref": "ace.capability.canonrec.validate.entity"
+      },
+      {
+        "finding_codes": [
+          "NAMING_REGISTRY_ADVANCED"
+        ],
+        "gate_id": "naming_protocol",
+        "receipt_refs": [
+          "receipts/naming_validation.json",
+          "receipts/naming_transaction.json"
+        ],
+        "status": "pass",
+        "summary": "The name passed the live raw-registry collision gate; non-blocking crowding or projection-digest findings remain visible.",
+        "validator_ref": "ace.capability.canonrec.validate.naming_receipt"
+      },
+      {
+        "finding_codes": [],
+        "gate_id": "capsule_integrity",
+        "receipt_refs": [
+          "artifacts/charforge/char_supreme_commander_of_the_velar_i_6ede14669b7a/BUILD_RECEIPT.json"
+        ],
+        "status": "pass",
+        "summary": "CharForge verified all emitted capsule hashes.",
+        "validator_ref": "ace.capability.quantum_forge.charforge.generate_capsule"
+      },
+      {
+        "finding_codes": [],
+        "gate_id": "semantic_coverage",
+        "receipt_refs": [
+          "receipts/character_state.json",
+          "artifacts/charforge/char_supreme_commander_of_the_velar_i_6ede14669b7a/capsule/knowledge.jsonl"
+        ],
+        "status": "pass",
+        "summary": "All mandatory identity, context, operational-background, and behavioral semantics are satisfied.",
+        "validator_ref": "ace.answer_contract.coverage.v0.1.1"
+      }
+    ],
+    "overall_status": "pass"
+  }
+}

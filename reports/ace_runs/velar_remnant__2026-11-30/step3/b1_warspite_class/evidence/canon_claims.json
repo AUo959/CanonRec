@@ -1,0 +1,20 @@
+{
+  "canonical_claim_count": 1,
+  "claims": [
+    {
+      "canonical": true,
+      "certainty": "CANON",
+      "certainty_path": "certainty",
+      "claim_path": "class_id",
+      "claim_ref": "CanonRec:canon/L2/entities/mobile_assets/vessel_gu_warspite.json#class_id",
+      "equivalence": "primary",
+      "source_ref": "canon/L2/entities/mobile_assets/vessel_gu_warspite.json",
+      "source_sha256": "cb65dabc40086c7c48e652bdd33acb1eb2645364ffb2fa8a98932aa909c63b56",
+      "value": "cls_aegis",
+      "value_sha256": "934e5840c7e39fccc54582e1624f1b54f3b17766babbb92765fe1ae3a79af4ec"
+    }
+  ],
+  "field_path": "ship.class_id",
+  "skipped_sources": [],
+  "subject_ref": "vessel_gu_warspite"
+}
