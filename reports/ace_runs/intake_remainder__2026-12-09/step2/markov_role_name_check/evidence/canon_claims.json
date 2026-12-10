@@ -1,0 +1,12 @@
+{
+  "canonical_claim_count": 0,
+  "claims": [],
+  "field_path": "character.name",
+  "skipped_sources": [
+    {
+      "reason": "missing certainty_path certainty",
+      "source_ref": "canon/L1/station/ORION_STATION_CANONICAL_STAFF_REGISTRY.json"
+    }
+  ],
+  "subject_ref": "ORION.ENTITY.0020"
+}

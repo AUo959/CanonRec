@@ -1,0 +1,11 @@
+{
+  "answer": "ACE found no existing canonical character matching the supplied lookup evidence; this retrieval query cannot itself generate a new character.",
+  "invocation_id": "ace.invocation.interactive.c005b2103641ad5457dd",
+  "invocation_mode": "interactive",
+  "invocation_sidecar": "~/dev/aurora-ace-reviews/intake-remainder-20261209/step1/julian_markov_role_retrieval.ace-invocation.json",
+  "materialization": "blocked",
+  "ok": true,
+  "packet": "~/dev/aurora-ace-reviews/intake-remainder-20261209/step1/julian_markov_role_retrieval",
+  "status": "EXECUTION_BLOCKED",
+  "subject_type": "character"
+}

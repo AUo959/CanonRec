@@ -1,0 +1,237 @@
+[
+  {
+    "id": "keira_loomis",
+    "question": "Resolve the existing character Keira Loomis (Visual Concepts Lead) for the intake remainder 2026-12-09 pass",
+    "rc": 0,
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "raw": null,
+    "determination_id": "ace.determination.character.retrieve.605db2489dc679b1cb26",
+    "status_receipt": "EXECUTION_BLOCKED",
+    "blockers": [
+      {
+        "blocker_id": "ace.blocker.character.no-existing-record.56167831ab2e",
+        "capability_ref": "ace.capability.canonrec.retrieve.character",
+        "kind": "semantic_coverage_incomplete",
+        "reason": "No matching canonical character identity is present at the registered CanonRec baseline.",
+        "recovery_action": "If the referent is confirmed unrecorded, compile the normal specialist-first character completion flow."
+      }
+    ],
+    "answer": {
+      "fields": [
+        {
+          "canon_target_ref": null,
+          "constraint_refs": [
+            "ace.policy.character-retrieval-first.v1",
+            "ace.policy.character-relation-evidence.v1"
+          ],
+          "field_path": "character.identity",
+          "origin": "retrieved",
+          "producer_refs": [
+            "ace.capability.canonrec.retrieve.character",
+            "ace.capability.canonrec.enrich.character_relations"
+          ],
+          "run_receipt_refs": [
+            "evidence/character_retrieval.json"
+          ],
+          "source_refs": [],
+          "value": null
+        }
+      ],
+      "no_prior_record": true,
+      "summary": "ACE found no existing canonical character matching the supplied lookup evidence; this retrieval query cannot itself generate a new character.",
+      "supersedes_determination_refs": []
+    },
+    "materialization": "blocked"
+  },
+  {
+    "id": "dante_valen",
+    "question": "Resolve the existing character Dante Valen (Group Comms Facilitator (Live Chat Host)) for the intake remainder 2026-12-09 pass",
+    "rc": 0,
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "raw": null,
+    "determination_id": "ace.determination.character.retrieve.216bd5f14fe862a2093a",
+    "status_receipt": "EXECUTION_BLOCKED",
+    "blockers": [
+      {
+        "blocker_id": "ace.blocker.character.no-existing-record.2df1e21907dc",
+        "capability_ref": "ace.capability.canonrec.retrieve.character",
+        "kind": "semantic_coverage_incomplete",
+        "reason": "No matching canonical character identity is present at the registered CanonRec baseline.",
+        "recovery_action": "If the referent is confirmed unrecorded, compile the normal specialist-first character completion flow."
+      }
+    ],
+    "answer": {
+      "fields": [
+        {
+          "canon_target_ref": null,
+          "constraint_refs": [
+            "ace.policy.character-retrieval-first.v1",
+            "ace.policy.character-relation-evidence.v1"
+          ],
+          "field_path": "character.identity",
+          "origin": "retrieved",
+          "producer_refs": [
+            "ace.capability.canonrec.retrieve.character",
+            "ace.capability.canonrec.enrich.character_relations"
+          ],
+          "run_receipt_refs": [
+            "evidence/character_retrieval.json"
+          ],
+          "source_refs": [],
+          "value": null
+        }
+      ],
+      "no_prior_record": true,
+      "summary": "ACE found no existing canonical character matching the supplied lookup evidence; this retrieval query cannot itself generate a new character.",
+      "supersedes_determination_refs": []
+    },
+    "materialization": "blocked"
+  },
+  {
+    "id": "amelia_rivers",
+    "question": "Resolve the existing character Dr. Amelia Rivers (AI Systems Specialist (Original Panel)) for the intake remainder 2026-12-09 pass",
+    "rc": 0,
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "raw": null,
+    "determination_id": "ace.determination.character.retrieve.cf501651e2261cfd0085",
+    "status_receipt": "EXECUTION_BLOCKED",
+    "blockers": [
+      {
+        "blocker_id": "ace.blocker.character.no-existing-record.19b2840abc37",
+        "capability_ref": "ace.capability.canonrec.retrieve.character",
+        "kind": "semantic_coverage_incomplete",
+        "reason": "No matching canonical character identity is present at the registered CanonRec baseline.",
+        "recovery_action": "If the referent is confirmed unrecorded, compile the normal specialist-first character completion flow."
+      }
+    ],
+    "answer": {
+      "fields": [
+        {
+          "canon_target_ref": null,
+          "constraint_refs": [
+            "ace.policy.character-retrieval-first.v1",
+            "ace.policy.character-relation-evidence.v1"
+          ],
+          "field_path": "character.identity",
+          "origin": "retrieved",
+          "producer_refs": [
+            "ace.capability.canonrec.retrieve.character",
+            "ace.capability.canonrec.enrich.character_relations"
+          ],
+          "run_receipt_refs": [
+            "evidence/character_retrieval.json"
+          ],
+          "source_refs": [],
+          "value": null
+        }
+      ],
+      "no_prior_record": true,
+      "summary": "ACE found no existing canonical character matching the supplied lookup evidence; this retrieval query cannot itself generate a new character.",
+      "supersedes_determination_refs": []
+    },
+    "materialization": "blocked"
+  },
+  {
+    "id": "elira_agent",
+    "question": "Resolve the existing character Elira (Dormant agent template (quantum.elira.v1)) for the intake remainder 2026-12-09 pass",
+    "rc": 0,
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "raw": null,
+    "determination_id": "ace.determination.character.retrieve.91af2daf91f177c6bfaa",
+    "status_receipt": "EXECUTION_BLOCKED",
+    "blockers": [
+      {
+        "blocker_id": "ace.blocker.character.no-existing-record.fbf32e0bd516",
+        "capability_ref": "ace.capability.canonrec.retrieve.character",
+        "kind": "semantic_coverage_incomplete",
+        "reason": "No matching canonical character identity is present at the registered CanonRec baseline.",
+        "recovery_action": "If the referent is confirmed unrecorded, compile the normal specialist-first character completion flow."
+      }
+    ],
+    "answer": {
+      "fields": [
+        {
+          "canon_target_ref": null,
+          "constraint_refs": [
+            "ace.policy.character-retrieval-first.v1",
+            "ace.policy.character-relation-evidence.v1"
+          ],
+          "field_path": "character.identity",
+          "origin": "retrieved",
+          "producer_refs": [
+            "ace.capability.canonrec.retrieve.character",
+            "ace.capability.canonrec.enrich.character_relations"
+          ],
+          "run_receipt_refs": [
+            "evidence/character_retrieval.json"
+          ],
+          "source_refs": [],
+          "value": null
+        }
+      ],
+      "no_prior_record": true,
+      "summary": "ACE found no existing canonical character matching the supplied lookup evidence; this retrieval query cannot itself generate a new character.",
+      "supersedes_determination_refs": []
+    },
+    "materialization": "blocked"
+  },
+  {
+    "id": "julian_markov_role",
+    "question": "Resolve the existing character Julian Markov (Propulsion & Power Systems) for the intake remainder 2026-12-09 pass",
+    "rc": 0,
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "raw": null,
+    "determination_id": "ace.determination.character.retrieve.d72d797e4df0ef082fc5",
+    "status_receipt": "EXECUTION_BLOCKED",
+    "blockers": [
+      {
+        "blocker_id": "ace.blocker.character.no-existing-record.2e749aac7327",
+        "capability_ref": "ace.capability.canonrec.retrieve.character",
+        "kind": "semantic_coverage_incomplete",
+        "reason": "No matching canonical character identity is present at the registered CanonRec baseline.",
+        "recovery_action": "If the referent is confirmed unrecorded, compile the normal specialist-first character completion flow."
+      }
+    ],
+    "answer": {
+      "fields": [
+        {
+          "canon_target_ref": null,
+          "constraint_refs": [
+            "ace.policy.character-retrieval-first.v1",
+            "ace.policy.character-relation-evidence.v1"
+          ],
+          "field_path": "character.identity",
+          "origin": "retrieved",
+          "producer_refs": [
+            "ace.capability.canonrec.retrieve.character",
+            "ace.capability.canonrec.enrich.character_relations"
+          ],
+          "run_receipt_refs": [
+            "evidence/character_retrieval.json"
+          ],
+          "source_refs": [],
+          "value": null
+        }
+      ],
+      "no_prior_record": true,
+      "summary": "ACE found no existing canonical character matching the supplied lookup evidence; this retrieval query cannot itself generate a new character.",
+      "supersedes_determination_refs": []
+    },
+    "materialization": "blocked"
+  }
+]

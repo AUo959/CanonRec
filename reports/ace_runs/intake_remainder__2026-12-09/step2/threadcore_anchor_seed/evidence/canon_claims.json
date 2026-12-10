@@ -1,0 +1,12 @@
+{
+  "canonical_claim_count": 0,
+  "claims": [],
+  "field_path": "threadcore.anchor_seed",
+  "skipped_sources": [
+    {
+      "reason": "missing certainty_path certainty",
+      "source_ref": "canon/L3/THREADCORE_UPGRADED_PAYLOAD_v3.5.1_loom_unification.json"
+    }
+  ],
+  "subject_ref": "threadcore_payload_v3_5_1"
+}

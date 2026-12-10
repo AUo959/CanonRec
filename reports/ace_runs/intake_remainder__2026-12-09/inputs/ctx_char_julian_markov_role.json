@@ -1,0 +1,16 @@
+{
+  "existence_status": "possible_existing",
+  "origin_is_simulation": false,
+  "location_type": "undetermined",
+  "name": "Julian Markov",
+  "canonical_name": "Julian Markov",
+  "aliases": [
+    "Lt. Julian Markov",
+    "Markov"
+  ],
+  "role": "Propulsion & Power Systems",
+  "origin": "Senior_Staff_R&D_session.md (2026-04-09; session itself flags this role as an in-session fabrication)",
+  "contextual_refs": [
+    "aurora-ace-reviews/intake-remainder-20261209/sources/Senior_Staff_R&D_session.md"
+  ]
+}
