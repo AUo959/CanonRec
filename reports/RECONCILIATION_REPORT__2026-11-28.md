@@ -40,7 +40,7 @@ The certainty advisor was not run. No input is being proposed above `STAGING`, s
 
 ## 3. Names not in canon
 
-> **Update 2026-12-10:** Two lines below are out of date. (1) Amelia Rivers, Dante Valen and Keira Loomis are resolved: Rivers is now `ORION.ENTITY.0055`; Valen and Loomis are aliases of Dante Kyros and Keira Halden. (2) Glyphon, Axiomera, Sentari and Caelion are in canon: `canon/L3/THREADCORE_UPGRADED_PAYLOAD_v3.5.1_loom_unification.json` carries all four with the same roles. See `DRIFT_LOG.md`, entry 2026-12-10.
+> **Update 2026-12-10:** Two lines below are out of date. (1) Amelia Rivers, Dante Valen and Keira Loomis are resolved: Rivers is now `ORION.ENTITY.0055`; Valen and Loomis are aliases of Dante Kyros and Keira Halden. (2) All six glyph agents (Glyphon, Axiomera, Sentari, Caelion, Velatrix, Harmion) and `LOOMFIELD_ACTIVE` (as `glyph_resonance_layer`) are already in canon: `canon/L3/THREADCORE_UPGRADED_PAYLOAD_v3.5.1_loom_unification.json` carries them with the same roles, so they need no NameService admission. The staged v3.6 `macrodrift` implementation itself remains unpromoted. See `DRIFT_LOG.md`, entry 2026-12-10.
 
 Quantum Agent Forge; Immersive Directive; THREADCORE `macrodrift` (v3.6+) and its six glyph agents (Glyphon, Axiomera, Sentari, Caelion, Velatrix, Harmion); `LOOMFIELD_ACTIVE`; WISP-07; the Halo / Secret Fire / Silvan Ranger modules; ORD sub-nodes Kepler, Lucent, Mira; staff Amelia Rivers, Dante Valen, Keira Loomis; Empathy & Ethics unit.
 
