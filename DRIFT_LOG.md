@@ -972,3 +972,10 @@
 - **Resolution:** LOCKED at commit. Rivers materialized from sourced fields only. Loomis and Valen recorded as aliases; canonical names unchanged. The 2026-07-21 entry's exclusion of Rivers is superseded; its other exclusions (Emily Tran, Leo Nakamura, Sasha Ilyanova) are not reopened by this entry.
 - **Markov role (no change):** the 2026-04-09 Senior Staff R&D session gave Julian Markov a "Propulsion & Power Systems" bio, which the session itself flagged as an in-session fabrication. Canon (ORION.ENTITY.0020) is Chief Security Officer. RESOLVED: defer to canon. The "Helios-9 cores have names" quote is attributed to Markov under the fabricated role, so who owns that fact is UNKNOWN and it is not landed.
 - **ACE note:** ACE returned `EXECUTION_BLOCKED` for every L1 query in the 2026-12-09 pass because character retrieval indexes only L2 records. These L1 changes are therefore owner-ruled and source-cited rather than ACE-materialized; the gap is filed in ORIONCORE.
+
+## Drift Entry — 2026-12-10 (ACE scope: L1 is Aurora's prerogative)
+- **Source:** Owner ruling 2026-12-10 in the Aurora Project Manager thread, given in reply to the 2026-12-09 intake-remainder ACE pass.
+- **Type:** scope ruling (correction of framing)
+- **Entities affected:** none (no record changes). Corrects the framing of the "ACE note" in the preceding 2026-12-10 Staff Core entry.
+- **RULING-ACE-SCOPE-L1 (owner, 2026-12-10):** ACE is not meant for L1. The equivalent L1 job (retrieval, naming and record creation for Orion Station personnel) is Aurora's prerogative. ACE's L2-only character index is therefore by design, not a gap. L1 changes rest on owner rulings and cited sources. The preceding entry's "the gap is filed in ORIONCORE" is superseded. ORIONCORE #181 now asks only for a boundary guard, so that ACE routes L1 subjects to Aurora instead of returning `no_prior_record`. ORIONCORE #182 now covers only the L3 certainty and YAML-readability gap.
+- **Resolution:** LOCKED at commit. The earlier entry is left as written (append-only).
