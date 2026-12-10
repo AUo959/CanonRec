@@ -26,3 +26,8 @@ Halden maintains Orion's visual language: consistency, typography, and concept d
 ## Constellation Addenda (reference/staging)
 
 {'name': 'Keira Halden', 'Role': 'Lead Visual Concept Designer. Layers/Nodes: L1.', 'Layers/Nodes': 'L1.', 'Responsibilities': 'Oversees visual styling (color, lighting) of controls and VR environments.', 'Traits': 'Precise, aesthetic. Believes "precision is faith" in color design.', 'Background': 'Art director (ID UX_006).', 'Relationships': 'Works with Rei Vatra (color), Haneul Park (VR atmospheres), Marcus Chen (rendering performance).'}
+
+## Name Variants (RULING-L1-STAFF-NAME-RECONCILIATION, 2026-12-10)
+
+- **"Keira Loomis"**: a legacy name variant of this character, not a separate person. It comes from the GUMAS staff roster in the 2025-06-03 restore capsule (`GUMAS_Staff_Core_Module_Rebuild.json`, which is the `GUMAS_Master_Transfer_Bundle_v1_RC` deliverable). There it carries the legacy role "Visual Concepts Lead". The canonical name and role above are unchanged. See DRIFT_LOG 2026-12-10.
+

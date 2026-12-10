@@ -1,0 +1,9 @@
+{
+  "subject_ref": "threadcore_payload_v3_5_1",
+  "evidence_refs": [
+    "canon/L3/THREADCORE_UPGRADED_PAYLOAD_v3.5.1_loom_unification.json"
+  ],
+  "layers": [
+    "L3"
+  ]
+}

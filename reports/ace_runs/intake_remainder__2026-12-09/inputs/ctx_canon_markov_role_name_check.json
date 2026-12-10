@@ -1,0 +1,9 @@
+{
+  "subject_ref": "ORION.ENTITY.0020",
+  "evidence_refs": [
+    "canon/L1/station/ORION_STATION_CANONICAL_STAFF_REGISTRY.json"
+  ],
+  "layers": [
+    "L1"
+  ]
+}

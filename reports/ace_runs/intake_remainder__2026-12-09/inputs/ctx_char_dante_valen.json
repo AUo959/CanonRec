@@ -1,0 +1,14 @@
+{
+  "existence_status": "possible_existing",
+  "origin_is_simulation": false,
+  "location_type": "undetermined",
+  "name": "Dante Valen",
+  "canonical_name": "Dante Valen",
+  "aliases": [],
+  "role": "Group Comms Facilitator (Live Chat Host)",
+  "origin": "GUMAS_Staff_Core_Module_Rebuild.json (2025-06 restore capsule deliverable)",
+  "contextual_refs": [
+    "aurora-ace-reviews/intake-remainder-20261209/sources/GUMAS_Staff_Core_Module_Rebuild.json",
+    "aurora-ace-reviews/intake-remainder-20261209/sources/THREADCORE_GUMAS_Master_Restore_v1_RC.yaml"
+  ]
+}
