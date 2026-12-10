@@ -1,0 +1,11 @@
+{
+  "answer": "ACE found no authoritative committed claim for the requested field in the scoped evidence set.",
+  "invocation_id": "ace.invocation.interactive.5847553dbee8161b7cf8",
+  "invocation_mode": "interactive",
+  "invocation_sidecar": "~/dev/aurora-ace-reviews/intake-remainder-20261209/step2/markov_role_name_check.ace-invocation.json",
+  "materialization": "blocked",
+  "ok": true,
+  "packet": "~/dev/aurora-ace-reviews/intake-remainder-20261209/step2/markov_role_name_check",
+  "status": "EXECUTION_BLOCKED",
+  "subject_type": "canon_fact"
+}

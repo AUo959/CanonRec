@@ -1,0 +1,11 @@
+{
+  "answer": "ACE found no authoritative committed claim for the requested field in the scoped evidence set.",
+  "invocation_id": "ace.invocation.interactive.913e642cab7353263d4f",
+  "invocation_mode": "interactive",
+  "invocation_sidecar": "~/dev/aurora-ace-reviews/intake-remainder-20261209/step2/threadcore_glyph_agents.ace-invocation.json",
+  "materialization": "blocked",
+  "ok": true,
+  "packet": "~/dev/aurora-ace-reviews/intake-remainder-20261209/step2/threadcore_glyph_agents",
+  "status": "EXECUTION_BLOCKED",
+  "subject_type": "canon_fact"
+}

@@ -1,0 +1,16 @@
+{
+  "existence_status": "possible_existing",
+  "origin_is_simulation": false,
+  "location_type": "undetermined",
+  "name": "Dr. Amelia Rivers",
+  "canonical_name": "Dr. Amelia Rivers",
+  "aliases": [
+    "Amelia Rivers"
+  ],
+  "role": "AI Systems Specialist (Original Panel)",
+  "origin": "GUMAS_Staff_Core_Module_Rebuild.json (2025-06 restore capsule deliverable)",
+  "contextual_refs": [
+    "aurora-ace-reviews/intake-remainder-20261209/sources/GUMAS_Staff_Core_Module_Rebuild.json",
+    "CanonRec:DRIFT_LOG.md"
+  ]
+}

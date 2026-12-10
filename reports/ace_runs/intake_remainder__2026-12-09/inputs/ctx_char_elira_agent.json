@@ -1,0 +1,15 @@
+{
+  "existence_status": "possible_existing",
+  "origin_is_simulation": false,
+  "location_type": "undetermined",
+  "name": "Elira",
+  "canonical_name": "Elira",
+  "aliases": [
+    "quantum.elira.v1"
+  ],
+  "role": "Dormant agent template (quantum.elira.v1)",
+  "origin": "agent_template_quantum_elira.vsig (2025-05)",
+  "contextual_refs": [
+    "aurora-ace-reviews/intake-remainder-20261209/sources/agent_template_quantum_elira.vsig"
+  ]
+}

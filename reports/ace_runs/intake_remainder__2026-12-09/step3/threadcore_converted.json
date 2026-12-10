@@ -1,0 +1,270 @@
+{
+  "domain": "threadcore",
+  "scan_meta": {
+    "timestamp": "2026-12-09T07:44:45.066986+00:00",
+    "repo": "~/dev/aurora-ace-reviews/intake-remainder-20261209",
+    "roots": [
+      "~/dev/aurora-ace-reviews/intake-remainder-20261209/step3/converted"
+    ],
+    "strictness": "balanced",
+    "coverage": {
+      "roots_configured": 1,
+      "roots_resolved": 1,
+      "roots_missing": []
+    }
+  },
+  "summary": {
+    "total_artifacts": 2,
+    "total_findings": 12,
+    "by_severity": {
+      "BLOCK": 8,
+      "WARN": 4,
+      "INFO": 0
+    },
+    "by_family": {
+      "payload_capsule": 2
+    }
+  },
+  "artifacts": [
+    {
+      "file": "step3/converted/THREADCORE_GUMAS_Master_Restore_v1_RC.json",
+      "family": "payload_capsule",
+      "identity": "THREADCORE::v3.5_macroready",
+      "identity_fields": {
+        "capsule_id": null,
+        "augmentation": "THREADCORE",
+        "version": "v3.5_macroready"
+      },
+      "status": "blocked"
+    },
+    {
+      "file": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "family": "payload_capsule",
+      "identity": null,
+      "identity_fields": {
+        "capsule_id": null,
+        "augmentation": null,
+        "version": null
+      },
+      "status": "blocked"
+    }
+  ],
+  "findings": [
+    {
+      "domain": "threadcore",
+      "severity": "BLOCK",
+      "rule_id": "B_MISSING_ANCHOR_SEED",
+      "file": "step3/converted/THREADCORE_GUMAS_Master_Restore_v1_RC.json",
+      "source_path": "step3/converted/THREADCORE_GUMAS_Master_Restore_v1_RC.json",
+      "message": "Payload capsule missing anchor_seed outside DRIFTPULSE profile.",
+      "rationale": "Payload capsule missing anchor_seed outside DRIFTPULSE profile.",
+      "evidence": "",
+      "remediation": "Set anchor_seed for payload and capsule artifacts.",
+      "suggested_fix": "Set anchor_seed for payload and capsule artifacts.",
+      "family": "payload_capsule",
+      "blocking_scope": "authoritative",
+      "source_tool": "threadcore-governance-scan"
+    },
+    {
+      "domain": "threadcore",
+      "severity": "BLOCK",
+      "rule_id": "B_MISSING_ETHICS_PROTOCOL",
+      "file": "step3/converted/THREADCORE_GUMAS_Master_Restore_v1_RC.json",
+      "source_path": "step3/converted/THREADCORE_GUMAS_Master_Restore_v1_RC.json",
+      "message": "Missing required ethics protocol field: ethics_protocol.",
+      "rationale": "Missing required ethics protocol field: ethics_protocol.",
+      "evidence": "",
+      "remediation": "Set ethics_protocol to 'Picard_Delta_3'.",
+      "suggested_fix": "Set ethics_protocol to 'Picard_Delta_3'.",
+      "family": "payload_capsule",
+      "blocking_scope": "authoritative",
+      "source_tool": "threadcore-governance-scan"
+    },
+    {
+      "domain": "threadcore",
+      "severity": "BLOCK",
+      "rule_id": "B_PAYLOAD_REQUIRED_FIELD",
+      "file": "step3/converted/THREADCORE_GUMAS_Master_Restore_v1_RC.json",
+      "source_path": "step3/converted/THREADCORE_GUMAS_Master_Restore_v1_RC.json",
+      "message": "Payload capsule missing required field: ethics_protocol.",
+      "rationale": "Payload capsule missing required field: ethics_protocol.",
+      "evidence": "",
+      "remediation": "Populate payload field 'ethics_protocol'.",
+      "suggested_fix": "Populate payload field 'ethics_protocol'.",
+      "family": "payload_capsule",
+      "blocking_scope": "authoritative",
+      "source_tool": "threadcore-governance-scan"
+    },
+    {
+      "domain": "threadcore",
+      "severity": "BLOCK",
+      "rule_id": "B_MISSING_ANCHOR_SEED",
+      "file": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "source_path": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "message": "Payload capsule missing anchor_seed outside DRIFTPULSE profile.",
+      "rationale": "Payload capsule missing anchor_seed outside DRIFTPULSE profile.",
+      "evidence": "",
+      "remediation": "Set anchor_seed for payload and capsule artifacts.",
+      "suggested_fix": "Set anchor_seed for payload and capsule artifacts.",
+      "family": "payload_capsule",
+      "blocking_scope": "authoritative",
+      "source_tool": "threadcore-governance-scan"
+    },
+    {
+      "domain": "threadcore",
+      "severity": "BLOCK",
+      "rule_id": "B_MISSING_ETHICS_PROTOCOL",
+      "file": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "source_path": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "message": "Missing required ethics protocol field: ethics_protocol.",
+      "rationale": "Missing required ethics protocol field: ethics_protocol.",
+      "evidence": "",
+      "remediation": "Set ethics_protocol to 'Picard_Delta_3'.",
+      "suggested_fix": "Set ethics_protocol to 'Picard_Delta_3'.",
+      "family": "payload_capsule",
+      "blocking_scope": "authoritative",
+      "source_tool": "threadcore-governance-scan"
+    },
+    {
+      "domain": "threadcore",
+      "severity": "BLOCK",
+      "rule_id": "B_MISSING_IDENTITY",
+      "file": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "source_path": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "message": "Payload capsule missing identity (capsule_id or augmentation+version).",
+      "rationale": "Payload capsule missing identity (capsule_id or augmentation+version).",
+      "evidence": "",
+      "remediation": "Add capsule_id or populate both augmentation and version fields.",
+      "suggested_fix": "Add capsule_id or populate both augmentation and version fields.",
+      "family": "payload_capsule",
+      "blocking_scope": "authoritative",
+      "source_tool": "threadcore-governance-scan"
+    },
+    {
+      "domain": "threadcore",
+      "severity": "BLOCK",
+      "rule_id": "B_PAYLOAD_REQUIRED_FIELD",
+      "file": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "source_path": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "message": "Payload capsule missing required field: role.",
+      "rationale": "Payload capsule missing required field: role.",
+      "evidence": "",
+      "remediation": "Populate payload field 'role'.",
+      "suggested_fix": "Populate payload field 'role'.",
+      "family": "payload_capsule",
+      "blocking_scope": "authoritative",
+      "source_tool": "threadcore-governance-scan"
+    },
+    {
+      "domain": "threadcore",
+      "severity": "BLOCK",
+      "rule_id": "B_PAYLOAD_REQUIRED_FIELD",
+      "file": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "source_path": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "message": "Payload capsule missing required field: ethics_protocol.",
+      "rationale": "Payload capsule missing required field: ethics_protocol.",
+      "evidence": "",
+      "remediation": "Populate payload field 'ethics_protocol'.",
+      "suggested_fix": "Populate payload field 'ethics_protocol'.",
+      "family": "payload_capsule",
+      "blocking_scope": "authoritative",
+      "source_tool": "threadcore-governance-scan"
+    },
+    {
+      "domain": "threadcore",
+      "severity": "WARN",
+      "rule_id": "W_OPTIONAL_BEACON_SUBSTRUCTURE",
+      "file": "step3/converted/THREADCORE_GUMAS_Master_Restore_v1_RC.json",
+      "source_path": "step3/converted/THREADCORE_GUMAS_Master_Restore_v1_RC.json",
+      "message": "Payload capsule missing optional beacon_contact substructure.",
+      "rationale": "Payload capsule missing optional beacon_contact substructure.",
+      "evidence": "",
+      "remediation": "Add beacon_contact for inter-module signaling consistency.",
+      "suggested_fix": "Add beacon_contact for inter-module signaling consistency.",
+      "family": "payload_capsule",
+      "blocking_scope": "authoritative",
+      "source_tool": "threadcore-governance-scan"
+    },
+    {
+      "domain": "threadcore",
+      "severity": "WARN",
+      "rule_id": "W_OPTIONAL_REFLECTION_SUBSTRUCTURE",
+      "file": "step3/converted/THREADCORE_GUMAS_Master_Restore_v1_RC.json",
+      "source_path": "step3/converted/THREADCORE_GUMAS_Master_Restore_v1_RC.json",
+      "message": "Payload capsule missing optional reflection substructure.",
+      "rationale": "Payload capsule missing optional reflection substructure.",
+      "evidence": "",
+      "remediation": "Add threadreflect or augmentations metadata for reflective diagnostics coverage.",
+      "suggested_fix": "Add threadreflect or augmentations metadata for reflective diagnostics coverage.",
+      "family": "payload_capsule",
+      "blocking_scope": "authoritative",
+      "source_tool": "threadcore-governance-scan"
+    },
+    {
+      "domain": "threadcore",
+      "severity": "WARN",
+      "rule_id": "W_OPTIONAL_BEACON_SUBSTRUCTURE",
+      "file": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "source_path": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "message": "Payload capsule missing optional beacon_contact substructure.",
+      "rationale": "Payload capsule missing optional beacon_contact substructure.",
+      "evidence": "",
+      "remediation": "Add beacon_contact for inter-module signaling consistency.",
+      "suggested_fix": "Add beacon_contact for inter-module signaling consistency.",
+      "family": "payload_capsule",
+      "blocking_scope": "authoritative",
+      "source_tool": "threadcore-governance-scan"
+    },
+    {
+      "domain": "threadcore",
+      "severity": "WARN",
+      "rule_id": "W_OPTIONAL_REFLECTION_SUBSTRUCTURE",
+      "file": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "source_path": "step3/converted/threadcore_continuity_symbolic_threadseal_v2.3.0__Text_109.json",
+      "message": "Payload capsule missing optional reflection substructure.",
+      "rationale": "Payload capsule missing optional reflection substructure.",
+      "evidence": "",
+      "remediation": "Add threadreflect or augmentations metadata for reflective diagnostics coverage.",
+      "suggested_fix": "Add threadreflect or augmentations metadata for reflective diagnostics coverage.",
+      "family": "payload_capsule",
+      "blocking_scope": "authoritative",
+      "source_tool": "threadcore-governance-scan"
+    }
+  ],
+  "verdict": "BLOCK",
+  "promotion_readiness": "NOT_READY",
+  "l3_bridge": {
+    "generated_at": "2026-12-09T07:44:45.066986+00:00",
+    "entities": {
+      "protocol_update": {
+        "protocol_name": "Picard_Delta_3",
+        "version": "v3.5_macroready",
+        "change_description": "THREADCORE governance scan bridge generated from deterministic findings; BLOCK=8, WARN=4.",
+        "affected_layers": [
+          "L3"
+        ],
+        "backward_compatible": false,
+        "anchor_impact": true
+      },
+      "schema_definition": {
+        "schema_name": "THREADCORE Governance Validation Snapshot",
+        "version": "1.0",
+        "fields": [
+          "family",
+          "identity",
+          "severity",
+          "rule_id",
+          "message",
+          "suggested_fix"
+        ]
+      },
+      "anchor_rule": {
+        "anchor_id": "THREADCORE::VISIBLE_NODE.ORION.*",
+        "rule_description": "Beacon registry markers must use THREADCORE::VISIBLE_NODE.ORION.* and preserve identity continuity under Picard_Delta_3 governance.",
+        "affected_layers": [
+          "L3"
+        ]
+      }
+    }
+  }
+}

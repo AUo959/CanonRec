@@ -1,0 +1,3 @@
+AURORA_ACE_LIVE_TESTS=1 ~/dev/aurora-ace-runtime/bin/python -m pytest tests/test_aurora_ace.py -q
+......                                                                   [100%]
+6 passed in 2.17s
