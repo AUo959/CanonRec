@@ -48,3 +48,11 @@ Shepard is the station's kinetic center of gravity: scheduling, coordination, an
 ## Legacy Drift Trace
 
 {'name': 'Maya Shepard', 'name_variants': ['Maya Shepard'], 'roles': ['Deputy Commander', 'Executive Officer', 'FleetOps Commander'], 'sources': ['ORION_STATION_CREW_MANIFEST.md', 'ORION_STATION_STAFF_REGISTRY_INTEGRATION_COMPLETE.md'], 'certainty': 'CANON', 'notes': ['Hierarchy line', 'Name field']}
+
+## Personal Details (owner-approved 2026-12-11; RD-SESSION-FACTS)
+
+- Speaks four languages fluently and a fifth (Mandarin) badly. *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 85.*
+- Originally trained as an urban planner; thinks of the station as a living system of flows, people and thresholds. *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 85.*
+- Research interest: urban cognition mapping (how dense human environments shape collective decision-making). *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 280.*
+
+These add to the record above and change no existing value. See DRIFT_LOG 2026-12-11.

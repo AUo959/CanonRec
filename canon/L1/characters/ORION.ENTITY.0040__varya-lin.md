@@ -40,3 +40,9 @@ Lin leads scientific program integrity across Orion's experiments and simulation
 ## Legacy Drift Trace
 
 {'name': 'Varya Lin', 'name_variants': ['Dr. Varya Lin'], 'roles': ['Chief Science Officer'], 'sources': ['ORION_STATION_STAFF_REGISTRY_INTEGRATION_COMPLETE.md'], 'certainty': 'CANON', 'notes': ['Hierarchy line']}
+
+## Personal Details (owner-approved 2026-12-11; RD-SESSION-FACTS)
+
+- Research interest: self-healing materials with embedded computational logic (materials that reason about damage, not just report it). *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 269.*
+
+These add to the record above and change no existing value. See DRIFT_LOG 2026-12-11.

@@ -43,3 +43,10 @@ Feldman leads medical care with equal emphasis on physiology and psychology. In 
 ## Legacy Drift Trace
 
 {'name': 'Ren Feldman', 'name_variants': ['Dr. Ren Feldman'], 'roles': ['Medical Officer'], 'sources': ['ORION_STATION_STAFF_REGISTRY_INTEGRATION_COMPLETE.md'], 'certainty': 'CANON', 'notes': ['Hierarchy line']}
+
+## Personal Details (owner-approved 2026-12-11; RD-SESSION-FACTS)
+
+- Has memorized the resting heart rate of every senior staff member, from attention and a memory for numbers rather than any assigned monitoring. *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 125.*
+- Research interest: longitudinal microbiome mapping in closed environments (gut-brain axis over multi-year isolation). *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 300.*
+
+These add to the record above and change no existing value. See DRIFT_LOG 2026-12-11.

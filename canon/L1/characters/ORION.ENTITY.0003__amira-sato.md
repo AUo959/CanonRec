@@ -44,3 +44,10 @@ Sato treats ethics as an operational system: constraints, audits, and decision l
 ## Legacy Drift Trace
 
 {'name': 'Amira Sato', 'name_variants': ['Dr. Amira Sato'], 'roles': ['Chief Ethics & Compliance Officer'], 'sources': ['ORION_STATION_STAFF_REGISTRY_INTEGRATION_COMPLETE.md'], 'certainty': 'CANON', 'notes': ['Hierarchy line']}
+
+## Personal Details (owner-approved 2026-12-11; RD-SESSION-FACTS)
+
+- Her first doctorate was in materials science. She moved into ethics after a project she worked on was used in a way she had not anticipated and could not stop; she still thinks about that project. *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 110.*
+- Research interest: independent algorithmic governance auditing (tracing the reasoning of AI-assisted governance tools, not just their outputs). *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 295.*
+
+These add to the record above and change no existing value. See DRIFT_LOG 2026-12-11.

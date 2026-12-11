@@ -30,3 +30,10 @@ Noor is the architect of reflexive oversight around Aurora-designing mechanisms 
 ## Legacy Drift Trace
 
 {'name': 'Elira Noor', 'name_variants': ['Dr. Elira Noor'], 'roles': ['Chief Ethics Officer', 'Ethics Oversight'], 'sources': ['ORION_STATION_CREW_MANIFEST.md', 'Orion_Station_Master_Text_v2_6.txt'], 'certainty': 'CANON', 'notes': ['Header line', 'Name field']}
+
+## Personal Details (owner-approved 2026-12-11; RD-SESSION-FACTS)
+
+- Keeps handwritten paper journals (about eleven, in her quarters), with no sync to any station system; she does not let Aurora index them. Started as a discipline to keep her own unprocessed thoughts apart from her reflexivity work. Separate from her "Mirrorfield Tests" log. *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 90.*
+- Research interest: real-time AI reflexivity (systems that audit their own reasoning chains and flag drift before it propagates). *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 254.*
+
+These add to the record above and change no existing value. See DRIFT_LOG 2026-12-11.

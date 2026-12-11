@@ -43,3 +43,9 @@ Markov coordinates security with a bias toward de-escalation and intelligence. H
 ## Legacy Drift Trace
 
 {'name': 'Julian Markov', 'name_variants': ['Julian Markov'], 'roles': ['Chief Security Officer'], 'sources': ['ORION_STATION_STAFF_REGISTRY_INTEGRATION_COMPLETE.md'], 'certainty': 'CANON', 'notes': ['Hierarchy line']}
+
+## Personal Details (owner-approved 2026-12-11; RD-SESSION-FACTS)
+
+- Research interest (speaking as Chief Security Officer): quantum key distribution at scale, and its first national-level deployments under adversarial pressure. *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 259.*
+
+These add to the record above and change no existing value. See DRIFT_LOG 2026-12-11.
