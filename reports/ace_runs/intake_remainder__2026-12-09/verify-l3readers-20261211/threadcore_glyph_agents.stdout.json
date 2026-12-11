@@ -1,0 +1,11 @@
+{
+  "answer": "ACE retrieved one unambiguous committed canonical value for threadcore.glyph_agents from 1 supporting claim(s); no repository mutation occurred.",
+  "invocation_id": "ace.invocation.interactive.d8d74813474d89528ba2",
+  "invocation_mode": "interactive",
+  "invocation_sidecar": "~/dev/aurora-ace-reviews/intake-remainder-20261209/verify-l3readers-20261211/threadcore_glyph_agents.ace-invocation.json",
+  "materialization": "not_required",
+  "ok": true,
+  "packet": "~/dev/aurora-ace-reviews/intake-remainder-20261209/verify-l3readers-20261211/threadcore_glyph_agents",
+  "status": "RETRIEVED_CANON",
+  "subject_type": "canon_fact"
+}

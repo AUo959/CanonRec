@@ -1,0 +1,11 @@
+{
+  "answer": "The lookup names Orion Station (L1) personnel. L1 is outside ACE's scope by design and is Aurora's prerogative; ACE neither retrieved nor will generate this person.",
+  "invocation_id": "ace.invocation.interactive.1fe1a48864cacc7d8e7a",
+  "invocation_mode": "interactive",
+  "invocation_sidecar": "~/dev/aurora-ace-reviews/intake-remainder-20261209/verify-l1guard-20261211/amelia_rivers.ace-invocation.json",
+  "materialization": "blocked",
+  "ok": true,
+  "packet": "~/dev/aurora-ace-reviews/intake-remainder-20261209/verify-l1guard-20261211/amelia_rivers",
+  "status": "EXECUTION_BLOCKED",
+  "subject_type": "character"
+}

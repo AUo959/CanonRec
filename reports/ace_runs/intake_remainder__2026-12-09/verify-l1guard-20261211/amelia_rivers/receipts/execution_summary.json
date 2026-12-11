@@ -1,0 +1,10 @@
+{
+  "canon_mutation": false,
+  "character_retrieval_version": "0.5.0",
+  "duration_ms": 165.296,
+  "engine": "aurora_ace",
+  "experiment_advanced": false,
+  "generator_invoked": false,
+  "runtime_mutation": false,
+  "status": "EXECUTION_BLOCKED"
+}

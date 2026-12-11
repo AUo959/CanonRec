@@ -65,3 +65,7 @@ Copied from the owner's local review folder `~/dev/aurora-ace-reviews/intake-rem
 The owner ruled on 2026-12-10; see DRIFT_LOG 2026-12-10:
 - Keira Loomis is Keira Halden (0023), and Dante Valen is Dante Kyros (0009). These are name reconciliations only.
 - Amelia Rivers is first crew, not a meta persona. This supersedes the "existing drift ruling" line in the character table above.
+
+## Verification re-runs (2026-12-11)
+- [`verify-l1guard-20261211/`](verify-l1guard-20261211/README.md): after ORIONCORE #185, the L1 character lookups return `out_of_scope_layer` (route to Aurora) instead of `no_prior_record`.
+- [`verify-l3readers-20261211/`](verify-l3readers-20261211/README.md): after ORIONCORE #186, the three L3 THREADCORE lookups that were blocked on 12-09 return RETRIEVED_CANON (glyph agents; v3.5.1_macroready; EOS_SEED_ORION), and the YAML continuity seal reads Aurora_Continuity_Seal_v2.2.5.

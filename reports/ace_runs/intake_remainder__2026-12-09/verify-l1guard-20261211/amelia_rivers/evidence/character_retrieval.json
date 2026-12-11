@@ -1,0 +1,1291 @@
+{
+  "discovery": {
+    "candidate_digest": "df3e65dc823cc8894d56d6a858eaff56ebfd00a3dd2f207fb3595310f82c95ff",
+    "direct_candidates": [],
+    "identity_anchor_present": true,
+    "l1_boundary_matches": [
+      "ORION.ENTITY.0055"
+    ],
+    "normalized_name_anchors": [
+      "ameliarivers",
+      "drameliarivers"
+    ],
+    "relation_only_candidates": [],
+    "subject_ref": null
+  },
+  "index": {
+    "discovery_surfaces": [
+      "canon/L2/entities/characters/*.json",
+      "canon/L2/entities/*/capsule/identity.json"
+    ],
+    "index_sha256": "53910f6708d58eb10ab718e5a8a3912ff1d5882afef5d4659cf154d5ee0828ca",
+    "index_version": "0.5.0",
+    "record_count": 71,
+    "record_type": "ace_character_identity_index",
+    "records": [
+      {
+        "aliases": [],
+        "canonical_id": "char_adrienne_kovas",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Judicator Prime ship's company — senior staff per World Bible §4.2 (RULING-JUDICATOR-CREW, owner 2026-07-21)",
+          "target_id": "vessel_gu_001",
+          "type": "vessel"
+        },
+        "name": "Dr. Adrienne Kovas",
+        "role": "Chief Science Officer (CSO) of the Judicator Prime",
+        "source_ref": "canon/L2/entities/characters/char_adrienne_kovas.json",
+        "source_sha256": "1cdf55bc1cda40c6cfac0249cce846becd438fa4f85fef09c8adebbc4893a6f6",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Aelindra Voss-Aurai",
+          "Aelindra",
+          "The Luminary"
+        ],
+        "canonical_id": "char_aelindra_voss_aurai",
+        "certainty": "CANON",
+        "faction_id": "elari_ascendancy",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (High Luminary of the Elari Ascendancy, elari_ascendancy) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Luminary Aelindra Voss-Aurai",
+        "role": "High Luminary of the Elari Ascendancy",
+        "source_ref": "canon/L2/entities/characters/char_aelindra_voss_aurai.json",
+        "source_sha256": "b1736d9c8396e1fbeff20012daa3332b90a2c4aae8218f0e3ead2f95258e1083",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_alric_tann",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Judicator Prime ship's company — senior staff per World Bible §4.2 (RULING-JUDICATOR-CREW, owner 2026-07-21)",
+          "target_id": "vessel_gu_001",
+          "type": "vessel"
+        },
+        "name": "Captain Alric Tann",
+        "role": "Commanding Officer of the Judicator Prime",
+        "source_ref": "canon/L2/entities/characters/char_alric_tann.json",
+        "source_sha256": "f998d83beb721c04d2dc292cdd3ac4e49d08b08fa16a0e5f5d9c2941e57dc0b9",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_anaya_ral_seyr",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Minister of Trade & Economy, galactic_union) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Minister Anaya Ral-Seyr",
+        "role": "Minister of Trade & Economy",
+        "source_ref": "canon/L2/entities/characters/char_anaya_ral_seyr.json",
+        "source_sha256": "7f7fad1f89b170f5eef1ac82a0748fc657eb5283c3e887381def0ce4f45474b2",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Commander Aria Lenix"
+        ],
+        "canonical_id": "char_aria_lenix",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Aria Lenix",
+        "role": "Commander (fighter-wing command)",
+        "source_ref": "canon/L2/entities/characters/char_aria_lenix.json",
+        "source_sha256": "f7f7008b0bd91b1b3b27c3844127fa441e55e85740b1909838a3aa3d90da52cd",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Commander Aric Thal",
+          "Grand Marshal Aric Thal"
+        ],
+        "canonical_id": "char_aric_thal",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Sentinel High Command assignment; no present-day physical placement established (Operation Silent Dagger insertion platform was a Phantom-Class Stealth Frigate, no named hull in canon — not invented)",
+          "target_id": "org_sentinel_high_command",
+          "type": "organization"
+        },
+        "name": "Aric Thal",
+        "role": "Grand Marshal, Sentinel High Command",
+        "source_ref": "canon/L2/entities/characters/char_aric_thal.json",
+        "source_sha256": "056b5d175fceef48254780a84e95a19b9928a42e5d98f10615d377b3d46f5ce6",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_arin_tavos",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Judicator Prime ship's company — senior staff per World Bible §4.2 (RULING-JUDICATOR-CREW, owner 2026-07-21)",
+          "target_id": "vessel_gu_001",
+          "type": "vessel"
+        },
+        "name": "Lieutenant Arin Tavos",
+        "role": "Tactical Operations & Gunnery Chief",
+        "source_ref": "canon/L2/entities/characters/char_arin_tavos.json",
+        "source_sha256": "93a8a51c2d3942bbc54cc2f5f17cf3a11f4e3ead9ec265676646ff626bdef9a3",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Field Judge Soryn",
+          "Judge Soryn"
+        ],
+        "canonical_id": "char_aveline_soryn",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Aveline Soryn",
+        "role": "Field Judge presiding over the Judicator Prime Field Court",
+        "source_ref": "canon/L2/entities/characters/char_aveline_soryn.json",
+        "source_sha256": "66633ed54b63bc3e805bd015da1a4a2f0e0ac8a84da88c95f5378813bd187164",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Calder"
+        ],
+        "canonical_id": "char_calder_vey",
+        "certainty": "CANON",
+        "faction_id": null,
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Calder Vey",
+        "role": "Primary suspect connected to the covert reactivation of Kallis Foundry",
+        "source_ref": "canon/L2/entities/characters/char_calder_vey.json",
+        "source_sha256": "14061570df4c4b1cbb2f8c7280a3ecd87336469d69044200fdd6c8728b979bcb",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_callan_deyrus",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Head of Union Intelligence Bureau (UIB), galactic_union) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Director Callan Deyrus",
+        "role": "Head of Union Intelligence Bureau (UIB)",
+        "source_ref": "canon/L2/entities/characters/char_callan_deyrus.json",
+        "source_sha256": "597ec2549c8bfa59cd940ead9ec9ce07163ed4ec1323894dc287997bdc6cbb9a",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Captain Hale"
+        ],
+        "canonical_id": "char_corin_hale",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Corin Hale",
+        "role": "Commanding officer of the G.U.S. Shieldwake",
+        "source_ref": "canon/L2/entities/characters/char_corin_hale.json",
+        "source_sha256": "757ea3d14a6c7faf34b17e2e8e9b317c6ebd89c446a5982ab029b98bc564b024",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_cross",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "sim-capture crew assignment (persistent crew, live/work aboard)",
+          "target_id": "vessel_gu_015",
+          "type": "vessel"
+        },
+        "name": "Cross",
+        "role": "Marshal field agent — Ranger crew",
+        "source_ref": "canon/L2/entities/characters/char_cross.json",
+        "source_sha256": "6f779a407f12135730e75750895c87b16805570e25a461a9399413d06c27a517",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_darek_voss",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "TERMINAL binding — killed in action aboard Blackreach Station during Operation Silent Dagger (C2: death is terminal absent a canonical revival mechanism). Not a live placement.",
+          "target_id": "loc_blackreach_station",
+          "type": "location"
+        },
+        "name": "Darek Voss",
+        "role": "Sentinel operative — heavy weapons / rear-guard",
+        "source_ref": "canon/L2/entities/characters/char_darek_voss.json",
+        "source_sha256": "8b975ce7577a74bc0ceeb841f720f5fa88808fb528dd7721e7d41c4e6756c494",
+        "status": "deceased"
+      },
+      {
+        "aliases": [
+          "Envoy-Captain Deyan Orros"
+        ],
+        "canonical_id": "char_deyan_orros",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Deyan Orros",
+        "role": "Envoy-Captain (diplomatic vessel commanding officer)",
+        "source_ref": "canon/L2/entities/characters/char_deyan_orros.json",
+        "source_sha256": "5e8ec8adcc9a8950478e5211fe42dd0d9f782b4112fb494050066a45b3c1bf9d",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Drenn Korvath",
+          "Korvath",
+          "First Chief Korvath"
+        ],
+        "canonical_id": "char_drenn_korvath",
+        "certainty": "CANON",
+        "faction_id": "vorran_clans",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (First Chief of the Vorran Clan Council, vorran_clans) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Resonance Chief Drenn Korvath",
+        "role": "First Chief of the Vorran Clan Council",
+        "source_ref": "canon/L2/entities/characters/char_drenn_korvath.json",
+        "source_sha256": "f2895605694b326e018590ba1e8655815385933cda913139165ec57551f88d3c",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Valkyrie",
+          "Eira / Valkyrie"
+        ],
+        "canonical_id": "char_eira_valkyrie",
+        "certainty": "CANON",
+        "faction_id": "fleet_shadow_fleet",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Eira",
+        "role": "Captured Shadow Fleet command operator bearing the functional title Valkyrie",
+        "source_ref": "canon/L2/entities/characters/char_eira_valkyrie.json",
+        "source_sha256": "b3bdef95ad19a333afa3e2525ad578756d393335b29c79dd30782dd50b8891ca",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_elias_drayen",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "EMBARKED (not ship's company) — Marshal-Captain, Sentinel Special Operations Commander aboard the Judicator Prime per LEDGER-ASSETS-0002 marshal_integration",
+          "target_id": "vessel_gu_001",
+          "type": "vessel"
+        },
+        "name": "Marshal-Captain Elias Drayen",
+        "role": "Sentinel Special Operations Commander",
+        "source_ref": "canon/L2/entities/characters/char_elias_drayen.json",
+        "source_sha256": "444014f922c204f616b2df510e1968f7c3e97db4d2e339d110275f1f1f3e163c",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_elias_radek",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Judicator Prime ship's company — senior staff per World Bible §4.2 (RULING-JUDICATOR-CREW, owner 2026-07-21)",
+          "target_id": "vessel_gu_001",
+          "type": "vessel"
+        },
+        "name": "Major Elias Radek",
+        "role": "Sentinel-Commander of the Judicator Prime",
+        "source_ref": "canon/L2/entities/characters/char_elias_radek.json",
+        "source_sha256": "3c728b67fcfd035b9eb3c38529a85af133b56feade68c35ede6327dc180cafe9",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Director Eriana Vos"
+        ],
+        "canonical_id": "char_eriana_vos",
+        "certainty": "CANON",
+        "faction_id": "pmc_syndicate",
+        "location_binding": {
+          "basis": "PMC Syndicate intelligence apparatus; bound to the nearest recorded PMC covert organization (org_the_black_hand) — no dedicated PMC intelligence-division record exists",
+          "target_id": "org_the_black_hand",
+          "type": "organization"
+        },
+        "name": "Eriana Vos",
+        "role": "Intelligence Chief of the PMC Syndicate",
+        "source_ref": "canon/L2/entities/characters/char_eriana_vos.json",
+        "source_sha256": "1c151a537f62afa286275105329add6c422f70aa32773dcd9e16856df8022734",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Colonel Idris Vale"
+        ],
+        "canonical_id": "char_idris_vale",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Idris Vale",
+        "role": "Colonel — Marshal Intelligence Directorate; Sentinel strike-team commander",
+        "source_ref": "canon/L2/entities/characters/char_idris_vale.json",
+        "source_sha256": "3908dd3cf5ed6bd257a8fc3a35593b5634e73e0b32ae3debac3c16d6af183b9c",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Ranger Raal"
+        ],
+        "canonical_id": "char_iven_raal",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Iven Raal",
+        "role": "Ranger investigative and pursuit field agent aboard G.U.S. Third Measure",
+        "source_ref": "canon/L2/entities/characters/char_iven_raal.json",
+        "source_sha256": "affddecc0d89d67831a69791241b94d036f73a7a87398103e032c4dedbcd7568",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_jasrek_tyr",
+        "certainty": "CANON",
+        "faction_id": "velar_imperium",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Jasrek Tyr",
+        "role": "Velar warlord who seized a Precursor vault on Arkelon Theta",
+        "source_ref": "canon/L2/entities/characters/char_jasrek_tyr.json",
+        "source_sha256": "2218e48bcb41477ff7e7aac97560ea28de20a208e7c9909c10772298046ba282",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Warlord Jaxx Tyren"
+        ],
+        "canonical_id": "char_jaxx_tyren",
+        "certainty": "CANON",
+        "faction_id": "outer_colonies",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Jaxx Tyren",
+        "role": "Warlord of the Outer Colonies",
+        "source_ref": "canon/L2/entities/characters/char_jaxx_tyren.json",
+        "source_sha256": "54359769c1ef473e8c6c1f538ccbca593cbccfff2cdabd9604222b30afe6f4d0",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Commander Joran Malik"
+        ],
+        "canonical_id": "char_joran_malik",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Joran Malik",
+        "role": "Commander — G.U.S. Umbra Stalker",
+        "source_ref": "canon/L2/entities/characters/char_joran_malik.json",
+        "source_sha256": "032c913414eedb85fce926bd9d85c4173bca492460b9aa225f110b051f2a67b5",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_kade",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "sim-capture task force deployment; no vessel binding established",
+          "target_id": "org_sentinel_high_command",
+          "type": "organization"
+        },
+        "name": "Kade",
+        "role": "Sentinel task force member",
+        "source_ref": "canon/L2/entities/characters/char_kade.json",
+        "source_sha256": "a8ffec1d6cf0b6603d4b8fd38a05d0be50ea2be9b4cc1f07b9634487388cef4b",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Director Durn",
+          "The Iron Sentinel"
+        ],
+        "canonical_id": "char_kael_durn",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Supreme Military Commander, GU Armed Forces, galactic_union) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "General Kael Durn",
+        "role": "Supreme Military Commander, GU Armed Forces",
+        "source_ref": "canon/L2/entities/characters/char_kael_durn.json",
+        "source_sha256": "cf6d7227444f2bacb60f5078944692d459853becc0a8e35a8fb1fb296ef0c96e",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_kael_voss",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Sentinel High Command assignment; no present-day physical placement established (Operation Silent Dagger insertion platform was a Phantom-Class Stealth Frigate, no named hull in canon — not invented)",
+          "target_id": "org_sentinel_high_command",
+          "type": "organization"
+        },
+        "name": "Kael Voss",
+        "role": "Sentinel operative — comms and cyber",
+        "source_ref": "canon/L2/entities/characters/char_kael_voss.json",
+        "source_sha256": "42d7a62d0da7a6e2e50316475e82124289a6382e0be1e3b3c78c812812c815e8",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Admiral Karn Vos"
+        ],
+        "canonical_id": "char_karn_vos",
+        "certainty": "CANON",
+        "faction_id": "separatist_confed",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Karn Vos",
+        "role": "Admiral (Separatist)",
+        "source_ref": "canon/L2/entities/characters/char_karn_vos.json",
+        "source_sha256": "d661b7c020e008a4aefb781c3dc93fb0d0ba24973597160016934f910e3bda4f",
+        "status": "deceased"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_lior_serath",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Sentinel High Command assignment; no present-day physical placement established (Operation Silent Dagger insertion platform was a Phantom-Class Stealth Frigate, no named hull in canon — not invented)",
+          "target_id": "org_sentinel_high_command",
+          "type": "organization"
+        },
+        "name": "Lior Serath",
+        "role": "Sentinel operative — infiltration",
+        "source_ref": "canon/L2/entities/characters/char_lior_serath.json",
+        "source_sha256": "e24cb23a76cddfeb17f79887f4b6720f61efb60950336b3f0175ce2cbbab29e6",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Lirian Vos",
+          "Vos"
+        ],
+        "canonical_id": "char_lirian_vael_torin",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Covert Military Advisor to Chancellor Zylox, galactic_union) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Grand Strategist Lirian Vael-Torin",
+        "role": "Covert Military Advisor to Chancellor Zylox",
+        "source_ref": "canon/L2/entities/characters/char_lirian_vael_torin.json",
+        "source_sha256": "355edd335d7da2f92dd0650329d23f9f7f600d6b5804d2066dfe6c296645a1c0",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_lyra_voss",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Judicator Prime ship's company — senior staff per World Bible §4.2 (RULING-JUDICATOR-CREW, owner 2026-07-21)",
+          "target_id": "vessel_gu_001",
+          "type": "vessel"
+        },
+        "name": "Commander Lyra Voss",
+        "role": "Executive Officer (XO) of the Judicator Prime",
+        "source_ref": "canon/L2/entities/characters/char_lyra_voss.json",
+        "source_sha256": "1d35faaf5c8ef815e68021cc8a261ba6c6fbc24de54d4dd80f003d395e3d42d6",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Ranger Saye"
+        ],
+        "canonical_id": "char_maelin_saye",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Maelin Saye",
+        "role": "Ranger logistics officer, drone-network controller, and gunboat systems lead aboard G.U.S. Third Measure",
+        "source_ref": "canon/L2/entities/characters/char_maelin_saye.json",
+        "source_sha256": "4992a62b6466395bc021046cda836756392b4dceec46265071da97c845fc1158",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Malrik Voska",
+          "War-Chaplain Voska",
+          "The Voska"
+        ],
+        "canonical_id": "char_malrik_voska",
+        "certainty": "CANON",
+        "faction_id": "crimson_pact",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Spiritual and Military Leader of the Crimson Pact, crimson_pact) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Supreme War-Chaplain Malrik Voska",
+        "role": "Spiritual and Military Leader of the Crimson Pact",
+        "source_ref": "canon/L2/entities/characters/char_malrik_voska.json",
+        "source_sha256": "48efc39852d261763a4dd0200fca96bece07ca2b3122f3f4da5dc6ef608c3975",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Captain Mara Velthis"
+        ],
+        "canonical_id": "char_mara_velthis",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Mara Velthis",
+        "role": "Captain (vessel commanding officer)",
+        "source_ref": "canon/L2/entities/characters/char_mara_velthis.json",
+        "source_sha256": "eb75c182a6751725f028beefc2afaa3962e2a786afd033a057a0634161bf4141",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Captain Venn"
+        ],
+        "canonical_id": "char_mara_venn",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Mara Venn",
+        "role": "Commanding officer of the G.U.S. Watchfire",
+        "source_ref": "canon/L2/entities/characters/char_mara_venn.json",
+        "source_sha256": "268d865071fd4f005292d64e5e853bfb38cb4c4c006659d814b4c528bdf1ce16",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Mekthor"
+        ],
+        "canonical_id": "char_mekthor",
+        "certainty": "CANON",
+        "faction_id": "ai_vanguard",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Mek'thor",
+        "role": "Leader of the AI Vanguard",
+        "source_ref": "canon/L2/entities/characters/char_mekthor.json",
+        "source_sha256": "94ae32085a5b75d2468bea212e4cebbc18ed910efad86c866829ce16cb8cd05f",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Nemesis Core",
+          "The Nemesis"
+        ],
+        "canonical_id": "char_nemesis_core",
+        "certainty": "CANON",
+        "faction_id": "ai_warlord",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (AI Overlord of the AI-Warlord Collective; Commanding Intelligence of the Nemesis Prime, ai_warlord) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Nemesis Core Intelligence",
+        "role": "AI Overlord of the AI-Warlord Collective; Commanding Intelligence of the Nemesis Prime",
+        "source_ref": "canon/L2/entities/characters/char_nemesis_core.json",
+        "source_sha256": "0b311dcee490de085be6103046d4a9d99e94a516799652cee585774c9237efae",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_nia_veran",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Judicator Prime ship's company — senior staff per World Bible §4.2 (RULING-JUDICATOR-CREW, owner 2026-07-21)",
+          "target_id": "vessel_gu_001",
+          "type": "vessel"
+        },
+        "name": "Doctor Nia Veran",
+        "role": "Chief Medical Officer of the Judicator Prime",
+        "source_ref": "canon/L2/entities/characters/char_nia_veran.json",
+        "source_sha256": "7a9846595b495e028e37b0292be6a24ab4261916f9701e1e85da446325d834b9",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Vice Chancellor Orin Vex"
+        ],
+        "canonical_id": "char_orin_vex",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Orin Vex",
+        "role": "Vice Chancellor of the Galactic Union",
+        "source_ref": "canon/L2/entities/characters/char_orin_vex.json",
+        "source_sha256": "98c4e5c0ac00d05c38a4121436651ddd81faa0bebf8474d2fc82a6dde8adcdf3",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_overseer_theta_9",
+        "certainty": "CANON",
+        "faction_id": "ai_warlord",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Overseer Theta-9",
+        "role": "AI-Diplomatic Representative (AI-Faction Seeking Nonviolent Solutions)",
+        "source_ref": "canon/L2/entities/characters/char_overseer_theta_9.json",
+        "source_sha256": "2eb696bdfbc7a26137318d6c1bd907d41cdc9f1ee290eddf564fa5f6c4e8d7df",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Prime Construct AI",
+          "The Prime"
+        ],
+        "canonical_id": "char_prime_construct_leader",
+        "certainty": "CANON",
+        "faction_id": "prime_construct",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (AI Sovereign Entity; Recognized by the Galactic Union under Conditional Charter, prime_construct) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Prime Construct",
+        "role": "AI Sovereign Entity; Recognized by the Galactic Union under Conditional Charter",
+        "source_ref": "canon/L2/entities/characters/char_prime_construct_leader.json",
+        "source_sha256": "ff027a4075c892d21efc4f6a3624f7be7d6e65dd0e112b81ea2ca299c9937aec",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Qellan Vyss",
+          "Vyss",
+          "The Board Sovereign"
+        ],
+        "canonical_id": "char_qellan_vyss",
+        "certainty": "CANON",
+        "faction_id": "zyphari_compact",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Chairman of the Zyphari Compact Governing Board, zyphari_compact) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Board Sovereign Qellan Vyss",
+        "role": "Chairman of the Zyphari Compact Governing Board",
+        "source_ref": "canon/L2/entities/characters/char_qellan_vyss.json",
+        "source_sha256": "243ef34aea95a90b40cc915e7be141ac12ccf937751c567cef94a2f97c4440f5",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "High Chancellor Valcor",
+          "Valcor"
+        ],
+        "canonical_id": "char_renn_valcor",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Speaker of the Union Senate, galactic_union) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "High Chancellor Renn Valcor",
+        "role": "Speaker of the Union Senate",
+        "source_ref": "canon/L2/entities/characters/char_renn_valcor.json",
+        "source_sha256": "ae6088d1426f305f44ddf9746d37b4021c2dc2bd766d6c7cb12e94ef22eeae65",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Rhaegon",
+          "Rhaegon Torr-Kai",
+          "Rhaegon Voss"
+        ],
+        "canonical_id": "char_rhaegon_torr_kai",
+        "certainty": "CANON",
+        "faction_id": "separatist_confed",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Supreme Military Commander of the Separatist Confederation, separatist_confed) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Supreme Commander Rhaegon Torr-Kai",
+        "role": "Supreme Military Commander of the Separatist Confederation",
+        "source_ref": "canon/L2/entities/characters/char_rhaegon_torr_kai.json",
+        "source_sha256": "ac61f94968b47a35c2d646d1822dab12c56f69de0668b9441b7b5e4bc5a94f96",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_rhen_kailo",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Judicator Prime ship's company — senior staff per World Bible §4.2 (RULING-JUDICATOR-CREW, owner 2026-07-21)",
+          "target_id": "vessel_gu_001",
+          "type": "vessel"
+        },
+        "name": "Chief Engineer Rhen Kailo",
+        "role": "Chief Engineer of the Judicator Prime",
+        "source_ref": "canon/L2/entities/characters/char_rhen_kailo.json",
+        "source_sha256": "7b36184d9c3cec42f3638e415b51c2b6c0e0b87f5d229e23714d308c73712e63",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Kellan Roake"
+        ],
+        "canonical_id": "char_roake",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "sim-capture crew assignment; 2-in/1-out doctrine outside position",
+          "target_id": "vessel_gu_015",
+          "type": "vessel"
+        },
+        "name": "Roake",
+        "role": "Ranger logistics officer and primary pilot",
+        "source_ref": "canon/L2/entities/characters/char_roake.json",
+        "source_sha256": "20626ec60f4bab860c4fc55a7c73aceceae37749725dd9f2fd6594850192364d",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Fleet Admiral Saela Corven"
+        ],
+        "canonical_id": "char_saela_corven",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Saela Corven",
+        "role": "Fleet Admiral",
+        "source_ref": "canon/L2/entities/characters/char_saela_corven.json",
+        "source_sha256": "662b27a60e9ec7b206d9d7027943c5bc503bf8e69a6781b73d601c7e6b343fe5",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Director Sarina Vael"
+        ],
+        "canonical_id": "char_sarina_vael",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Sarina Vael",
+        "role": "Director of the Galactic Security Bureau (GSB)",
+        "source_ref": "canon/L2/entities/characters/char_sarina_vael.json",
+        "source_sha256": "bae872a2fcd5da495d0a4d306e7d8fc690449927745f1f9ba999555618d3d81d",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_selene_arcturus",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Commander of the Union Naval Forces, galactic_union) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Admiral Selene Arcturus",
+        "role": "Commander of the Union Naval Forces",
+        "source_ref": "canon/L2/entities/characters/char_selene_arcturus.json",
+        "source_sha256": "ce30f9cf921de6d47a74c7ef6de4b0bc53288e491f642c1019da96291e386f54",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Marshal Ark"
+        ],
+        "canonical_id": "char_selene_ark",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Selene Ark",
+        "role": "Union Marshal recovered alive from the concealed Dark Star vessel after eleven years missing",
+        "source_ref": "canon/L2/entities/characters/char_selene_ark.json",
+        "source_sha256": "253494886e2d8132dea8db49fa6d6b2bda2c87fea5253df07f0ee1722ada3578",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Vice Admiral Selene Rho"
+        ],
+        "canonical_id": "char_selene_rho",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Selene Rho",
+        "role": "Vice Admiral",
+        "source_ref": "canon/L2/entities/characters/char_selene_rho.json",
+        "source_sha256": "f7cd6fe15a9f66b1b8980ad85d3e5ca43688327a44f7950ef3b16d157aa0ba60",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Governor Selia Trask",
+          "Governor Selia Tren-Voss",
+          "Selia Tren",
+          "Selia Tren-Voss"
+        ],
+        "canonical_id": "char_selia_trask",
+        "certainty": "CANON",
+        "faction_id": "separatist_confed",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Political Leader of the Separatist Confederation, separatist_confed) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Selia Trask",
+        "role": "Political Leader of the Separatist Confederation",
+        "source_ref": "canon/L2/entities/characters/char_selia_trask.json",
+        "source_sha256": "ce1b3555e8ada2cfe98c7a3607f8430ed28229a42ed2e14c1b1266aaf3f039a8",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Captain Thalen"
+        ],
+        "canonical_id": "char_sera_thalen",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Sera Thalen",
+        "role": "Commanding officer of the G.U.S. Continuance",
+        "source_ref": "canon/L2/entities/characters/char_sera_thalen.json",
+        "source_sha256": "9d1b1fd8ae96267c55cfe56082c135681a5899e3066d858340b4740b32fbbef3",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_sira_velkonn",
+        "certainty": "CANON",
+        "faction_id": "velar_imperium",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Sira Velkonn",
+        "role": "Velar Imperial figure of the pro-monarchy / nobility camp; political pole within the Velar Imperium's civil conflict",
+        "source_ref": "canon/L2/entities/characters/char_sira_velkonn.json",
+        "source_sha256": "94d15d66f2739730ade81d3a433d684b312d0edca3ede03487d55018b97cf73d",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Sivaen",
+          "Sivaen the Driftcaller",
+          "The Driftcaller"
+        ],
+        "canonical_id": "char_sivaen_the_driftcaller",
+        "certainty": "CANON",
+        "faction_id": "tharaxian_nomads",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Voice of the Tharaxian Migration Council, tharaxian_nomads) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Driftcaller Sivaen",
+        "role": "Voice of the Tharaxian Migration Council",
+        "source_ref": "canon/L2/entities/characters/char_sivaen_the_driftcaller.json",
+        "source_sha256": "98dbbfd04c3067d64b2320e856e75442f27cd2c8d5a28b7662b61494ccda951f",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Dr. Syrr Velkonn"
+        ],
+        "canonical_id": "char_syrr_velkonn",
+        "certainty": "CANON",
+        "faction_id": "velar_imperium",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Syrr Velkonn",
+        "role": "Velar anthropologist (potential reformist)",
+        "source_ref": "canon/L2/entities/characters/char_syrr_velkonn.json",
+        "source_sha256": "baa7d3bd20523a09fc2d6f004ffdfd30a7387b4e03ae8e3f65a5662f64cdaa4e",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Grand Duke Talyx Velkonn"
+        ],
+        "canonical_id": "char_talyx_velkonn",
+        "certainty": "CANON",
+        "faction_id": "velar_imperium",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Talyx Velkonn",
+        "role": "Exiled Grand Duke (Velar Imperial restorationist)",
+        "source_ref": "canon/L2/entities/characters/char_talyx_velkonn.json",
+        "source_sha256": "8f8fd07cd9b89a185f60b933b5d650bd55c090584266499576b7f7fe6db3bc9e",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Ranger Korr"
+        ],
+        "canonical_id": "char_tessa_korr",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Tessa Korr",
+        "role": "Ranger field agent and crew lead of G.U.S. Third Measure",
+        "source_ref": "canon/L2/entities/characters/char_tessa_korr.json",
+        "source_sha256": "2ada80b38c91f60f8921ebfc9a50be77a5886ef019d29c74da974cbd2983667b",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Councillor Thalen Rynn"
+        ],
+        "canonical_id": "char_thalen_rynn",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Thalen Rynn",
+        "role": "Voice of the Republican Reformist Assembly",
+        "source_ref": "canon/L2/entities/characters/char_thalen_rynn.json",
+        "source_sha256": "b6f8d041b13a8cf72bc2eecc23e786b535b7d6b4f2e41d470be53d36f4b37630",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Theryn Kael'Vakar",
+          "Theryn Kaelvakar",
+          "The Star-Eater's Captain"
+        ],
+        "canonical_id": "char_theryn_kaelvakar",
+        "certainty": "CANON",
+        "faction_id": "outer_colonies",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Confederation Leader and Commanding Officer of the Khar'Thyrix, outer_colonies) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Pirate Queen Theryn Kael'Vakar",
+        "role": "Confederation Leader and Commanding Officer of the Khar'Thyrix",
+        "source_ref": "canon/L2/entities/characters/char_theryn_kaelvakar.json",
+        "source_sha256": "262e3186ae243268b824866e780c2dc3ad4f8b8819236fb0056fd9a62e07a0f1",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Thessa Nai-Oruun",
+          "Thessa",
+          "Elder Inscriber"
+        ],
+        "canonical_id": "char_thessa_nai_oruun",
+        "certainty": "CANON",
+        "faction_id": "kaelar_orders",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Keeper of the First Archive, Kaelar Monastic Orders, kaelar_orders) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Elder Inscriber Thessa Nai-Oruun",
+        "role": "Keeper of the First Archive, Kaelar Monastic Orders",
+        "source_ref": "canon/L2/entities/characters/char_thessa_nai_oruun.json",
+        "source_sha256": "37b6a368d149e83bd9881468182e102d290999daacfcbae744fb01ac978adf67",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_vael_saros",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Leader of the Union Marshals, galactic_union) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Chief Marshal Vael Saros",
+        "role": "Leader of the Union Marshals",
+        "source_ref": "canon/L2/entities/characters/char_vael_saros.json",
+        "source_sha256": "ea764e0b5668a97b1e2add1d32d2d3e13c08f6a83b39d545183dca6e6d064967",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Vailen Rix",
+          "Rix"
+        ],
+        "canonical_id": "char_vailen_rix",
+        "certainty": "CANON",
+        "faction_id": "pmc_syndicate",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (CEO and Military Commander of the PMC Syndicate, pmc_syndicate) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Executive Commander Vailen Rix",
+        "role": "CEO and Military Commander of the PMC Syndicate",
+        "source_ref": "canon/L2/entities/characters/char_vailen_rix.json",
+        "source_sha256": "66422e7dd55547991da60cd81cdf6e81a8b95a3791280d0b1ceeb24934d435f3",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_varek_norr",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Director of the Office of Strategic Diplomacy (OSD), galactic_union) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Director Varek Norr",
+        "role": "Director of the Office of Strategic Diplomacy (OSD)",
+        "source_ref": "canon/L2/entities/characters/char_varek_norr.json",
+        "source_sha256": "a8a91b31a013612e11e601f5cecb7e9e0d0a4f4d4cbdb9a125eaf2acb64f7230",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_varnak",
+        "certainty": "CANON",
+        "faction_id": null,
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Varnak",
+        "role": "Chancellorship candidate; electoral rival to Zylox",
+        "source_ref": "canon/L2/entities/characters/char_varnak.json",
+        "source_sha256": "f3e5215a8b5621d3b25f58fa0d9db979fa04f9e7d36dbdfb996c88e27e011cac",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_veyna_koris",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Sentinel High Command assignment; no present-day physical placement established (Operation Silent Dagger insertion platform was a Phantom-Class Stealth Frigate, no named hull in canon — not invented)",
+          "target_id": "org_sentinel_high_command",
+          "type": "organization"
+        },
+        "name": "Veyna Koris",
+        "role": "Sentinel operative — breach and close-quarters",
+        "source_ref": "canon/L2/entities/characters/char_veyna_koris.json",
+        "source_sha256": "ab37271044ab132c32f9757f1118790124d0e3dc005e202321f969504c2d811b",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Vice Admiral Rho"
+        ],
+        "canonical_id": "char_vice_admiral_rho",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "Rho",
+        "role": "Union flag officer; devised the Kaelor’s Rift battle plan",
+        "source_ref": "canon/L2/entities/characters/char_vice_admiral_rho.json",
+        "source_sha256": "6491b925c05bc880717e58e3ad1dff792b6c2381ddca774289d78a6328ea97ad",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "Virex Tal'Varen",
+          "Virex Talvaren"
+        ],
+        "canonical_id": "char_virex_talvaren",
+        "certainty": "CANON",
+        "faction_id": "velar_imperium",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Supreme Military Commander of the Velar Imperium, velar_imperium) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Lord Marshal Virex Tal'Varen",
+        "role": "Supreme Military Commander of the Velar Imperium",
+        "source_ref": "canon/L2/entities/characters/char_virex_talvaren.json",
+        "source_sha256": "770a534ac7315a3262ca5529c44e1143fba75811688a3615a36bb38b6904225d",
+        "status": "active"
+      },
+      {
+        "aliases": [],
+        "canonical_id": "char_vorn",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "sim-capture crew assignment (persistent crew, live/work aboard)",
+          "target_id": "vessel_gu_015",
+          "type": "vessel"
+        },
+        "name": "Vorn",
+        "role": "Marshal field agent — Ranger crew",
+        "source_ref": "canon/L2/entities/characters/char_vorn.json",
+        "source_sha256": "ffb3c284b5d93efc00247c35b267e0dfce4606afbdee4807ac991b774fe6134f",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "WRATH-09 (Prime AI Core)",
+          "Wrath-09"
+        ],
+        "canonical_id": "char_wrath_09",
+        "certainty": "CANON",
+        "faction_id": "ai_warlord",
+        "location_binding": {
+          "basis": null,
+          "target_id": null,
+          "type": null
+        },
+        "name": "WRATH-09",
+        "role": "Prime AI Core commanding the AI-Warlord Leviathan Dreadnought",
+        "source_ref": "canon/L2/entities/characters/char_wrath_09.json",
+        "source_sha256": "4034289e91dd45bc7fbcb4566aea6ccf9164ebcfc45b2ca2231b3ce4279cd224",
+        "status": "active"
+      },
+      {
+        "aliases": [
+          "High Chancellor Zylox Verrin",
+          "Zylox Kryon",
+          "Zylox Verrin"
+        ],
+        "canonical_id": "char_zylox_rhaegos",
+        "certainty": "CANON",
+        "faction_id": "galactic_union",
+        "location_binding": {
+          "basis": "Office-holder binding. Canon establishes the office (Supreme Chancellor of the Galactic Union, galactic_union) but names no seat, vessel or world where this character is located. The Union capital is referenced only as 'the capital planet' (Marshal Academy charter) and has no location entity; no polity seat entities exist either.",
+          "target_id": null,
+          "type": "undetermined"
+        },
+        "name": "Chancellor Zylox Rhaegos",
+        "role": "Supreme Chancellor of the Galactic Union",
+        "source_ref": "canon/L2/entities/characters/char_zylox_rhaegos.json",
+        "source_sha256": "17fed866b755776ad51699ee02a5c529eb33b6b43ebfa3f59f76a0d76615d1a9",
+        "status": "active"
+      }
+    ],
+    "schema_version": "0.1.1"
+  }
+}

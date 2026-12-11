@@ -1,0 +1,11 @@
+{
+  "answer": "ACE retrieved one unambiguous committed canonical value for threadcore.anchor_seed from 1 supporting claim(s); no repository mutation occurred.",
+  "invocation_id": "ace.invocation.interactive.ea271a4c05fe2f8ae9a4",
+  "invocation_mode": "interactive",
+  "invocation_sidecar": "~/dev/aurora-ace-reviews/intake-remainder-20261209/verify-l3readers-20261211/threadcore_anchor_seed.ace-invocation.json",
+  "materialization": "not_required",
+  "ok": true,
+  "packet": "~/dev/aurora-ace-reviews/intake-remainder-20261209/verify-l3readers-20261211/threadcore_anchor_seed",
+  "status": "RETRIEVED_CANON",
+  "subject_type": "canon_fact"
+}
