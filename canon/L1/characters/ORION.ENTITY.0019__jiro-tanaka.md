@@ -43,3 +43,10 @@ Tanaka owns the station's physical reliability. He balances preventative mainten
 ## Legacy Drift Trace
 
 {'name': 'Jiro Tanaka', 'name_variants': ['Jiro Tanaka'], 'roles': ['Chief Systems Engineer'], 'sources': ['ORION_STATION_STAFF_REGISTRY_INTEGRATION_COMPLETE.md'], 'certainty': 'CANON', 'notes': ['Hierarchy line']}
+
+## Personal Details (owner-approved 2026-12-11; RD-SESSION-FACTS)
+
+- Once repaired a critical sensor array during a pressure event with a tool improvised on the spot; it held for nine hours until the proper fix. He never reported it; the improvised part is still in the station and he checks on it occasionally. *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 120.*
+- Research interest: grid-connected fusion pilot plants (after a career working around power constraints). *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 264.*
+
+These add to the record above and change no existing value. See DRIFT_LOG 2026-12-11.

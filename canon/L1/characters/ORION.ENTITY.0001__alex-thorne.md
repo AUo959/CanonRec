@@ -43,3 +43,10 @@ A calm strategist with a builder's instinct, Thorne runs Orion Station like a re
 ## Legacy Drift Trace
 
 {'name': 'Alex Thorne', 'name_variants': ['Alex Thorne', 'Commander Alex Thorne'], 'roles': ['Command', 'Commander (dialog)', 'FleetOps Commander', 'Station Commander (canon override)'], 'sources': ['ORION_STATION_CREW_MANIFEST.md', 'Orion_Station_Master_Text_v2_6.txt', 'orion_station_life_infrastructure.md'], 'certainty': 'CANON', 'notes': ['Dialog uppercase', 'Header line', 'Name field']}
+
+## Personal Details (owner-approved 2026-12-11; RD-SESSION-FACTS)
+
+- Before command track, spent two years doing deep-ocean submersible research off the Azores; says that small-crew isolation shaped how he runs the station. *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 80.*
+- Research interest outside his lane: whole-brain organoid interfacing. *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 249.*
+
+These add to the record above and change no existing value. See DRIFT_LOG 2026-12-11.
