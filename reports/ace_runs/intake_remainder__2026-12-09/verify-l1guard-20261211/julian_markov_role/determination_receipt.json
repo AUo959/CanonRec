@@ -1,0 +1,243 @@
+{
+  "answer": {
+    "fields": [
+      {
+        "canon_target_ref": null,
+        "constraint_refs": [
+          "ace.policy.character-retrieval-first.v1",
+          "ace.policy.character-relation-evidence.v1"
+        ],
+        "field_path": "character.identity",
+        "origin": "retrieved",
+        "producer_refs": [
+          "ace.capability.canonrec.retrieve.character",
+          "ace.capability.canonrec.enrich.character_relations"
+        ],
+        "run_receipt_refs": [
+          "evidence/character_retrieval.json"
+        ],
+        "source_refs": [],
+        "value": null
+      }
+    ],
+    "no_prior_record": false,
+    "summary": "The lookup names Orion Station (L1) personnel. L1 is outside ACE's scope by design and is Aurora's prerogative; ACE neither retrieved nor will generate this person.",
+    "supersedes_determination_refs": []
+  },
+  "answer_contract": {
+    "compiler_version": "ace-answer-contract-character-retrieval-0.4.0",
+    "coverage": [
+      {
+        "field_refs": [
+          "character.identity"
+        ],
+        "producer_refs": [
+          "ace.capability.canonrec.retrieve.character"
+        ],
+        "reason": "No uniquely established existing identity is available.",
+        "requirement_id": "ace.semantic.character.existing_identity",
+        "status": "missing"
+      },
+      {
+        "field_refs": [
+          "character.relations"
+        ],
+        "producer_refs": [
+          "ace.capability.canonrec.enrich.character_relations"
+        ],
+        "reason": "Committed role/faction/location evidence was evaluated and relation-only evidence was not promoted to identity equivalence.",
+        "requirement_id": "ace.semantic.character.relation_disambiguation",
+        "status": "satisfied"
+      }
+    ],
+    "overall_status": "incomplete"
+  },
+  "baselines": [
+    {
+      "authority_role": "control_plane",
+      "commit_sha": "f1b82fc9dc119604c52a56faa0cba0cdfab56bf4",
+      "repository": "root"
+    },
+    {
+      "authority_role": "canon",
+      "commit_sha": "e8e9790314a5c1806f4cc67b4aa4c6b034f90c22",
+      "repository": "CanonRec"
+    },
+    {
+      "authority_role": "runtime",
+      "commit_sha": "33b781029be0aa300065d9befb6940d83b4606b5",
+      "repository": "aurora-cloudbank-symbolic-main"
+    }
+  ],
+  "blockers": [
+    {
+      "blocker_id": "ace.blocker.character.l1-out-of-scope.f0c935a22bf7",
+      "capability_ref": null,
+      "kind": "out_of_scope_layer",
+      "reason": "Lookup matches L1 referent(s) ORION.ENTITY.0020; per CanonRec:DRIFT_LOG.md#RULING-ACE-SCOPE-L1 ACE does not own L1.",
+      "recovery_action": "Route this subject to Aurora's L1 path. Do not compile the ACE character completion flow."
+    }
+  ],
+  "conflicts": [],
+  "created_at": "2026-12-11T02:34:32.338406Z",
+  "determination_id": "ace.determination.character.retrieve.4f3a0a8de647754f8404",
+  "engine": {
+    "contract_ref": "catalog/contracts/aurora_ace_contract_v0_1.json",
+    "engine_id": "aurora_ace",
+    "engine_version": "0.1.0",
+    "execution_mode": "read_only"
+  },
+  "integrity": {
+    "answer_sha256": "fc2c610dd61da20c5e680446e76b3a2c83f5293c574e5e60010a381abf9601e3",
+    "artifact_sha256s": [
+      "92563f73ecd687d838f959cffe40184a24ca7b8600562c7784b2dd952ef28424",
+      "4dccadfeff43399c97c8b5277f5c89557fe2fcd50f56fffb662982fd48bc48a1",
+      "82cf80138305a05f21845da7b11b007838d6cdb0e8e98bc27262ab840583386c"
+    ],
+    "capability_manifest_sha256s": [
+      "3ec7bdcf38c840e187b7ae44162cf75d6e0c8f9e28dbe35e72c661911604e424",
+      "77971951e6ca2cf626bae701049eae208629f559896b3d0613a265e8dbf7f02c"
+    ],
+    "prior_determination_digest": null,
+    "query_sha256": "ed190d4ffe1c3f89fb2d6701f2856399a45d8233f98e0c44df7770bfb522d70f",
+    "semantic_answer_sha256": "fc2c610dd61da20c5e680446e76b3a2c83f5293c574e5e60010a381abf9601e3",
+    "semantic_digest_policy_ref": "ace.policy.semantic-digest.exclude-volatile-v1"
+  },
+  "materialization": {
+    "commit_ready_packet_ref": null,
+    "commit_sha": null,
+    "gate_policy_ref": "ace.policy.character-retrieval-first.v1",
+    "status": "blocked",
+    "target_paths": [],
+    "target_repository": null
+  },
+  "plan": {
+    "plan_id": "ace.plan.character.retrieve.6d703280b0525725",
+    "rejected_capability_refs": [
+      "ace.capability.gumas.naming.resolve",
+      "ace.capability.quantum_forge.charforge.generate_capsule"
+    ],
+    "selection_basis": [
+      "retrieval_first",
+      "canonical_identity_anchor",
+      "relation_evidence_before_generation"
+    ],
+    "steps": [
+      {
+        "artifact_output_sha256": "de6df6535a33c739cdf5e9e31ccadd64d7f90db7a6d1a419dc467080f56e99ba",
+        "capability_id": "ace.capability.canonrec.retrieve.character",
+        "consumes": [
+          "CanonRec:canon/L2/entities/*/capsule/identity.json"
+        ],
+        "depends_on": [],
+        "duration_ms": 0.0,
+        "manifest_sha256": "3ec7bdcf38c840e187b7ae44162cf75d6e0c8f9e28dbe35e72c661911604e424",
+        "output_sha256": "de6df6535a33c739cdf5e9e31ccadd64d7f90db7a6d1a419dc467080f56e99ba",
+        "produces": [
+          "evidence/character_retrieval.json"
+        ],
+        "repository_sha": "f1b82fc9dc119604c52a56faa0cba0cdfab56bf4",
+        "run_receipt_ref": "evidence/character_retrieval.json",
+        "seed": null,
+        "semantic_output_sha256": "de6df6535a33c739cdf5e9e31ccadd64d7f90db7a6d1a419dc467080f56e99ba",
+        "side_effects_observed": [],
+        "status": "succeeded",
+        "step_id": "ace.step.character.retrieve_existing",
+        "tool_native_statuses": {},
+        "tool_run_id": "ace-run-character-retrieve-existing",
+        "volatile_output_fields": []
+      },
+      {
+        "artifact_output_sha256": "7f8318bbed8b998d0c4c80893f764ccf9a19c0b6bce396f2e9b398c563b1fc25",
+        "capability_id": "ace.capability.canonrec.enrich.character_relations",
+        "consumes": [
+          "evidence/character_retrieval.json",
+          "query.subject.context"
+        ],
+        "depends_on": [
+          "ace.step.character.retrieve_existing"
+        ],
+        "duration_ms": 0.0,
+        "manifest_sha256": "77971951e6ca2cf626bae701049eae208629f559896b3d0613a265e8dbf7f02c",
+        "output_sha256": "7f8318bbed8b998d0c4c80893f764ccf9a19c0b6bce396f2e9b398c563b1fc25",
+        "produces": [
+          "character.relations"
+        ],
+        "repository_sha": "f1b82fc9dc119604c52a56faa0cba0cdfab56bf4",
+        "run_receipt_ref": "evidence/character_retrieval.json",
+        "seed": null,
+        "semantic_output_sha256": "7f8318bbed8b998d0c4c80893f764ccf9a19c0b6bce396f2e9b398c563b1fc25",
+        "side_effects_observed": [],
+        "status": "succeeded",
+        "step_id": "ace.step.character.enrich_relations",
+        "tool_native_statuses": {},
+        "tool_run_id": "ace-run-character-relations",
+        "volatile_output_fields": []
+      }
+    ]
+  },
+  "projections": [
+    {
+      "collapsed_row_count": 0,
+      "membership_receipt_ref": "evidence/character_retrieval.json",
+      "projected_member_count": 0,
+      "projection_id": "ace.projection.character.existing.78ea257527d3b2ae",
+      "projection_sha256": "78ea257527d3b2ae2c2f60e75c1235ead850a44038d52f5fcae20d847c239ed5",
+      "projection_type": "raw_evidence_index",
+      "source_commit_sha": "e8e9790314a5c1806f4cc67b4aa4c6b034f90c22",
+      "source_member_count": 71,
+      "source_repository": "CanonRec",
+      "source_semantic_sha256": "53910f6708d58eb10ab718e5a8a3912ff1d5882afef5d4659cf154d5ee0828ca",
+      "transform_id": "ace.transform.character.identity_relation_index",
+      "transform_version": "0.5.0",
+      "unresolved_relation_count": 0
+    }
+  ],
+  "query_id": "ace.query.character.retrieve.c298b7754bf50deb2455",
+  "record_type": "ace_determination_receipt",
+  "replay": {
+    "deterministic": true,
+    "non_replayable_reasons": [],
+    "replay_command": "python3 tools/aurora_ace.py resolve --query query_envelope.json --out <new-output-directory>",
+    "replayable": true,
+    "required_artifact_refs": [
+      "query_envelope.json",
+      "capability_index.json",
+      "evidence/character_retrieval.json"
+    ]
+  },
+  "schema_version": "0.1.1",
+  "simulation_mode": "not_applicable",
+  "status": "EXECUTION_BLOCKED",
+  "subject_refs": [
+    "character:unresolved"
+  ],
+  "transactions": [],
+  "validation": {
+    "gates": [
+      {
+        "finding_codes": [],
+        "gate_id": "character_retrieval_read_only",
+        "receipt_refs": [
+          "evidence/character_retrieval.json"
+        ],
+        "status": "pass",
+        "summary": "Existing-character retrieval produced no repository, generator, runtime, or simulation side effects.",
+        "validator_ref": "aurora_ace.validation.character_retrieval_read_only"
+      },
+      {
+        "finding_codes": [
+          "out_of_scope_layer"
+        ],
+        "gate_id": "character_identity_resolution",
+        "receipt_refs": [
+          "evidence/character_retrieval.json"
+        ],
+        "status": "blocked",
+        "summary": "Lookup matches L1 referent(s) ORION.ENTITY.0020; per CanonRec:DRIFT_LOG.md#RULING-ACE-SCOPE-L1 ACE does not own L1.",
+        "validator_ref": "aurora_ace.validation.character_identity_resolution"
+      }
+    ],
+    "overall_status": "blocked"
+  }
+}

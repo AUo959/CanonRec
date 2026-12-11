@@ -1,0 +1,21 @@
+{
+  "canonical_claim_count": 1,
+  "claims": [
+    {
+      "canonical": true,
+      "certainty": "CANON",
+      "certainty_basis": "committed_location:canon/L3 (untagged; CERTAINTY_TAGS: CANON is created by Git commit)",
+      "certainty_path": "certainty",
+      "claim_path": "version",
+      "claim_ref": "CanonRec:canon/L3/THREADCORE_UPGRADED_PAYLOAD_v3.5.1_loom_unification.json#version",
+      "equivalence": "primary",
+      "source_ref": "canon/L3/THREADCORE_UPGRADED_PAYLOAD_v3.5.1_loom_unification.json",
+      "source_sha256": "5dc39e2893f8c84dd94bcf68e5c67c9ef19ebfaaf39239235f690a8191a3dd9d",
+      "value": "v3.5.1_macroready",
+      "value_sha256": "efb9a7dcb0d326904e8b1b423b08588373c3993c6868ffeb2de746617ee2984f"
+    }
+  ],
+  "field_path": "threadcore.version",
+  "skipped_sources": [],
+  "subject_ref": "threadcore_payload_v3_5_1"
+}

@@ -1,0 +1,21 @@
+{
+  "canonical_claim_count": 1,
+  "claims": [
+    {
+      "canonical": true,
+      "certainty": "CANON",
+      "certainty_basis": "committed_location:canon/L3 (untagged; CERTAINTY_TAGS: CANON is created by Git commit)",
+      "certainty_path": "certainty",
+      "claim_path": "canonical_spec.core_parameters.continuity_seal",
+      "claim_ref": "CanonRec:canon/L3/canonical_validation.yaml#canonical_spec.core_parameters.continuity_seal",
+      "equivalence": "primary",
+      "source_ref": "canon/L3/canonical_validation.yaml",
+      "source_sha256": "c0604d68b3d2a0e8d35336caa4e8275ca0d19409a43f23d6f65e43dbf04c7cd6",
+      "value": "Aurora_Continuity_Seal_v2.2.5",
+      "value_sha256": "63b70a5aee1a9034c38a46686ebcf7b063a4ca658dade8d094cb3de4be3e1f5f"
+    }
+  ],
+  "field_path": "threadcore.continuity_seal",
+  "skipped_sources": [],
+  "subject_ref": "threadcore_canonical_validation"
+}

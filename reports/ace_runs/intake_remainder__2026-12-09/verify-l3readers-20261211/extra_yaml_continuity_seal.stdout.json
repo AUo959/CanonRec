@@ -1,0 +1,11 @@
+{
+  "answer": "ACE retrieved one unambiguous committed canonical value for threadcore.continuity_seal from 1 supporting claim(s); no repository mutation occurred.",
+  "invocation_id": "ace.invocation.interactive.b3a812b797efaef26ea3",
+  "invocation_mode": "interactive",
+  "invocation_sidecar": "~/dev/aurora-ace-reviews/intake-remainder-20261209/verify-l3readers-20261211/extra_yaml_continuity_seal.ace-invocation.json",
+  "materialization": "not_required",
+  "ok": true,
+  "packet": "~/dev/aurora-ace-reviews/intake-remainder-20261209/verify-l3readers-20261211/extra_yaml_continuity_seal",
+  "status": "RETRIEVED_CANON",
+  "subject_type": "canon_fact"
+}

@@ -1,0 +1,150 @@
+{
+  "answer_contract": {
+    "compiler_version": "ace-answer-contract-canon-resolution-0.4.0",
+    "coverage_policy": "all_mandatory_semantics_satisfied",
+    "interpretation_basis": [
+      "query:canon_resolution",
+      "evidence:explicit_canonrec_paths",
+      "claim_path:glyph_agents",
+      "derivation_rule:none"
+    ],
+    "requirements": [
+      {
+        "acceptable_origins": [
+          "retrieved",
+          "deterministic_derivation"
+        ],
+        "accepts_connective_rendering": false,
+        "accepts_state_derived": false,
+        "description": "Resolve the requested field only from explicitly scoped committed CanonRec evidence.",
+        "minimum_evidence": [
+          "canonrec_commit_baseline",
+          "source_file_hash",
+          "claim_path"
+        ],
+        "required": true,
+        "requirement_id": "ace.semantic.canon.authoritative_evidence",
+        "semantic_type": "committed_canonical_evidence"
+      },
+      {
+        "acceptable_origins": [
+          "retrieved",
+          "deterministic_derivation"
+        ],
+        "accepts_connective_rendering": false,
+        "accepts_state_derived": false,
+        "description": "Do not choose among incompatible committed canonical scalar claims without an authorized rule.",
+        "minimum_evidence": [
+          "all_scoped_canonical_claims"
+        ],
+        "required": true,
+        "requirement_id": "ace.semantic.canon.conflict_integrity",
+        "semantic_type": "mutually_exclusive_claim_detection"
+      }
+    ]
+  },
+  "baselines": [
+    {
+      "authority_role": "control_plane",
+      "commit_sha": "11f177b3d7895eaad814b76303907678ab9ff5e1",
+      "path": ".",
+      "repository": "root"
+    },
+    {
+      "authority_role": "canon",
+      "commit_sha": "e8e9790314a5c1806f4cc67b4aa4c6b034f90c22",
+      "path": "GUMAS_SIM_2.5/CanonRec",
+      "repository": "CanonRec"
+    },
+    {
+      "authority_role": "runtime",
+      "commit_sha": "33b781029be0aa300065d9befb6940d83b4606b5",
+      "path": "GUMAS_SIM_2.5/Aurora_Sim_Architecture/aurora-cloudbank-symbolic-main",
+      "repository": "aurora-cloudbank-symbolic-main"
+    }
+  ],
+  "created_at": "2026-12-11T02:42:18.668580Z",
+  "execution_policy": {
+    "allowed_side_effects": [],
+    "budgets": {
+      "max_new_entities": 0,
+      "max_output_bytes": 524288,
+      "max_tool_calls": 2,
+      "max_wall_seconds": 20
+    },
+    "delegation_policy_ref": null,
+    "mode": "read_only"
+  },
+  "generation_policy": {
+    "analytical_simulation_allowed": false,
+    "canonical_completion_allowed": false,
+    "connective_synthesis_policy": "disabled",
+    "constitutive_simulation_allowed": false,
+    "deterministic_required": true,
+    "prefer_existing_specialists": true,
+    "reserved_decision_policy_ref": "ace.policy.true-conflict.fail-closed.v1",
+    "stable_seed": null
+  },
+  "query_id": "ace.query.canon.79c795a13b41ba0dd6e0",
+  "query_kind": "retrieve",
+  "question": "Which glyph agents does the committed THREADCORE L3 payload declare (restore capsule names Glyphon, Axiomera, Sentari, Caelion)? [intake remainder 2026-12-09, RE-RUN 2026-12-11 after ORIONCORE #186]",
+  "record_type": "ace_query_envelope",
+  "requested_outputs": [
+    {
+      "description": "Canonical value, deterministic derivation, or explicit true-conflict determination.",
+      "field_path": "threadcore.glyph_agents",
+      "preferred_capability_refs": [
+        "ace.capability.canonrec.retrieve.claims"
+      ],
+      "required": true
+    }
+  ],
+  "requester": {
+    "kind": "agent",
+    "requester_id": "claude-code",
+    "session_ref": null
+  },
+  "response_policy": {
+    "include_execution_plan": true,
+    "include_field_provenance": true,
+    "include_human_answer": true,
+    "include_replay_command": true
+  },
+  "schema_version": "0.1.1",
+  "scope": {
+    "layers": [
+      "L3"
+    ],
+    "repositories": [
+      "CanonRec"
+    ],
+    "target_paths": [],
+    "target_repository": null,
+    "temporal_basis": "explicit_commit_set"
+  },
+  "subject": {
+    "context": {
+      "canonical_certainty_values": [
+        "CANON"
+      ],
+      "certainty_path": "certainty",
+      "claim_path": "glyph_agents",
+      "derivation_rule": null,
+      "equivalent_claim_paths": [],
+      "evidence_refs": [
+        "canon/L3/THREADCORE_UPGRADED_PAYLOAD_v3.5.1_loom_unification.json"
+      ],
+      "field_path": "threadcore.glyph_agents",
+      "layers": [
+        "L3"
+      ],
+      "subject_ref": "threadcore_payload_v3_5_1"
+    },
+    "contextual_refs": [
+      "canon/L3/THREADCORE_UPGRADED_PAYLOAD_v3.5.1_loom_unification.json"
+    ],
+    "entity_type": "canon_fact",
+    "existence_status": "known",
+    "subject_ref": "threadcore_payload_v3_5_1"
+  }
+}
