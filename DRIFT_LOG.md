@@ -992,3 +992,14 @@
   - Session metadata: IDs (CMD_001 etc.), LEGACY-SEED labels, and role labels that differ from canon (Lin "Founding Systems Architect", Sato "Ethics & Governance Lead").
   - The joint R&D proposal "SENTINEL" (cloudbank `simulation/RD_PROPOSAL_SENTINEL.md`). It is an event and document, not a character fact. Its name collides with the L1 Guardian Sentinel corvette and the L2 Sentinel class, and it routes to "Axiomera (L3 Ethics Arbitration)", a role canon does not give Axiomera ("ethics sealed"). It needs an owner ruling before any landing.
 - **Resolution:** LOCKED at commit for the landed facts. The excluded items stay unlanded; the Lin napkin fact and SENTINEL each wait on an owner ruling.
+
+## Drift Entry — 2026-12-11 (Rulings closing the two held items from the R&D session facts pass)
+- **Source:** Owner rulings 2026-12-11 in the Aurora Project Manager thread. Context check: local review notes `~/dev/aurora-ace-reviews/varya-lin-context-20261211/README.md` (read-only search of CanonRec, ORIONCORE archives and intake, CloudBank, and the 2026-02-05 ChatGPT export).
+- **Type:** owner rulings (close held items); no record changes
+- **Entities affected:** ORION.ENTITY.0040 Varya Lin (unchanged); SENTINEL R&D proposal (not a canon entity)
+- **RULING-VARYA-LIN-NO-FOUNDING-HISTORY (owner, 2026-12-11, accepting the context-check recommendation):** the R&D session's "Founding Systems Architect" label and its "original napkin sketch of the station's core structural logic" are not landed.
+  - Evidence: the label appears only in the 2026-04-09 session (lines 33, 104–105, 268) and in CloudBank `simulation/RD_PROPOSAL_SENTINEL.md`, which was copied from it. Her first appearance anywhere is 2025-07-13, as the Chief Science Officer in staff manifest v2.4.1. Every other source gives Chief Science Officer. The only origin statement (2025-11-19, now in her record) says she *joined* Orion to formalize scientific rigor.
+  - The session's "founding" most likely restates the "legacy core / seed staff" normalization class as in-world history. It comes from the same roll call that fabricated Markov's role.
+  - Her record stands as is.
+- **RULING-SENTINEL-CLOUDBANK-ONLY (owner, 2026-12-11):** the joint SENTINEL R&D proposal stays in CloudBank (`simulation/RD_PROPOSAL_SENTINEL.md`; current status reference `docs/architecture/SENTINEL_ARCHITECTURE.md`) and does not enter CanonRec canon.
+- **Resolution:** LOCKED at commit. This closes the two items the preceding 2026-12-11 R&D-session entry left waiting on an owner ruling. That entry is left as written (append-only).
