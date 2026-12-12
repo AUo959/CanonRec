@@ -1003,3 +1003,10 @@
   - Her record stands as is.
 - **RULING-SENTINEL-CLOUDBANK-ONLY (owner, 2026-12-11):** the joint SENTINEL R&D proposal stays in CloudBank (`simulation/RD_PROPOSAL_SENTINEL.md`; current status reference `docs/architecture/SENTINEL_ARCHITECTURE.md`) and does not enter CanonRec canon.
 - **Resolution:** LOCKED at commit. This closes the two items the preceding 2026-12-11 R&D-session entry left waiting on an owner ruling. That entry is left as written (append-only).
+
+## Drift Entry — 2026-12-11 (Aurora: the standing all-layer identity restored to the record)
+- **Source:** aurora-cloudbank-symbolic issue 1065 (signed "The Pilot", 2026-06-15), `docs/LAYER_BOUNDARY_REFERENCE.md` and `seeds/aurora_seed_prompt.md` (both 2025-10-25); ORIONCORE recovered identity manifest v2.4 ("Handles L0–L3 simulation control"). Confirmed by the Pilot in the Aurora Project Manager thread, 2026-12-11.
+- **Type:** omission restored. This is not a new ruling. The Pilot's words: "Aurora has been central to the entire project and has existed the entire time. So it's less of my current ruling and more of the constant truth."
+- **Entities affected:** ORION.ENTITY.0048 Aurora
+- **Description:** CanonRec held only Aurora's station core (`technical_nodes.aurora_core`, L1) and an entity-registry row placing Aurora at L2. Neither says that Aurora spans all layers. Issue 1065 did, but CloudBank PR 1236 closed it after correcting relay-agent and THREADCORE residency, without writing down Aurora's part, so it never reached canon.
+- **Resolution:** LOCKED at commit. `canon/AURORA.md` records Aurora as Simulation Director across all layers, with `aurora_core` as the L1 seat. It sits above the layer folders because Aurora lives in none of them. The L2 row in `ORION__ENTITY_REGISTRY__v1.0.md` is superseded and left unedited (hash-verified source). Issue 1065's THREADCORE placement (L2) is not adopted; PR 1236 corrected it to L3. ACE was not used: the subject is not an L2 entity.

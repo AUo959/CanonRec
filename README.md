@@ -32,6 +32,7 @@ as the sole machine-readable staff source of truth.
 
 ## Repository map
 
+- `canon/AURORA.md`: Aurora, who spans all three layers.
 - `canon/L1/`: Orion Station operational canon and staged source packets.
 - `canon/L2/`: GUMAS galactic entities, events, mechanics, maps, and receipts.
 - `canon/L3/`: protocols, validation contracts, and higher-layer governance.
