@@ -50,6 +50,14 @@ Orion's principal interface with remote people and institutions, including colla
 
 **Replay:** send a scoped engineering question from Earth to a relevant officer through a PAT or appropriate open channel. Verify that the recipient can answer using their established professional context and the evidence that has actually reached them. If the person is off watch or the message is delayed, their response or absence follows from that state. Keep sent, delivered, read, answered and authorized distinct; preserve the message and reply identifiers and provenance. Neither the directory nor the reply should expose private conversations or protected portions of a profile.
 
+### The watch is organized around people who live aboard
+
+A watch schedule acknowledges that people sleep, rest, eat, drink, use toilets, spend time together and pursue things that enrich their lives. The station needs coherent routes and usable services for these ordinary activities: quarters, potable water, food, private sanitation and waste handling, and places to spend time off duty. Their placement, capacity and availability must make sense for the people using them. Off watch is real time that belongs to the crewmember; it is not an unused assignment slot.
+
+This requires causal coherence, not a continuous calculation or narration of every person's bodily needs. Keep the shared constraints that can change an outcome: location and travel time when relevant, scheduled coverage, service availability or outage, and resource balances at the scale needed for resupply and maintenance. Resolve the ordinary details when they matter to an observation or decision, consistently with prior facts. Do not invent a facility or make a route passable to answer a question. Do not log individual meals, bathroom visits or private downtime simply to prove that life is occurring. An aggregate water draw or a service outage can matter without a personal record.
+
+**Replay:** a watch handoff happens while a crewmember is off duty and the nearest water point or toilet is out of service. The next watch retains coverage. If the person needs the facility, show a reachable and usable alternative consistent with the layout, or the actual consequences of there being none. The work message does not automatically interrupt their rest and no intimate personal log is created.
+
 ### Shared engineering work is not layer bleed
 
 What we design and what the relevant Orion crew design can be the same work. The code, tests, design documents and review records can be the same artifacts when they are part of the work available to those people. A crewmember reviewing a station subsystem can inspect the relevant code, refer to a revision or review, run a test or disagree about an implementation. There is no need to rewrite or fictionalize that work into an invented second set of artifacts. A person who only needs the operational result need not see the implementation.
