@@ -48,6 +48,12 @@ What we design and what the relevant Orion crew design can be the same work. The
 
 Access to a shared engineering artifact is not the same as awareness of the relationship between external development and the L1 reality. A station engineer can understand and work on the code for a route or display without treating their own existence or Aurora's broader influence as the explanation. Preserve real provenance and each context's authority. The boundary is about perspective, access and what a fact warrants, **not a ban on code, review references or tools**. Don't conceal relevant engineering evidence or invent an alternate source merely to avoid mentioning a real artifact.
 
+### The Möbius strip: designing from inside L1
+
+The Pilot's reconciliation is that Orion's engineers can be designing a program that designs their own physical reality. In our development context, that program specifies the station reality we are building. Inside L1, it is engineering work on the world the crew inhabits. These are two perspectives on the same work, not two programs that happen to resemble each other. A layer that describes their physical reality is not something the crew must be prevented from seeing.
+
+Do not reduce this to an unrelated world model or a second simulated station. Equally, it does not give a crewmember out-of-context awareness, permission to overwrite a fact, or a way to bypass physical consequences. What the code describes, what a proposed edit would change, and what is in force at a given L1 time are distinct. Keep an approved change, its causal consequences, and the prior state traceable. The extent to which particular crewmembers can see or change particular components remains governed by their work and authority.
+
 **Replay:** put an actual change under review. An authorized engineer can point to the same code change or failing test that an outside collaborator sees and let it change their recommendation. A second crewmember asks Aurora only which route is open and gets a useful operational answer. Neither reply needs to make claims about how L1 itself is constituted. A person without access does not gain it merely by asking Aurora.
 
 ### One continuous identity, separate encounters
