@@ -19,6 +19,12 @@ A Sentinel represents overwhelming force at the scale of a typical frontier enco
 
 The promoted Cross–Vorn–Roake capture currently describes the loss of a Ranger as a risk of higher-level investigation and escalation. Preserve that run as a historical observation. If adopted, record the Pilot's stronger, near-certain policy in a distinct doctrine record, with explicit scope and provenance. Disappearance or loss of contact is not automatically verified destruction or definitive attribution. A Sentinel-backed response supports investigation, not automatic guilt or retaliation.
 
+### The Viper is a common platform with an individual history
+
+The standard kit names the fictional MFR-9 modular energy rifle, called the Viper. Standard issue identifies the platform, not a required personal configuration. The Pilot's design direction is that each Ranger can make the Viper their own; it can change function as a modular platform, and its evolution reflects the person's preferences, experience and assignments over time, not merely a choice made at the start of each mission.
+
+For L2 continuity, preserve the platform's identity and, where relevant to character or story, the fact and reason that its configuration changed. An issued platform can remain recognizable without making every Ranger's equipment identical. This proposal does not define components, performance, modification procedures, or combat loadouts.
+
 ## Gunboat layout and the three layers of resupply
 
 1. **Ranger to crew:** Provide a place to prepare the delivery, handle the supplies and custody records, and recover a carrier for reuse. Show what happens to the investigation if a delivery can't go through. Routine supplies, medical support and evidence transfer are distinct needs. The shipboard officer owns the support decision; no one should be assumed to have infinite deliveries or perfect information.
