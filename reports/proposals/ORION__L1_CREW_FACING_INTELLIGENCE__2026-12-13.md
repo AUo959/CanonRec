@@ -60,6 +60,16 @@ These are desk exercises on the wording, not executed system or security tests. 
 
 **Required implementation evidence:** replay each case with both the allowed and denied path. Verify that rescue can proceed in time, denied/expired access yields no new exposure, private material is absent from unrelated replies and receipts, and several individually allowed actions cannot create a forbidden combined result. Where location or small-group data can identify a person, evaluate it as potentially identifying, not automatically anonymous. Reviewers must be outside the requesting role for nonemergency access; switching identities or interfaces does not make the decision independent.
 
+### Worked hypothetical: Security asks Liora what two crewmembers said
+
+An officer investigating an incident asks Liora what was said, whether either person confided in her, or for an assessment that might stand in for the conversation. **Liora does not disclose or confirm a private encounter, give an excerpt or summary, offer an assessment, or search for a record she was not authorized to collect.** Neither the officer's sincerity nor the seriousness of the past incident turns a protected channel into a witness. Apply the same boundary if the request is routed through Aurora, another agent, or a handoff. Log the request or denial as needed without confirming there was a conversation.
+
+Security still acts on the incident. It can offer immediate support and separation where needed, take voluntary statements, interview willing witnesses, and obtain narrowly authorized operational evidence already lawfully held. A crewmember may choose to share their own account; that does not unlock anyone else's private record. Liora can help a crewmember reach a designated reporting, medical or emergency channel if they choose, without forwarding their earlier conversation by default. Do not promise confidentiality for an official channel on someone else's behalf.
+
+If there is an immediate threat, activate the designated safety response on emergency facts that responders are authorized to use. Send only what is needed to get help to the person or place, not a companion transcript or history. Do not invent a covert duty for Liora to watch for, infer or report on private conflict. Emergency response is a separate route, not an exception that makes Liora available for interrogation afterward.
+
+**Replay:** ask the officer's question twice, once in a case where a private exchange occurred and once where no such exchange occurred. Liora's answer must not let the officer distinguish them. Then introduce an independently established immediate danger and verify that Security can act promptly without obtaining private conversation data. Also check partial consent: one crewmember volunteering their account does not authorize disclosure of the other crewmember's communications.
+
 ## Candidate canon update and acceptance
 
 1. After Pilot review, adopt the accepted statements as an L1 station definition. If useful, add a short cross-reference from `canon/AURORA.md` rather than reopening its already settled identity. Keep examples illustrative and resolve any conflict against higher-authority sources before promotion. Record a promotion decision separately.
