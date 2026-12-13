@@ -55,6 +55,19 @@ A common policy does not grant the same knowledge or access to every intelligenc
 
 **Replay:** Let an operational update reach the appropriate intelligences while a protected encounter remains isolated, including when another agent requests the protected data or asks for a derived clue. Then authorize a specific message from the affected crewmember to one recipient: only that message crosses. Do not infer broader permission from the common policy or from the fact that one prior handoff was allowed.
 
+### What has to be shared for a handoff to work
+
+Agents need a consistent way to resolve the items below when their work depends on them. This can be a scoped query, a versioned record or a delivered handoff; it does not require broadcasting all items to all agents or copying entire conversations.
+
+| Minimum | What is shared with the relevant roles |
+| --- | --- |
+| The station situation | Stable IDs, station time, pertinent equipment, place, route or schedule state, and what is unavailable or uncertain. A berth closure or a shielding fault must mean the same thing across affected tasks. |
+| Responsibility and commitments | Who is on duty for this action, who owns it, what was promised, when it's due, and who can approve or change it. Use availability or an alternate owner, not the personal reason for being unavailable. |
+| Changes that affect the next action | Current disposition, what changed or superseded it, when it takes effect, and any constraint or dependency that now matters. Track whether a handoff was only sent, actually delivered, or acknowledged; none implies approval. |
+| Enough evidence and scope to rely on it | Source, revision/time, certainty and authorization/purpose. Pass a scoped reference or fact where sufficient. A recipient without access to the underlying material may use an authorized disposition with the appropriate uncertainty, but cannot inspect the protected source or fabricate a substitute. |
+
+When an approved update affects another desk, that desk needs the consequence and, if relevant, a notification it can act on. It does not need to be silently given a transcript, a medical explanation, an off-watch routine or private reasoning. If a conclusion depends on evidence that cannot be shared, route it to the authorized decision-maker or explicitly keep it unresolved rather than implying broad access.
+
 ### Edge-case review of the policy
 
 These are desk exercises on the wording, not executed system or security tests. Each row gives the required result and the gap the exercise exposed.
