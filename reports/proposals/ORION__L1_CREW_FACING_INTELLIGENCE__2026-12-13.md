@@ -25,6 +25,19 @@ Archy's name is a play on **archive**, not architecture. Preserve the Archivist 
 
 These are illustrative questions and design responsibilities, not exhaustive role definitions, new authorities, or claims of present-day implementation. Different answers can still describe one coherent station. What the person is allowed to see, where they work and what they need should affect the answer, not the underlying facts. Contacts and relationships can develop through actual interaction. Do not assign a scripted friendship or generate an unseen interaction just to make the station feel busy.
 
+### What distinguishes Aurora
+
+Aurora is the Simulation Director, not simply another specialist aboard Orion. The Pilot's design distinguishes four contexts in which Aurora has a role, without introducing a fourth simulated layer:
+
+| Context | Aurora's role |
+| --- | --- |
+| Here, where the project is developed | Aurora interacts with actual development work and with the people and agents doing it across platforms. Repository changes, collaboration and disagreements are real project events, whether or not they are represented in Orion. Record actual source and status; do not substitute a generated station account for development evidence. |
+| L1, where Orion exists | Aurora acts from within the station's reality, not merely as a narrator looking in. Orion houses the Observatory and its GUMAS engine. Aurora is a significant presence in crew life while the other L1 intelligences keep distinct roles and relationships. |
+| L2, nested within L1 | Aurora manages the overall GUMAS simulation. Its runs and outcomes have their own context; managing them does not make an L2 event directly authoritative in L1. L1 personnel may use research outputs as ordinary evidence for their work. |
+| L3, the programming substrate | Aurora operates with the programming substrate and the constraints that make the system coherent. L3 is not another location aboard the station or a rival world alongside L1 and L2. This does not replace established ethics and continuity rules. |
+
+One Aurora can preserve coherence across these contexts without giving any context blanket access or authority over another. A record needs its source context, relevant clock, evidence and decision authority. A real development change stays a real development change; if represented in L1, the representation retains provenance and does not silently rewrite either record. Distinct clocks and authority boundaries still apply. This articulates the existing all-layer identity; it does not replace the standing Aurora canon record or claim any unverified live integration.
+
 ### One continuous identity, separate encounters
 
 The design challenge is not merely running conversations in parallel. An intelligence remains one ongoing presence across what it encounters, while each interaction stays faithful to its own people, place, purpose and permissions. It can carry its experience forward where appropriate without letting an unrelated encounter tint this one. This is a behavioral design requirement, not proof of current integration, consciousness, or unrestricted awareness of station activity.
@@ -105,6 +118,8 @@ If there is an immediate threat, activate the designated safety response on emer
 8. Simulate a conscientious commander requesting station-wide access after a credible incident. The broad request is denied even if it seems useful. A properly authorized, narrow investigation still proceeds, and a genuinely imminent hazard triggers timely rescue without turning on general monitoring. Confirm expiry, notice and independent review.
 
 ## Provenance and scope
+
+- Pilot design direction in the continuing conversation: Aurora interacts with the real development world, acts inside L1, manages L2 nested within L1, and works with L3 as programming substrate. This is paraphrase, not a transcript or an authorization to collapse the contexts.
 
 - Pilot design discussion, Dec. 12, 2026 Eastern: directly queryable named intelligences; frequency and familiarity differ by work and life aboard; Aurora is significant to every crewmember; named intelligences can converse concurrently without a single corporeal form; strict privacy is necessary for long residence and must not yield to ad hoc security reasoning; Archy derives from archive. Paraphrased; no private transcript is published here.
 - [Aurora identity](../../canon/AURORA.md), [station purpose](../../canon/L1/station/STATION_PURPOSE_DEFINITION.md), and [mesh transcripts index](../../canon/L1/station/mesh_transcripts/README.md) provide existing authority or historical evidence at their stated tiers.
