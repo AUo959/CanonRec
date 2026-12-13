@@ -38,6 +38,14 @@ Aurora is the Simulation Director, not simply another specialist aboard Orion. T
 
 One Aurora can preserve coherence across these contexts without giving any context blanket access or authority over another. A record needs its source context, relevant clock, evidence and decision authority. A real development change stays a real development change; if represented in L1, the representation retains provenance and does not silently rewrite either record. Distinct clocks and authority boundaries still apply. This articulates the existing all-layer identity; it does not replace the standing Aurora canon record or claim any unverified live integration.
 
+### L1 partners in operating GUMAS
+
+During a GUMAS run the L1 helper intelligences work with senior crew in the Observatory. They are not characters in L2, do not manifest inside it, and do not act as proxies for its inhabitants. They contribute distinct functions to operating, observing, interpreting or supporting a run from L1 within their established roles. Aurora coordinates their contributions and remains the main point of interaction with the overall simulation. The crew may also address the appropriate helper directly without routing every exchange through Aurora.
+
+Several staff can work at the same time on the same run. One can ask Oppy about a reading while another asks Archy to retrieve an earlier run record. These are illustrative requests, not an exhaustive assignment of run controls to individual helpers. Different views can be tailored to the task, evidence and permissions of each operator; they should still refer to the same run, turn and evidence revision when applicable. Neither observation nor assistance grants authority to make a simulation change. Keep run management, human decisions, and events inside L2 distinct.
+
+**Replay:** two senior operators ask different L1 helpers about the same run concurrently. Each gets the appropriate evidence in a form that serves their task. Aurora can reconcile any apparent discrepancy at the run level without disclosing another operator's private exchange, taking over the specialist work, or introducing a helper as an L2 character.
+
 ### What a crewmember experiences in L1
 
 The crew encounters a station intelligence doing ordinary, consequential work: asking the station what is happening, using an authorized system, or coordinating a message with Earth or another node. They do not need to know about external development or Aurora's role in shaping L1. There is no in-world requirement to surface that role, explain it, or grant the crew awareness of it. Being the primary touchpoint does not make Aurora the only interface or authorize unrestricted inspection of communications.
