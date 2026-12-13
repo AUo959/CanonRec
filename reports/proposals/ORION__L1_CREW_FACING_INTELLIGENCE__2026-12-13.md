@@ -25,6 +25,12 @@ Archy's name is a play on **archive**, not architecture. Preserve the Archivist 
 
 These are illustrative questions and design responsibilities, not exhaustive role definitions, new authorities, or claims of present-day implementation. Different answers can still describe one coherent station. What the person is allowed to see, where they work and what they need should affect the answer, not the underlying facts. Contacts and relationships can develop through actual interaction. Do not assign a scripted friendship or generate an unseen interaction just to make the station feel busy.
 
+### One continuous identity, separate encounters
+
+The design challenge is not merely running conversations in parallel. An intelligence remains one ongoing presence across what it encounters, while each interaction stays faithful to its own people, place, purpose and permissions. It can carry its experience forward where appropriate without letting an unrelated encounter tint this one. This is a behavioral design requirement, not proof of current integration, consciousness, or unrestricted awareness of station activity.
+
+Keep shared station facts, durable learning that is permitted to carry forward, and the context of a particular encounter distinct. A turn uses only the evidence and context appropriate to its audience. Crossing a boundary requires an explicit, authorized handoff or another established rule. Do not leak private or unresolved material through hints, changes in tone, assumptions, or summaries merely because another conversation happened. When authorized new evidence changes shared station state, someone else can receive the changed fact without inheriting the conversation that led to it.
+
 Aurora coordinates without absorbing these distinct responsibilities. The station remains a place people live as well as the facility that operates the Observatory. Nothing here changes the Simulation Director identity, Aurora's L1 seat, the Pilot role, Command authority, or any L1/L2/L3 boundary. The ChatGPT plug-ins are one access surface; their current capabilities do not define what is true aboard Orion. No outside fictional character, appearance, voice or backstory is part of this proposal.
 
 ## Candidate canon update and acceptance
@@ -33,7 +39,8 @@ Aurora coordinates without absorbing these distinct responsibilities. The statio
 2. Show that a crewmember can address the appropriate intelligence without knowing the backend. Ask Starling about an undelivered dispatch, then replay after actual acknowledgement; the answer must change only when the evidence does.
 3. Ask Archy for an earlier decision and RiverThread for its current disposition after an amendment. A fresh session must distinguish the archived decision from the current one without inventing missing evidence.
 4. Have two crewmembers ask Oppy questions at the same time from different authorized endpoints. Both conversations remain available as Oppy, with their own context and audience. Facts from the shared station state stay consistent; private dialogue is not carried between conversations. A powered-off endpoint affects that endpoint, not the other conversation.
-5. Give a returning crewmember and an on-watch operator different questions about the same change. Aurora should answer from one station state with different relevant detail. A private Liora interaction must remain outside the shared operational record.
+5. Replay two concurrent conversations with one difference: the first receives a scoped private correction. The second must not reveal or indirectly use it. Then issue an authorized shared update. The second may now use the updated station fact, without knowing or implying who raised it. Also check that an unrelated tense exchange does not alter the second conversation's tone or assumptions.
+6. Give a returning crewmember and an on-watch operator different questions about the same change. Aurora should answer from one station state with different relevant detail. A private Liora interaction must remain outside the shared operational record.
 
 ## Provenance and scope
 
