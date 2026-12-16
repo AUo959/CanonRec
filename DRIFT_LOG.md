@@ -1010,3 +1010,8 @@
 - **Entities affected:** ORION.ENTITY.0048 Aurora
 - **Description:** CanonRec held only Aurora's station core (`technical_nodes.aurora_core`, L1) and an entity-registry row placing Aurora at L2. Neither says that Aurora spans all layers. Issue 1065 did, but CloudBank PR 1236 closed it after correcting relay-agent and THREADCORE residency, without writing down Aurora's part, so it never reached canon.
 - **Resolution:** LOCKED at commit. `canon/AURORA.md` records Aurora as Simulation Director across all layers, with `aurora_core` as the L1 seat. It sits above the layer folders because Aurora lives in none of them. The L2 row in `ORION__ENTITY_REGISTRY__v1.0.md` is superseded and left unedited (hash-verified source). Issue 1065's THREADCORE placement (L2) is not adopted; PR 1236 corrected it to L3. ACE was not used: the subject is not an L2 entity.
+
+## Drift Entry — 2026-12-15 • Residential facilities
+
+- The Pilot delegated residential design for the documented population. [ORION.STATION.RESIDENTIAL](canon/L1/station/ORION__STANDARD__RESIDENTIAL_FACILITIES__v1.0__2026-12-15.md) establishes 112 single cabins. The 56-pitch working layout no longer governs residential capacity.
+- The November 2025 count of 78 remains dated. The 150 capacity reference does not establish 150 bedrooms. The 11 m layout remains an engineering trial. No personnel, current complement or life-support rating changed.

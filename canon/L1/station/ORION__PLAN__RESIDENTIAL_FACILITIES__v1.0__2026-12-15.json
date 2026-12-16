@@ -1,0 +1,27 @@
+{
+  "layer": "L1",
+  "authority": "ORION.STATION.RESIDENTIAL",
+  "private_cabins": 112,
+  "occupants_per_cabin": 1,
+  "rows": ["A", "B"],
+  "residential_sectors": [1, 3, 5, 7],
+  "service_sectors": {
+    "0": ["transfer", "hygiene", "laundry", "stores"],
+    "2": ["observation_lounge", "galley", "coffee", "games"],
+    "4": ["transfer", "hygiene", "laundry", "stores"],
+    "6": ["cultivation", "exercise", "meal_pickup"]
+  },
+  "cabins_per_row_per_residential_sector": 14,
+  "current_occupancy": null,
+  "engineering_trial": {
+    "radius_m": 67.07,
+    "rpm": 2,
+    "row_depth_m": 4.5,
+    "central_passage_m": 2,
+    "floor_pitch_m": 3,
+    "radial_height_m": 2.5,
+    "prior_partial_m3": 16512.37,
+    "replaced_wheel_m3": 9887.64,
+    "comparison_m3": 18500
+  }
+}
