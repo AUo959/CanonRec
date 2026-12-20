@@ -1,0 +1,157 @@
+{
+  "ace_field_revisions": [
+    {
+      "basis": "Owner ruling: the 40-operative Sentinel-Class Hunter Vessel is a separate covert strike class. Its archived profile, and the equipment and location references taken from it, move to cls_sentinel_hunter. The carrier keeps its World Bible role and 450 complement.",
+      "changes": [
+        {
+          "field": "related_class_ids",
+          "prior_value": null,
+          "value": [
+            "cls_sentinel_hunter"
+          ]
+        },
+        {
+          "field": "recovered_profile",
+          "prior_value": {
+            "adaptive_evolution": "Modifies tactics in response to enemy cyberdefenses and fleet patterns",
+            "basis": "Recovered verbatim from the archived core-ship-profiles module; non-conflicting discovered detail, reconciled per the standing rule.",
+            "core_directives": "Covert Surveillance, High-Value Target Elimination, AI Network Infiltration",
+            "crew_complement": "40 specialized operatives",
+            "key_systems": {
+              "Cyberwarfare_Suite": "Black ICE Subroutines, Deep Infiltration AI (Sentinel Ghost v3.7)",
+              "Defensive_Capabilities": "Phase-Shift Cloaking, Hull-Embedded Reactive Stealth Armor",
+              "Primary_Weapons": "Twin Plasma Lances & Precision Railgun Array",
+              "Propulsion": "Quantum Pulse Drive with Silent Warp Signature Masking",
+              "Support_Craft": "2 Micro-Infiltration Pods, 1 Automated Extraction Drone"
+            },
+            "note": "The archived entry is a CLASS profile (\"Sentinel-Class Hunter Vessel\"), not a named ship, so it reconciles onto the class record. Vessels of this class (e.g. vessel_gu_002 Umbra Stalker) already derive capabilities from here.",
+            "pass": "Archive Ship-Profile Reconciliation — 2026-08-09",
+            "recent_actions": "Disrupted PMC blacksite operations in the Kaelor Shadow Ring",
+            "reputation": "Classified: Confirmed Kill Record (Unreleased); High Clearance Use Only",
+            "source": "archives/unzipped/Complete Archive 4_19 copy/galactic_union_core_ships_module (1).py",
+            "traits": "Stealth Infiltration, Adaptive Combat, Autonomous Intelligence"
+          },
+          "removed": true,
+          "value": null
+        },
+        {
+          "field": "equipment_ids",
+          "prior_value": [
+            "eq_sentinel_ghost_v37"
+          ],
+          "removed": true,
+          "value": null
+        },
+        {
+          "field": "location_refs",
+          "prior_value": [
+            "loc_kaelor_shadow_ring"
+          ],
+          "removed": true,
+          "value": null
+        },
+        {
+          "field": "referent_closure_note",
+          "prior_value": "Its recent_actions named the Kaelor Shadow Ring and the deep-infiltration AI Sentinel Ghost v3.7; both now have records (2026-08-09 naming batch).",
+          "removed": true,
+          "value": null
+        }
+      ],
+      "materialization_authority_ref": "travis:decision-cards-2026-11-30:vanguard-sentinel-gsb-uib",
+      "policy_ref": "ace.policy.l2.existing-record-field-completion.v1",
+      "query_id": "ace.query.field.96601b713287b7ae1b44",
+      "resolved_undetermined": [],
+      "ruling_ref": "RULING-SENTINEL-HUNTER-CLASS (owner decision, thread 'Repair ACE and reconcile canon gaps', 2026-11-30)",
+      "source_determination_id": "ace.determination.field.cd6fd37ebf13369c6047",
+      "source_refs": [
+        "archives/unzipped/Complete Archive 4_19 copy/galactic_union_core_ships_module (1).py (Sentinel_Hunter_Vessel: Class 'Covert Strike Ship (Top-Secret)')"
+      ]
+    },
+    {
+      "basis": "The World Bible's Complete Fleet Registry (section 5.1), the committed source of every Union class's division, gives the Sentinel-Class type as 'Special Operations Carrier (Marshalls)'. The class record kept only 'special_operations' as its division and dropped the hull word. The hull type is therefore stated by committed canon: a special operations carrier. A conflict check finds nothing against it: no canon record gives Sentinel-Class another hull type, and the disputed hunter profile now belongs to cls_sentinel_hunter (RULING-SENTINEL-HUNTER-CLASS). Size is not stated and is not inferred.",
+      "changes": [
+        {
+          "field": "class_hull_type",
+          "prior_value": null,
+          "value": "special_operations_carrier"
+        }
+      ],
+      "policy_ref": "ace.policy.l2.existing-record-field-completion.v1",
+      "query_id": "ace.query.field.1c1607b34a1798dff7be",
+      "resolved_undetermined": [],
+      "ruling_ref": null,
+      "source_refs": [
+        "canon/L2/world_bible/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md#5.1 (Complete Fleet Registry: Sentinel-Class, Division 'Special Operations Carrier (Marshalls)')"
+      ]
+    }
+  ],
+  "aliases": [],
+  "canonical_position_status": null,
+  "certainty": "CANON",
+  "class_hull_type": "special_operations_carrier",
+  "class_hull_type_certainty": "CANON",
+  "class_id": "CLASS-SENTINEL-01",
+  "conflict_flags": [],
+  "division": "special_operations",
+  "doc_sources": [
+    "canon/L2/fleet/L2_GUMAS_SHIP_REGISTRY__v1.0.md",
+    "canon/L2/fleet/ (registry landed 2026-07-21)",
+    "reports (root): judicator_prime_context_report__2026-07-21.md",
+    "archives/unzipped/Complete Archive 4_19 copy/galactic_union_core_ships_module (1).py (Sentinel_Hunter_Vessel: Class 'Covert Strike Ship (Top-Secret)')",
+    "canon/L2/world_bible/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md#5.1 (Complete Fleet Registry: Sentinel-Class, Division 'Special Operations Carrier (Marshalls)')"
+  ],
+  "doctrinal_use": {
+    "consistency": "Coheres with the recorded class role — covert operations, rapid Sentinel deployment, counterinsurgency — and with org_union_marshals deploying Sentinel-Class operators as a top-tier capability.",
+    "marshal_support": "The Marshals often operate with Sentinel-class support as part of their doctrine.",
+    "pass": "Prose-Claim Ledger Reconciliation — cls_sentinel, 2026-08-27",
+    "source": "reports/recovery/data/prose_claim_ledger__2026-08-09.json"
+  },
+  "entity_id": "cls_sentinel",
+  "entity_kind": "ship_class",
+  "faction_bindings": [
+    "galactic_union"
+  ],
+  "key_features": [
+    "Stealth capabilities",
+    "Electronic warfare suites",
+    "Rapid-response FTL drives"
+  ],
+  "location_type": null,
+  "locked_at": "2026-07-21T00:00:00Z",
+  "name": "Sentinel-Class",
+  "notes": "Ship-class record created from the L2 GUMAS Ship Registry v1.0 (landed in CanonRec by this pass, RULING-SHIP-REGISTRY). typical_complement is the CLASS baseline and is APPROX; individual vessels may differ — where a vessel states its own crew figure, the vessel figure governs (RULING-JUDICATOR-CREW-COUNT, owner 2026-07-21).",
+  "open_doctrinal_question": {
+    "pass": "Prose-Claim Ledger Reconciliation — cls_sentinel, 2026-08-27",
+    "question": "How do Sentinel suits interface with Sentinel-class carriers — deployment cadence, boarding doctrine, command and control?",
+    "source": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
+    "status": "OPEN — raised in source, unanswered in canon.",
+    "why_it_is_a_real_gap": "\"Sentinel-Class\" names both a suit lineage and this ship class. This record is the SHIP class, created from the L2 GUMAS Ship Registry. The relationship between the two is exactly what no committed record establishes."
+  },
+  "org_type": null,
+  "organization_ids": [],
+  "parent_org_id": null,
+  "promotion_pass": "Judicator Prime Promotion Pass — Fleet Class Records — 2026-07-21",
+  "prose_ledger_triage": {
+    "claims_examined": 4,
+    "excluded": "Two production prompts asking which topic to develop next.",
+    "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
+    "ledger_key": "cls_sentinel",
+    "pass": "Prose-Claim Ledger Reconciliation — cls_sentinel, 2026-08-27",
+    "recorded": "2026-08-27"
+  },
+  "region_id": null,
+  "related_class_ids": [
+    "cls_sentinel_hunter"
+  ],
+  "role": "Covert operations, rapid Sentinel deployment, counterinsurgency",
+  "source_refs": [
+    {
+      "path": "canon/L2/fleet/L2_GUMAS_SHIP_REGISTRY__v1.0.md",
+      "source_id": "l2_gumas_ship_registry_v1"
+    }
+  ],
+  "status": "active",
+  "typical_complement": 450,
+  "typical_complement_certainty": "APPROX",
+  "updated_at": "2026-11-30"
+}
