@@ -1,9 +1,11 @@
 # ORION roster reconciliation (draft)
 
-**Version:** 0.1 · **Date:** 2026-12-19 · **Status:** STAGING (derived report; changes no canonical record)
-**Primary Canon:** github.com/AUo959/CanonRec @ b7c190f
+**Version:** 0.2 · **Date:** 2026-12-20 · **Status:** STAGING (derived report; changes no canonical record)
+**Primary Canon:** github.com/AUo959/CanonRec @ 26592e7 (plus canon/L1/station/RELAY_AGENTS.md, added with this version)
 **Compared:** Drive sheet "ORION Character Bio Profiles for L1, L2, and L3" (10 rows, sources dated 2026-02-07) · Drive doc "Aurora and GUMAS - Complete Reconstruction" (2026-04)
-**Companion file:** ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.1__2026-12-19.json
+**Companion file:** ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.2__2026-12-20.json
+
+**Change from v0.1:** v0.1 wrongly listed the relay agents' layer as unsettled. It is settled: relay agents live at L1 (canon/AURORA.md; CloudBank LAYER_BOUNDARY_REFERENCE v1.1.0, 2026-07-16; reconfirmed by the Pilot 2026-12-20). They are now tagged L1, and HALO is classed as the L1 continuity system-entity, not a relay agent.
 
 Differences are listed, not resolved. Where CanonRec disagrees with itself, that is listed too.
 
@@ -17,8 +19,8 @@ Differences are listed, not resolved. Where CanonRec disagrees with itself, that
 | 4 | **Maya Shepard (0008)** | L1 · **XO / FleetOps Commander** · Command & Ethics | Role **Executive Officer (XO)**; FleetOps Commander listed as a legacy alias "superseded by ledger"; rank Lt. Commander | "**Commander** Maya Shepard, Second-in-command" | **Mismatch: role title** (sheet keeps the legacy half); **rank** differs in the doc. Staff registry v2.4.1 still lists her as both Deputy Commander and FleetOps Commander. |
 | 5 | Varya Lin (0040) | L1 · Chief Science Officer · Science & Simulation Oversight | Same | Not named | Match. Her own record's Constellation Addenda says "Command & Ethics division" (internal tension). "PhD in systems science" is from profiles v0.2, not her record. RULING-VARYA-LIN-NO-FOUNDING-HISTORY holds; sheet does not conflict. |
 | 6 | Elira Noor (0012) | L1 · Lead Reflexivity Specialist · Command & Ethics | Role "Lead Reflexivity Specialist **(AI Ethics Architect)**" | Not named | Minor: sheet drops the parenthetical. |
-| 7 | **ARCHY (0042)** | **L2** · Architectural Coordination Relay · Architecture | Registry v1.0: **L2** relay. canon/AURORA.md: "Relay agents … live at **L1**". Staff registry: archy_bridge **L1** node that "connects to Archy (L2 Meta-Agent)" | "**archival reflection** node" | **Layer unsettled inside canon. Role conflict** in the doc. "Architecture" division has no canon field. |
-| 8 | **STARLING_AU (0047)** | **L2** · Continuity & Reflection Dispatcher · Documentation | Same L1/L2 residency conflict as ARCHY | "dispatch processing" | **Layer unsettled.** Role compatible. "Documentation" division has no canon field. |
+| 7 | **ARCHY (0042)** | **L2** · Architectural Coordination Relay · Architecture | **L1** relay agent (canon/L1/station/RELAY_AGENTS.md; AURORA.md). Registry v1.0's L2 row is superseded | "**archival reflection** node" | **Mismatch: the sheet's L2 is wrong.** Role conflict in the doc. "Architecture" division has no canon field. |
+| 8 | **STARLING_AU (0047)** | **L2** · Continuity & Reflection Dispatcher · Documentation | **L1** relay agent (RELAY_AGENTS.md) | "dispatch processing" | **Mismatch: the sheet's L2 is wrong.** Role compatible. "Documentation" division has no canon field. |
 | 9 | Axiomera (0049) | L3 · Ethics Arbitration Framework · Governance / Ethics | L3, same role | THREADCORE glyph agent; "not a character" | Match. Division has no canon field. |
 | 10 | Velatrix (0054) | L3 · Anti-Obfuscation Framework · Governance / Transparency | L3, same role | THREADCORE glyph agent | Match. Division has no canon field. |
 
@@ -82,12 +84,12 @@ The Galactic Union is an L2 polity. Every ORION roster entry sits at L1 or L3, o
 |---|---|---|---|---|
 | 42 L1 crew | EXTERNAL_OBSERVER | No | Record layer L1 + STATION_PURPOSE_DEFINITION.md | CITED_LAYER (layer cited, allegiance inferred) |
 | AU | DUAL (by layer) | Yes | canon/AURORA.md layer table | CITED |
-| 6 relay agents | AMBIGUOUS | Yes | AURORA.md (L1) vs registry v1.0 (L2) | UNSURE |
+| 5 relay agents + HALO | EXTERNAL_OBSERVER | No | canon/L1/station/RELAY_AGENTS.md (L1) + AURORA.md | CITED |
 | 6 THREADCORE frameworks | EXTERNAL_OBSERVER | No | Registry v1.0 L3 + AURORA.md | CITED |
 
 D&D-style alignments found in 16 crew records' Constellation Addenda are carried as `moral_alignment_reference` (reference/staging), separate from the Union tag.
 
-**Open questions logged in the JSON:** who "Fleet Command" is (Thorne's reports_to, undefined in canon); who the Lacewing "Cultural Liaison Flight" liaises with (Gray, Takahashi); which layer each relay agent lives in.
+**Open questions logged in the JSON:** who "Fleet Command" is (Thorne's reports_to; no definition in CanonRec, its DRIFT_LOG or CloudBank docs); who the *Lacewing* "Cultural Liaison Flight" liaises with (Gray, Takahashi).
 
 ---
 Built for consistency, clarity, and care.

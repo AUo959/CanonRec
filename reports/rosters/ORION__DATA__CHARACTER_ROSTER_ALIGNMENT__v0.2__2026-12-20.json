@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "ORION character roster with alignment tags (draft)",
-    "file": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.1__2026-12-19.json",
-    "version": "0.1",
-    "date": "2026-12-19",
+    "file": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.2__2026-12-20.json",
+    "version": "0.2",
+    "date": "2026-12-20",
     "status": "STAGING",
     "authority": "derived report; does not change any canonical record",
-    "primary_canon": "github.com/AUo959/CanonRec @ b7c190f",
+    "primary_canon": "github.com/AUo959/CanonRec @ 26592e7",
     "other_sources": [
       "Drive sheet 'ORION Character Bio Profiles for L1, L2, and L3' (sources dated 2026-02-07)",
       "Drive doc 'Aurora and GUMAS - Complete Reconstruction' (2026-04)"
@@ -30,7 +30,7 @@
     "counts": {
       "crew_l1": 42,
       "system_entities": 13,
-      "flagged": 7,
+      "flagged": 1,
       "on_sheet": 10
     }
   },
@@ -1058,138 +1058,126 @@
       "name": "ARCHY",
       "display_name": "ARCHY",
       "entity_class": "RELAY_AGENT",
-      "layer": "UNSETTLED (L1 per AURORA.md; L2 per registry v1.0)",
+      "layer": "L1",
       "role": "Architectural Coordination Relay",
       "division": null,
-      "canon_certainty": "primary (registry v1.0 row)",
-      "canon_record": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/station/RELAY_AGENTS.md",
       "on_sheet": true,
       "alignment": {
-        "union_alignment": "AMBIGUOUS",
-        "flag": true,
-        "basis": "canon/AURORA.md vs canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
-        "certainty": "UNSURE",
-        "note": "Residency conflict inside canon: canon/AURORA.md (CANON, 2026-12-11) says relay agents live at L1; ORION__ENTITY_REGISTRY__v1.0.md lists this ID at L2; the staff registry v2.4.1 has L1 bridge nodes that 'connect to' L2 meta-agents."
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/RELAY_AGENTS.md (L1); canon/AURORA.md ('Relay agents and HALO live at L1')",
+        "certainty": "CITED",
+        "note": "L1 station layer, outside the L2 Union frame. The L2 rows in ORION__ENTITY_REGISTRY__v1.0.md are superseded."
       },
       "moral_alignment_reference": null,
-      "open_questions": [
-        "Which layer does this relay live in? Needs an owner ruling or a citation to CloudBank PR 1236."
-      ]
+      "open_questions": []
     },
     {
       "entity_id": "ORION.ENTITY.0043",
       "name": "HALO",
       "display_name": "HALO",
-      "entity_class": "RELAY_AGENT",
-      "layer": "UNSETTLED (L1 per AURORA.md; L2 per registry v1.0)",
-      "role": "Drift Anchor & Synchronization Relay",
+      "entity_class": "CONTINUITY_SYSTEM_ENTITY",
+      "layer": "L1",
+      "role": "Continuity Graft (continuity system-entity, not a relay agent)",
       "division": null,
-      "canon_certainty": "primary (registry v1.0 row)",
-      "canon_record": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/station/RELAY_AGENTS.md",
       "on_sheet": false,
       "alignment": {
-        "union_alignment": "AMBIGUOUS",
-        "flag": true,
-        "basis": "canon/AURORA.md vs canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
-        "certainty": "UNSURE",
-        "note": "Residency conflict inside canon: canon/AURORA.md (CANON, 2026-12-11) says relay agents live at L1; ORION__ENTITY_REGISTRY__v1.0.md lists this ID at L2; the staff registry v2.4.1 has L1 bridge nodes that 'connect to' L2 meta-agents."
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/RELAY_AGENTS.md (L1); canon/AURORA.md ('Relay agents and HALO live at L1')",
+        "certainty": "CITED",
+        "note": "L1 station layer, outside the L2 Union frame. The L2 rows in ORION__ENTITY_REGISTRY__v1.0.md are superseded."
       },
       "moral_alignment_reference": null,
-      "open_questions": [
-        "Which layer does this relay live in? Needs an owner ruling or a citation to CloudBank PR 1236."
-      ]
+      "open_questions": []
     },
     {
       "entity_id": "ORION.ENTITY.0044",
       "name": "LIORA",
       "display_name": "LIORA",
       "entity_class": "RELAY_AGENT",
-      "layer": "UNSETTLED (L1 per AURORA.md; L2 per registry v1.0)",
+      "layer": "L1",
       "role": "Communications & Interface Relay",
       "division": null,
-      "canon_certainty": "primary (registry v1.0 row)",
-      "canon_record": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/station/RELAY_AGENTS.md",
       "on_sheet": false,
       "alignment": {
-        "union_alignment": "AMBIGUOUS",
-        "flag": true,
-        "basis": "canon/AURORA.md vs canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
-        "certainty": "UNSURE",
-        "note": "Residency conflict inside canon: canon/AURORA.md (CANON, 2026-12-11) says relay agents live at L1; ORION__ENTITY_REGISTRY__v1.0.md lists this ID at L2; the staff registry v2.4.1 has L1 bridge nodes that 'connect to' L2 meta-agents."
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/RELAY_AGENTS.md (L1); canon/AURORA.md ('Relay agents and HALO live at L1')",
+        "certainty": "CITED",
+        "note": "L1 station layer, outside the L2 Union frame. The L2 rows in ORION__ENTITY_REGISTRY__v1.0.md are superseded."
       },
       "moral_alignment_reference": null,
-      "open_questions": [
-        "Which layer does this relay live in? Needs an owner ruling or a citation to CloudBank PR 1236."
-      ]
+      "open_questions": []
     },
     {
       "entity_id": "ORION.ENTITY.0045",
       "name": "OPPY",
       "display_name": "OPPY",
       "entity_class": "RELAY_AGENT",
-      "layer": "UNSETTLED (L1 per AURORA.md; L2 per registry v1.0)",
+      "layer": "L1",
       "role": "Operational Flight & Data Relay",
       "division": null,
-      "canon_certainty": "primary (registry v1.0 row)",
-      "canon_record": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/station/RELAY_AGENTS.md",
       "on_sheet": false,
       "alignment": {
-        "union_alignment": "AMBIGUOUS",
-        "flag": true,
-        "basis": "canon/AURORA.md vs canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
-        "certainty": "UNSURE",
-        "note": "Residency conflict inside canon: canon/AURORA.md (CANON, 2026-12-11) says relay agents live at L1; ORION__ENTITY_REGISTRY__v1.0.md lists this ID at L2; the staff registry v2.4.1 has L1 bridge nodes that 'connect to' L2 meta-agents."
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/RELAY_AGENTS.md (L1); canon/AURORA.md ('Relay agents and HALO live at L1')",
+        "certainty": "CITED",
+        "note": "L1 station layer, outside the L2 Union frame. The L2 rows in ORION__ENTITY_REGISTRY__v1.0.md are superseded."
       },
       "moral_alignment_reference": null,
-      "open_questions": [
-        "Which layer does this relay live in? Needs an owner ruling or a citation to CloudBank PR 1236."
-      ]
+      "open_questions": []
     },
     {
       "entity_id": "ORION.ENTITY.0046",
       "name": "RIVERTHREAD_808",
       "display_name": "RIVERTHREAD_808",
       "entity_class": "RELAY_AGENT",
-      "layer": "UNSETTLED (L1 per AURORA.md; L2 per registry v1.0)",
+      "layer": "L1",
       "role": "Logistics & Memory Relay",
       "division": null,
-      "canon_certainty": "primary (registry v1.0 row)",
-      "canon_record": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/station/RELAY_AGENTS.md",
       "on_sheet": false,
       "alignment": {
-        "union_alignment": "AMBIGUOUS",
-        "flag": true,
-        "basis": "canon/AURORA.md vs canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
-        "certainty": "UNSURE",
-        "note": "Residency conflict inside canon: canon/AURORA.md (CANON, 2026-12-11) says relay agents live at L1; ORION__ENTITY_REGISTRY__v1.0.md lists this ID at L2; the staff registry v2.4.1 has L1 bridge nodes that 'connect to' L2 meta-agents."
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/RELAY_AGENTS.md (L1); canon/AURORA.md ('Relay agents and HALO live at L1')",
+        "certainty": "CITED",
+        "note": "L1 station layer, outside the L2 Union frame. The L2 rows in ORION__ENTITY_REGISTRY__v1.0.md are superseded."
       },
       "moral_alignment_reference": null,
-      "open_questions": [
-        "Which layer does this relay live in? Needs an owner ruling or a citation to CloudBank PR 1236."
-      ]
+      "open_questions": []
     },
     {
       "entity_id": "ORION.ENTITY.0047",
       "name": "STARLING_AU",
       "display_name": "STARLING_AU",
       "entity_class": "RELAY_AGENT",
-      "layer": "UNSETTLED (L1 per AURORA.md; L2 per registry v1.0)",
+      "layer": "L1",
       "role": "Continuity & Reflection Dispatcher",
       "division": null,
-      "canon_certainty": "primary (registry v1.0 row)",
-      "canon_record": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/station/RELAY_AGENTS.md",
       "on_sheet": true,
       "alignment": {
-        "union_alignment": "AMBIGUOUS",
-        "flag": true,
-        "basis": "canon/AURORA.md vs canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
-        "certainty": "UNSURE",
-        "note": "Residency conflict inside canon: canon/AURORA.md (CANON, 2026-12-11) says relay agents live at L1; ORION__ENTITY_REGISTRY__v1.0.md lists this ID at L2; the staff registry v2.4.1 has L1 bridge nodes that 'connect to' L2 meta-agents."
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/RELAY_AGENTS.md (L1); canon/AURORA.md ('Relay agents and HALO live at L1')",
+        "certainty": "CITED",
+        "note": "L1 station layer, outside the L2 Union frame. The L2 rows in ORION__ENTITY_REGISTRY__v1.0.md are superseded."
       },
       "moral_alignment_reference": null,
-      "open_questions": [
-        "Which layer does this relay live in? Needs an owner ruling or a citation to CloudBank PR 1236."
-      ]
+      "open_questions": []
     },
     {
       "entity_id": "ORION.ENTITY.0049",
@@ -1319,13 +1307,7 @@
     }
   ],
   "flagged": [
-    "ORION.ENTITY.0048 Aurora (AU)",
-    "ORION.ENTITY.0042 ARCHY",
-    "ORION.ENTITY.0043 HALO",
-    "ORION.ENTITY.0044 LIORA",
-    "ORION.ENTITY.0045 OPPY",
-    "ORION.ENTITY.0046 RIVERTHREAD_808",
-    "ORION.ENTITY.0047 STARLING_AU"
+    "ORION.ENTITY.0048 Aurora (AU)"
   ],
   "footer": "Built for consistency, clarity, and care."
 }
