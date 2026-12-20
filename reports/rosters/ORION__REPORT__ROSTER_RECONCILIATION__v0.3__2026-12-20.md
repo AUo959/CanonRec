@@ -1,9 +1,11 @@
 # ORION roster reconciliation (draft)
 
-**Version:** 0.2 · **Date:** 2026-12-20 · **Status:** STAGING (derived report; changes no canonical record)
+**Version:** 0.3 · **Date:** 2026-12-20 · **Status:** STAGING (derived report; changes no canonical record)
 **Primary Canon:** github.com/AUo959/CanonRec @ 26592e7 (plus canon/L1/station/RELAY_AGENTS.md, added with this version)
 **Compared:** Drive sheet "ORION Character Bio Profiles for L1, L2, and L3" (10 rows, sources dated 2026-02-07) · Drive doc "Aurora and GUMAS - Complete Reconstruction" (2026-04)
-**Companion file:** ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.2__2026-12-20.json
+**Companion file:** ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.3__2026-12-20.json
+
+**Change from v0.2:** open L1 references (Fleet Command, the Lacewing liaison counterpart) are routed to Aurora's L1 retrieval under RULING-ACE-SCOPE-L1, not listed as owner questions.
 
 **Change from v0.1:** v0.1 wrongly listed the relay agents' layer as unsettled. It is settled: relay agents live at L1 (canon/AURORA.md; CloudBank LAYER_BOUNDARY_REFERENCE v1.1.0, 2026-07-16; reconfirmed by the Pilot 2026-12-20). They are now tagged L1, and HALO is classed as the L1 continuity system-entity, not a relay agent.
 
@@ -89,7 +91,7 @@ The Galactic Union is an L2 polity. Every ORION roster entry sits at L1 or L3, o
 
 D&D-style alignments found in 16 crew records' Constellation Addenda are carried as `moral_alignment_reference` (reference/staging), separate from the Union tag.
 
-**Open questions logged in the JSON:** who "Fleet Command" is (Thorne's reports_to; no definition in CanonRec, its DRIFT_LOG or CloudBank docs); who the *Lacewing* "Cultural Liaison Flight" liaises with (Gray, Takahashi).
+**Unresolved L1 references (routed to Aurora's L1 retrieval, RULING-ACE-SCOPE-L1):** "Fleet Command" (Thorne's reports_to; named in the staff registry, crew manifest and CloudBank hierarchy.yaml, never defined as an entity) and the *Lacewing* liaison counterpart (Gray, Takahashi).
 
 ---
 Built for consistency, clarity, and care.

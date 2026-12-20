@@ -20,14 +20,14 @@
   "certainty": "CANON",
   "status": "active",
   "faction_bindings": [
-    "galactic_union"
+    "velar_imperium"
   ],
   "organization_ids": [
     "org_republican_reformists"
   ],
   "role": "Voice of the Republican Reformist Assembly",
   "tags": [
-    "galactic_union",
+    "velar_imperium",
     "v2_2_6b_salvage",
     "l2_char_supplement_2026_07_21"
   ],
@@ -49,7 +49,7 @@
     "conflict_scan": "zero name/office collisions; fabric linter clean; position axis unchanged",
     "at": "2026-07-21"
   },
-  "updated_at": "2026-09-01",
+  "updated_at": "2026-12-20",
   "governance_role": {
     "structure": "Leads a council-based parliamentary system as its recorded head.",
     "characterisation": "Encoded as a reformist beacon in a collapsing empire.",
@@ -65,5 +65,22 @@
     "excluded": "None — both claims contribute.",
     "pass": "Prose-Claim Ledger Reconciliation — char_thalen_rynn, 2026-09-01",
     "recorded": "2026-09-01"
+  },
+  "faction_binding_correction": {
+    "from": [
+      "galactic_union"
+    ],
+    "to": [
+      "velar_imperium"
+    ],
+    "evidence": [
+      "canon/L2/entities/organizations/org_republican_reformists.json (faction_bindings: velar_imperium)",
+      "canon/L2/entities/polities/polity_velar_imperium.json (Republican Reformists listed among the Imperium's remnant factions)",
+      "canon/L2/entities/characters/char_sira_velkonn.json (Rynn is her rival inside the Velar Imperium's civil conflict)",
+      "canon/L2/events/event_debate_at_tkaras.json (the Union sends an envoy to negotiate an alliance WITH the Velar Republican Reformists)",
+      "ORIONCORE archives/.../L2_GUMAS_RUNTIME_REFERENCE_PACKET_v0.4.md (Thalen Rynn, faction: Velar Imperium)"
+    ],
+    "basis": "Salvage-pass binding error: the 2026-07-21 supplement tagged every v2.2.6b salvage record galactic_union. Canon's own records place him in the Velar Imperium's reformist camp. Value recovered from evidence, not chosen.",
+    "pass": "Faction-Binding Evidence Reconciliation — 2026-12-20"
   }
 }

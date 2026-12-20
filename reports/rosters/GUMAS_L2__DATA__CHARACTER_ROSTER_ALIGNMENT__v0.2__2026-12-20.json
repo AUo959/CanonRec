@@ -1,23 +1,23 @@
 {
   "meta": {
     "title": "GUMAS L2 character roster with alignment tags (draft)",
-    "file": "GUMAS_L2__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.1__2026-12-20.json",
-    "version": "0.1",
+    "file": "GUMAS_L2__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.2__2026-12-20.json",
+    "version": "0.2",
     "date": "2026-12-20",
     "status": "STAGING",
     "authority": "derived report; does not change any canonical record",
-    "primary_canon": "github.com/AUo959/CanonRec @ b7c190f",
+    "primary_canon": "github.com/AUo959/CanonRec @ a0d05d0",
     "source_set": "canon/L2/entities/characters/*.json (all 74 records)",
-    "companion": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.1__2026-12-19.json (L1/L3 and AU)",
+    "companion": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.3__2026-12-20.json (L1/L3 and AU)",
     "alignment_scheme": "Same as the ORION L1 draft: UNION, NON_UNION, AMBIGUOUS, DUAL; flag = true for NON_UNION, AMBIGUOUS, DUAL. certainty CITED = tag rests on a cited canon line; UNSURE = canon is silent, unconfirmed or disagrees with itself.",
     "counts": {
       "UNION": 46,
-      "NON_UNION": 17,
-      "AMBIGUOUS": 9,
+      "NON_UNION": 19,
+      "AMBIGUOUS": 7,
       "DUAL": 2,
       "total": 74,
       "flagged": 28,
-      "unsure": 9
+      "unsure": 7
     }
   },
   "characters": [
@@ -244,10 +244,10 @@
       "alignment": {
         "union_alignment": "AMBIGUOUS",
         "flag": true,
-        "basis": "char_calder_vey.json: faction_bindings empty; primary suspect in the covert Kallis Foundry reactivation, at large",
-        "certainty": "UNSURE",
+        "basis": "char_calder_vey.json undetermined; canon/L2/events/event_dark_star_incident_4718_224.json (\"Calder Vey and his sponsors remain unresolved\")",
+        "certainty": "CITED",
         "notes": [
-          "Canon assigns no faction."
+          "Faction left open by canon on purpose: an in-world mystery the Kharis campaign resolves."
         ]
       },
       "archive_allegiance_reference": null
@@ -575,19 +575,20 @@
       "layer": "L2",
       "role": "Commander (Defense Commander of Daeryth Enclave)",
       "faction_bindings": [
-        "galactic_union"
+        "velar_imperium"
       ],
       "organization_ids": [],
       "canon_certainty": "UNCONFIRMED",
       "status": "active",
       "canon_record": "canon/L2/entities/characters/char_iskar_veyr.json",
       "alignment": {
-        "union_alignment": "AMBIGUOUS",
+        "union_alignment": "NON_UNION",
         "flag": true,
-        "basis": "char_iskar_veyr.json binds galactic_union, but Daeryth Enclave is recorded as the Reformist capital of the Velar Republican Movement (DRIFT_LOG 2026-07-21 place salvage)",
+        "basis": "canon/L2/entities/characters/char_iskar_veyr.json (faction_bindings: velar_imperium); canon/L2/entities/polities/polity_velar_imperium.json (remnant Imperium, outside the Union; former core worlds absorbed into it); canon/L2/factions/GUMAS_Factions.json (Velar Imperium: \"Mixed\")",
         "certainty": "UNSURE",
         "notes": [
-          "Record is UNCONFIRMED and introduced in a design passage."
+          "The Velari people also hold Union membership; this tag is about the Imperium faction, not the species.",
+          "Binding corrected 2026-12-20 from galactic_union (salvage error); record still UNCONFIRMED."
         ]
       },
       "archive_allegiance_reference": null
@@ -1593,7 +1594,7 @@
       "layer": "L2",
       "role": "Voice of the Republican Reformist Assembly",
       "faction_bindings": [
-        "galactic_union"
+        "velar_imperium"
       ],
       "organization_ids": [
         "org_republican_reformists"
@@ -1602,12 +1603,13 @@
       "status": "active",
       "canon_record": "canon/L2/entities/characters/char_thalen_rynn.json",
       "alignment": {
-        "union_alignment": "AMBIGUOUS",
+        "union_alignment": "NON_UNION",
         "flag": true,
-        "basis": "char_thalen_rynn.json binds galactic_union, but his org canon/L2/entities/organizations/org_republican_reformists.json binds velar_imperium",
-        "certainty": "UNSURE",
+        "basis": "canon/L2/entities/characters/char_thalen_rynn.json (faction_bindings: velar_imperium); canon/L2/entities/polities/polity_velar_imperium.json (remnant Imperium, outside the Union; former core worlds absorbed into it); canon/L2/factions/GUMAS_Factions.json (Velar Imperium: \"Mixed\")",
+        "certainty": "CITED",
         "notes": [
-          "Conflict inside canon: character and organization point to different factions."
+          "The Velari people also hold Union membership; this tag is about the Imperium faction, not the species.",
+          "Binding corrected 2026-12-20 from galactic_union (salvage error). The Union courted his Reformists as allies at the Debate at T'karas."
         ]
       },
       "archive_allegiance_reference": null
@@ -1746,7 +1748,9 @@
       "aliases": [],
       "layer": "L2",
       "role": "Chancellorship candidate; electoral rival to Zylox",
-      "faction_bindings": [],
+      "faction_bindings": [
+        "galactic_union"
+      ],
       "organization_ids": [],
       "canon_certainty": "CANON",
       "status": "active",
@@ -1754,10 +1758,10 @@
       "alignment": {
         "union_alignment": "UNION",
         "flag": false,
-        "basis": "char_varnak.json description: a candidate in the Galactic Union chancellorship race",
+        "basis": "canon/L2/entities/characters/char_varnak.json (faction_bindings: galactic_union)",
         "certainty": "CITED",
         "notes": [
-          "faction_bindings is empty in the record; the Union reading comes from the description."
+          "Binding filled 2026-12-20 from his own record's source (Union chancellorship race)."
         ]
       },
       "archive_allegiance_reference": null
@@ -1947,10 +1951,8 @@
     "AMBIGUOUS": [
       "Calder Vey",
       "Eriana Vos",
-      "Iskar Veyr",
       "Jaxx Tyren",
       "Board Sovereign Qellan Vyss",
-      "Thalen Rynn",
       "Pirate Queen Theryn Kael'Vakar",
       "Executive Commander Vailen Rix",
       "Vaxtan Rhel"
@@ -1959,6 +1961,7 @@
       "Luminary Aelindra Voss-Aurai",
       "Resonance Chief Drenn Korvath",
       "Eira",
+      "Iskar Veyr",
       "Jasrek Tyr",
       "Karn Vos",
       "Supreme War-Chaplain Malrik Voska",
@@ -1970,14 +1973,14 @@
       "Driftcaller Sivaen",
       "Syrr Velkonn",
       "Talyx Velkonn",
+      "Thalen Rynn",
       "Elder Inscriber Thessa Nai-Oruun",
       "Lord Marshal Virex Tal'Varen",
       "WRATH-09"
     ]
   },
   "canon_inconsistencies_found": [
-    "Mek'thor: binds ['ai_vanguard'], org org_ai_vanguard binds ['galactic_union']",
-    "Thalen Rynn: binds ['galactic_union'], org org_republican_reformists binds ['velar_imperium']"
+    "Mek'thor: binds ['ai_vanguard'], org org_ai_vanguard binds ['galactic_union']"
   ],
   "footer": "Built for consistency, clarity, and care."
 }

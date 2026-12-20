@@ -20,12 +20,12 @@
   "certainty": "UNCONFIRMED",
   "status": "active",
   "faction_bindings": [
-    "galactic_union"
+    "velar_imperium"
   ],
   "organization_ids": [],
   "role": "Commander (Defense Commander of Daeryth Enclave)",
   "tags": [
-    "galactic_union",
+    "velar_imperium",
     "v2_2_6b_salvage",
     "l2_char_supplement_2026_07_21",
     "generative_example"
@@ -47,5 +47,18 @@
     "reason": "Introduced in a generative design passage (\"we'll introduce a … commander\") — authorial intent that was never committed, not established fact.",
     "rule": "The standing rule promotes DISCOVERED detail that survives a conflict check. These are not discovered detail: they are generative scaffolding that never happened in the fiction. Same distinction applied to the Sira Velkonn backstory. They rise only if a source-of-truth artifact establishes them in-world."
   },
-  "updated_at": "2026-08-09"
+  "updated_at": "2026-12-20",
+  "faction_binding_correction": {
+    "from": [
+      "galactic_union"
+    ],
+    "to": [
+      "velar_imperium"
+    ],
+    "evidence": [
+      "canon/L2/entities/locations/loc_daeryth_enclave.json (faction_bindings: velar_imperium; Reformist Capital of the Velar Republican Movement)"
+    ],
+    "basis": "His only recorded role is Defense Commander of Daeryth Enclave, a velar_imperium location. Same salvage-pass binding error as char_thalen_rynn. Certainty stays UNCONFIRMED.",
+    "pass": "Faction-Binding Evidence Reconciliation — 2026-12-20"
+  }
 }
