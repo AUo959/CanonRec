@@ -4,7 +4,7 @@
 **Input:** `Dark-Star-observation-replay.zip` (v1.0, built 2026-12-02; owner's Drive). An observation-replay evaluation bundle: 26 authored stages, 4 L1 copies, 52 prompt/key pairs, CloudBank Narrative River outputs for five observers.
 **Target baseline:** CanonRec `main` at `5aefbe8`
 **Layer:** L2, with an L1 debrief bridge
-**Outcome:** No factual conflict with committed canon. The bundle adds **no new L2 canon** and declares itself promotion-ineligible, so nothing from it is promoted. Six wording drifts and one L1 role drift were corrected in the bundle (v1.1, outside this repo). The L1 debrief the bundle invents is staged at **STAGING** in [`staging/dark_star_l1_debrief__2026-12-19/`](../staging/dark_star_l1_debrief__2026-12-19/). **Nothing under `canon/` is modified.**
+**Outcome:** No factual conflict with committed canon. The bundle adds **no new L2 canon** and declares itself promotion-ineligible, so nothing from it is promoted. Six wording drifts and one L1 role drift were corrected in the bundle (v1.1, outside this repo). The L1 debrief the bundle invents was staged at STAGING on 2026-12-19 and promoted to **CANON** on the owner's decision of 2026-12-20, as [`canon/L1/station/events/ORION__L1_EVENT__DARK_STAR_DEBRIEF_REVIEW__v1.0__2026-12-20.md`](../canon/L1/station/events/ORION__L1_EVENT__DARK_STAR_DEBRIEF_REVIEW__v1.0__2026-12-20.md) (§8). No L2 record changes.
 
 ---
 
@@ -49,7 +49,7 @@ The bundle releases five L2 packets to an L1 observer (`observatory_debrief` plu
 | Item | Tag | Reason |
 |---|---|---|
 | Bundle content (L2) | not promoted | Restates existing CANON; self-declared promotion-ineligible |
-| L1 debrief review event | STAGING | Owner-authorized bridge; timing authored; no L1 source record |
+| L1 debrief review event | CANON (promoted from STAGING 2026-12-20) | Owner decision; no L1 contradiction; timing stays UNDETERMINED (§8) |
 
 ## 6. Authority
 
@@ -58,6 +58,15 @@ Owner message, 2026-12-19, answering three offered next steps (fix the replay; r
 ## 7. Action items
 
 1. Rerun the v1.1 native chains against the pinned CloudBank checkout (`cc65c919`) before relying on native results.
-2. Decide whether the L1 debrief event should be promoted, and when, once a station-time anchor exists.
+2. Fix the debrief's station time if a canon source ever anchors it; until then it stays UNDETERMINED.
+
+## 8. Promotion addendum (2026-12-20)
+
+Owner decision, 2026-12-20, answering whether the Dark Star L1 debrief should go into station canon or stay a replay-only assumption: "Add it to canon".
+
+- The event moved from `staging/dark_star_l1_debrief__2026-12-19/` to `canon/L1/station/events/`, which mirrors `canon/L2/events/`. The staging packet's README and manifest were removed with it.
+- Its frontmatter now reads `certainty: CANON`, `prev_certainty: STAGING`, with a `promotion_to_canon` block in the form the 2026-07-21 Major Promotion Pass used.
+- Conflict scan: no L1 record contradicts the event; Emily Roberts appears in her canon role; no L2 record or certainty changes, and Ark's and Eira's accounts stay testimony.
+- The station time stays UNDETERMINED. No canon source fixes it.
 
 *Built for consistency, clarity, and care.*

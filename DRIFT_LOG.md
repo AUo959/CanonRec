@@ -1024,3 +1024,10 @@
 - **Entities affected:** none on `main` changed. Referenced: event_dark_star_incident_4718_224, char_selene_ark, artifact_third_silence, ORION.ENTITY.0013 Emily Roberts.
 - **Description:** All 8 pinned sources hash-match at both commits, and no fact or count conflicts with canon. Six packets drifted in wording: intelligence attachments dropped from Ark's missing files; Crown Dark's designation attributed to the Union Intelligence agency where the manuscript says only "Intelligence"; Ark's diagonal sign merged with the artifact's horizontal sign; the fourth face's insignia omitted; Korr's "best opportunity" overstated as an "only chance"; one locator off by section. The bundle also used "Orion Observatory" (not a canon form) and labeled Emily Roberts "L1 steward".
 - **Resolution:** Deferred to canon. The bundle was corrected outside this repo (v1.1). The L1 debrief it invents is staged at STAGING in `staging/dark_star_l1_debrief__2026-12-19/` on the owner's authorization ("all three, proceed please", 2026-12-19). LOCKED at commit for this record; the staged event waits on a promotion decision.
+
+## Drift Entry — 2026-12-20 (Dark Star L1 debrief promoted to CANON)
+- **Source:** Owner decision 2026-12-20, answering whether the Dark Star L1 debrief should go into station canon or stay a replay-only assumption: "Add it to canon".
+- **Type:** promotion receipt (STAGING -> CANON), L2→L1 bridge
+- **Entities affected:** ORION.L1.EVENT.DARK_STAR_DEBRIEF_REVIEW (new to canon); referenced ORION.ENTITY.0013 Emily Roberts and event_dark_star_incident_4718_224 (unchanged)
+- **Description:** The debrief review staged on 2026-12-19 moves to `canon/L1/station/events/ORION__L1_EVENT__DARK_STAR_DEBRIEF_REVIEW__v1.0__2026-12-20.md` with `prev_certainty: STAGING` and a `promotion_to_canon` block. Conflict scan: no L1 contradiction; no L2 record or certainty changes; the station time stays UNDETERMINED because no canon source fixes it.
+- **Resolution:** LOCKED at commit. The 2026-12-19 entry above is left as written (append-only).

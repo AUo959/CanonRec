@@ -3,13 +3,21 @@ event_id: "ORION.L1.EVENT.DARK_STAR_DEBRIEF_REVIEW"
 entity_type: "timeline_event"
 layer: "L1"
 bridge_from: "L2"
-certainty: "STAGING"
+certainty: "CANON"
+prev_certainty: "STAGING"
+promotion_to_canon:
+  from: "STAGING"
+  at: "2026-12-20"
+  rule: "owner decision: the Dark Star L1 debrief goes into station canon"
+  authority: "Owner message 2026-12-20, answering whether the debrief should go into station canon or stay a replay-only assumption: \"Add it to canon\""
+  conflict_scan: "no L1 record contradicts it; Emily Roberts appears in her canon role (ORION.ENTITY.0013); no L2 record or certainty changes"
+  lineage: "staged 2026-12-19 as staging/dark_star_l1_debrief__2026-12-19/L1_DARK_STAR_DEBRIEF_REVIEW__v0.1__2026-12-19.md"
 timestamp: "UNDETERMINED"
 timestamp_note: "The source replay's L1 release times are authored assumptions. No station-time anchor exists yet."
 participants:
   - "ORION.ENTITY.0013 Emily Roberts (LLM-Simulation Bridge Developer, Simulation & Cognitive Systems)"
   - "The Observatory (command/simulation chamber, Orion Station)"
-authority: "Owner authorization 2026-12-19: \"all three, proceed please\" (third item: stage the L1 debrief)"
+authority: "Owner authorization 2026-12-19 to stage the bridge (\"all three, proceed please\"); owner decision 2026-12-20 to make it canon (\"Add it to canon\")"
 doc_sources:
   - "Dark-Star-observation-replay v1.0 (2026-12-02) and v1.1 (2026-12-19), observer 'observatory', packets p026-p030"
   - "canon/L2/events/event_dark_star_incident_4718_224.json (operational_summary, status_detail)"
@@ -19,7 +27,7 @@ doc_sources:
 recorded_at: "2026-12-19"
 ---
 
-# Dark Star debrief review at Orion Station (STAGING)
+# Dark Star debrief review at Orion Station
 
 ## Description
 
@@ -42,9 +50,9 @@ The station records the L2 debrief as reviewed material. Every L2 claim keeps th
 
 ## Canon impact
 
-None while STAGING. If promoted, this becomes the first L1 record of the station reviewing a GUMAS event debrief. It would change no L2 record, and it would not upgrade any L2 testimony.
+This is the first L1 record of the station reviewing a GUMAS event debrief. It changes no L2 record, and it upgrades no L2 testimony: Ark's and Eira's accounts stay testimony, and every other L2 claim keeps its own certainty.
 
 ## Open questions
 
-- Station time of the review (currently UNDETERMINED).
+- Station time of the review. It stays UNDETERMINED: no canon source fixes it, and the source replay's release times are authored assumptions.
 - Whether other station personnel or Aurora's L1 seat (`technical_nodes.aurora_core`) take part. The source replay names only one L1 recipient.
