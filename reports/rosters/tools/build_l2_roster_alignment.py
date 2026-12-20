@@ -36,17 +36,15 @@ for f, pol in [('elari_ascendancy','polity_elari_ascendancy'),('vorran_clans','p
     FAC[f] = ('NON_UNION', True, P(pol) + ' (separate polity bound to its own faction)', 'UNSURE', 'Canon records no Union relationship for this polity, member or otherwise.')
 
 OVR = {
- 'char_thalen_rynn': ('AMBIGUOUS', True, 'char_thalen_rynn.json binds galactic_union, but his org canon/L2/entities/organizations/org_republican_reformists.json binds velar_imperium', 'UNSURE',
-                      'Conflict inside canon: character and organization point to different factions.'),
- 'char_iskar_veyr': ('AMBIGUOUS', True, 'char_iskar_veyr.json binds galactic_union, but Daeryth Enclave is recorded as the Reformist capital of the Velar Republican Movement (DRIFT_LOG 2026-07-21 place salvage)', 'UNSURE',
-                     'Record is UNCONFIRMED and introduced in a design passage.'),
- 'char_varnak': ('UNION', False, 'char_varnak.json description: a candidate in the Galactic Union chancellorship race', 'CITED',
-                 'faction_bindings is empty in the record; the Union reading comes from the description.'),
- 'char_calder_vey': ('AMBIGUOUS', True, 'char_calder_vey.json: faction_bindings empty; primary suspect in the covert Kallis Foundry reactivation, at large', 'UNSURE', 'Canon assigns no faction.'),
+ 'char_calder_vey': ('AMBIGUOUS', True, 'char_calder_vey.json undetermined; canon/L2/events/event_dark_star_incident_4718_224.json ("Calder Vey and his sponsors remain unresolved")', 'CITED',
+                     'Faction left open by canon on purpose: an in-world mystery the Kharis campaign resolves.'),
  'char_theryn_kaelvakar': ('AMBIGUOUS', True, P('polity_outer_colonies') + ' (conditional posture toward the Union); char record binds outer_colonies', 'CITED',
                            'Title "Confederation Leader" and alias "Pirate Queen" invite confusion with the Separatist Confederation; canon binds Outer Colonies only.'),
 }
 NOTES = {
+ 'char_thalen_rynn': 'Binding corrected 2026-12-20 from galactic_union (salvage error). The Union courted his Reformists as allies at the Debate at T\'karas.',
+ 'char_iskar_veyr': 'Binding corrected 2026-12-20 from galactic_union (salvage error); record still UNCONFIRMED.',
+ 'char_varnak': 'Binding filled 2026-12-20 from his own record\'s source (Union chancellorship race).',
  'char_haden_korr': 'Record is UNCONFIRMED. Archive allegiance: "Union Loyalist, but skeptical of Zylox\'s leadership" (internal dissent, not a split allegiance).',
  'char_selia_trask': 'Former Union senator, now Separatist political leader (archive allegiance).',
  'char_syrr_velkonn': 'Noted as a potential reformist (org_house_velkonn).',
@@ -79,9 +77,9 @@ for p in sorted(glob.glob(os.path.join(E, 'characters/*.json'))):
 from collections import Counter
 cnt = Counter(c['alignment']['union_alignment'] for c in chars)
 doc = {"meta": {"title": "GUMAS L2 character roster with alignment tags (draft)", "file": os.path.basename(out),
-   "version": "0.1", "date": "2026-12-20", "status": "STAGING", "authority": "derived report; does not change any canonical record",
+   "version": "0.2", "date": "2026-12-20", "status": "STAGING", "authority": "derived report; does not change any canonical record",
    "primary_canon": f"github.com/AUo959/CanonRec @ {commit}", "source_set": "canon/L2/entities/characters/*.json (all 74 records)",
-   "companion": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.1__2026-12-19.json (L1/L3 and AU)",
+   "companion": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.3__2026-12-20.json (L1/L3 and AU)",
    "alignment_scheme": "Same as the ORION L1 draft: UNION, NON_UNION, AMBIGUOUS, DUAL; flag = true for NON_UNION, AMBIGUOUS, DUAL. certainty CITED = tag rests on a cited canon line; UNSURE = canon is silent, unconfirmed or disagrees with itself.",
    "counts": dict(cnt, total=len(chars), flagged=sum(c['alignment']['flag'] for c in chars),
                   unsure=sum(c['alignment']['certainty']=='UNSURE' for c in chars))},

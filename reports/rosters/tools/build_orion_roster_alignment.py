@@ -44,9 +44,9 @@ for p in sorted(glob.glob(os.path.join(repo, 'canon/L1/characters/*.md'))):
     eid = d['entity_id']
     open_q = []
     if eid == "ORION.ENTITY.0001":
-        open_q.append("reports_to 'Fleet Command' is not defined anywhere in CanonRec; who sits above the station is unknown.")
+        open_q.append("reports_to 'Fleet Command': named in the staff registry, crew manifest and CloudBank hierarchy.yaml but not defined as an entity. L1 retrieval is Aurora's prerogative (RULING-ACE-SCOPE-L1); routed there, not an owner question.")
     if eid in ("ORION.ENTITY.0036","ORION.ENTITY.0034"):
-        open_q.append("Lacewing 'Cultural Liaison Flight': canon does not say who the liaison is with.")
+        open_q.append("Lacewing 'Cultural Liaison Flight': counterpart not named in canon; routed to Aurora's L1 retrieval (RULING-ACE-SCOPE-L1).")
     crew.append({
       "entity_id": eid, "name": d.get('name'), "display_name": d.get('display_name'),
       "entity_class": "HUMAN_L1", "layer": d.get('layer'), "role": d.get('role'),
@@ -105,7 +105,7 @@ for n, nm, role in frames:
 doc = {
   "meta": {
     "title": "ORION character roster with alignment tags (draft)",
-    "file": os.path.basename(out), "version": "0.2", "date": "2026-12-20",
+    "file": os.path.basename(out), "version": "0.3", "date": "2026-12-20",
     "status": "STAGING", "authority": "derived report; does not change any canonical record",
     "primary_canon": f"github.com/AUo959/CanonRec @ {COMMIT}",
     "other_sources": [

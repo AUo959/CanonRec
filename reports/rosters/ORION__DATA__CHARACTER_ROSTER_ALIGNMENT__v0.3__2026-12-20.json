@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "ORION character roster with alignment tags (draft)",
-    "file": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.2__2026-12-20.json",
-    "version": "0.2",
+    "file": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.3__2026-12-20.json",
+    "version": "0.3",
     "date": "2026-12-20",
     "status": "STAGING",
     "authority": "derived report; does not change any canonical record",
-    "primary_canon": "github.com/AUo959/CanonRec @ 26592e7",
+    "primary_canon": "github.com/AUo959/CanonRec @ a0d05d0",
     "other_sources": [
       "Drive sheet 'ORION Character Bio Profiles for L1, L2, and L3' (sources dated 2026-02-07)",
       "Drive doc 'Aurora and GUMAS - Complete Reconstruction' (2026-04)"
@@ -60,7 +60,7 @@
         "certainty": "reference/staging"
       },
       "open_questions": [
-        "reports_to 'Fleet Command' is not defined anywhere in CanonRec; who sits above the station is unknown."
+        "reports_to 'Fleet Command': named in the staff registry, crew manifest and CloudBank hierarchy.yaml but not defined as an entity. L1 retrieval is Aurora's prerogative (RULING-ACE-SCOPE-L1); routed there, not an owner question."
       ]
     },
     {
@@ -836,7 +836,7 @@
       },
       "moral_alignment_reference": null,
       "open_questions": [
-        "Lacewing 'Cultural Liaison Flight': canon does not say who the liaison is with."
+        "Lacewing 'Cultural Liaison Flight': counterpart not named in canon; routed to Aurora's L1 retrieval (RULING-ACE-SCOPE-L1)."
       ]
     },
     {
@@ -882,7 +882,7 @@
       },
       "moral_alignment_reference": null,
       "open_questions": [
-        "Lacewing 'Cultural Liaison Flight': canon does not say who the liaison is with."
+        "Lacewing 'Cultural Liaison Flight': counterpart not named in canon; routed to Aurora's L1 retrieval (RULING-ACE-SCOPE-L1)."
       ]
     },
     {
