@@ -1,0 +1,219 @@
+{
+  "answer": {
+    "fields": [
+      {
+        "canon_target_ref": "CanonRec:canon/L2/entities/ship_classes/cls_palisade.json",
+        "constraint_refs": [
+          "ace.policy.l2.existing-record-field-completion.v1"
+        ],
+        "field_path": "entity.fields.class_hull_type",
+        "origin": "specialist_tool_output",
+        "producer_refs": [
+          "ace.capability.canonrec.complete.field"
+        ],
+        "run_receipt_refs": [
+          "validation/entity_validation.json"
+        ],
+        "source_refs": [
+          "canon/L2/world_bible/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md#5.1 (Complete Fleet Registry: Palisade-Class, Division 'Heavy Carrier (Military)')"
+        ],
+        "value": "heavy_carrier"
+      }
+    ],
+    "no_prior_record": false,
+    "summary": "ACE prepared a validator-clean field revision for canon/L2/entities/ship_classes/cls_palisade.json pending authorized publication.",
+    "supersedes_determination_refs": []
+  },
+  "answer_contract": {
+    "compiler_version": "ace-answer-contract-field-completion-0.1.0",
+    "coverage": [
+      {
+        "field_refs": [
+          "entity.fields.class_hull_type"
+        ],
+        "producer_refs": [
+          "ace.capability.canonrec.complete.field"
+        ],
+        "reason": "The revised record passed the Canon Reconciler.",
+        "requirement_id": "ace.semantic.field.sourced_revision",
+        "status": "satisfied"
+      }
+    ],
+    "overall_status": "complete"
+  },
+  "baselines": [
+    {
+      "authority_role": "control_plane",
+      "commit_sha": "1abe31a0f0f41d51d2930a0d1c4cc64bac3e76a8",
+      "repository": "root"
+    },
+    {
+      "authority_role": "canon",
+      "commit_sha": "5aefbe8bde6cc8bfba0b39ef1d3bae5719031d41",
+      "repository": "CanonRec"
+    },
+    {
+      "authority_role": "runtime",
+      "commit_sha": "33b781029be0aa300065d9befb6940d83b4606b5",
+      "repository": "aurora-cloudbank-symbolic-main"
+    }
+  ],
+  "blockers": [
+    {
+      "blocker_id": "ace.blocker.field.materialization.a6a983314eb9",
+      "capability_ref": "ace.capability.canonrec.materialize.field_revision",
+      "kind": "materialization_authority_missing",
+      "reason": "The field revision is complete but has not crossed the CanonRec persistence gate.",
+      "recovery_action": "Publish through an authorized ACE field-revision transaction."
+    }
+  ],
+  "conflicts": [],
+  "created_at": "2026-12-20T00:15:39.045649Z",
+  "determination_id": "ace.determination.field.e07d31c812f5abfdf6bd",
+  "engine": {
+    "contract_ref": "catalog/contracts/aurora_ace_contract_v0_1.json",
+    "engine_id": "aurora_ace",
+    "engine_version": "0.1.0",
+    "execution_mode": "commit_ready"
+  },
+  "integrity": {
+    "answer_sha256": "41d632c163a5da386cb081287f3b52ae93853b2cf76df95f5fc107f13cb9f6ad",
+    "artifact_sha256s": [
+      "682ff944ed033ec83c3d9864f2b978c39576c7d1c9cf4417d830ae2014e07fc7",
+      "90a88473e06563c73102371f2c2dda607d4e04f77759f59961552c5541efcc2f",
+      "b4e8182b60b555d93626bdc790a071e2f5ad0d947d1aa3cc0ec2a2a017b6008c"
+    ],
+    "capability_manifest_sha256s": [
+      "6f6ba0dad8304aef5277431250b87ad0559132d9f21d55a488019ee6b638c93b",
+      "fcd0ab0eef7972dc520fa8c56a18141aac919a5440073adc3856fcdd78e7e9e1"
+    ],
+    "prior_determination_digest": null,
+    "query_sha256": "99d1d3050fadf2c8658569bf3b29aabd89e2b4ca9172b6e77b804413e6ea9ec6",
+    "semantic_answer_sha256": "41d632c163a5da386cb081287f3b52ae93853b2cf76df95f5fc107f13cb9f6ad",
+    "semantic_digest_policy_ref": "ace.policy.semantic-digest.exclude-volatile-v1"
+  },
+  "materialization": {
+    "commit_ready_packet_ref": "candidate_record.json",
+    "commit_sha": null,
+    "gate_policy_ref": "ace.policy.materialization.field-revision-owner-or-delegated.v1",
+    "status": "commit_ready",
+    "target_paths": [
+      "canon/L2/entities/ship_classes/cls_palisade.json"
+    ],
+    "target_repository": "CanonRec"
+  },
+  "plan": {
+    "plan_id": "ace.plan.field.352f93df0be331a4",
+    "rejected_capability_refs": [],
+    "selection_basis": [
+      "specialist_first",
+      "sourced_values",
+      "canon_reconciler_validation",
+      "compare_and_swap_revision"
+    ],
+    "steps": [
+      {
+        "artifact_output_sha256": "f75b194d5ca4185dc88107e3d25f9f6c223e3f91249267012fd7d16fe2f2c340",
+        "capability_id": "ace.capability.canonrec.complete.field",
+        "consumes": [
+          "query_envelope.json"
+        ],
+        "depends_on": [],
+        "duration_ms": null,
+        "manifest_sha256": "6f6ba0dad8304aef5277431250b87ad0559132d9f21d55a488019ee6b638c93b",
+        "output_sha256": "f75b194d5ca4185dc88107e3d25f9f6c223e3f91249267012fd7d16fe2f2c340",
+        "produces": [
+          "candidate_record.json"
+        ],
+        "repository_sha": "1abe31a0f0f41d51d2930a0d1c4cc64bac3e76a8",
+        "run_receipt_ref": "validation/entity_validation.json",
+        "seed": null,
+        "semantic_output_sha256": "f75b194d5ca4185dc88107e3d25f9f6c223e3f91249267012fd7d16fe2f2c340",
+        "side_effects_observed": [],
+        "status": "succeeded",
+        "step_id": "ace.step.field.661701738635",
+        "tool_native_statuses": {},
+        "tool_run_id": "ace-run-field-f75b194d5ca4",
+        "volatile_output_fields": []
+      },
+      {
+        "artifact_output_sha256": null,
+        "capability_id": "ace.capability.canonrec.materialize.field_revision",
+        "consumes": [
+          "candidate_record.json"
+        ],
+        "depends_on": [
+          "ace.step.field.661701738635"
+        ],
+        "duration_ms": null,
+        "manifest_sha256": "fcd0ab0eef7972dc520fa8c56a18141aac919a5440073adc3856fcdd78e7e9e1",
+        "output_sha256": null,
+        "produces": [
+          "canon/L2/entities/ship_classes/cls_palisade.json"
+        ],
+        "repository_sha": "5aefbe8bde6cc8bfba0b39ef1d3bae5719031d41",
+        "run_receipt_ref": null,
+        "seed": null,
+        "semantic_output_sha256": null,
+        "side_effects_observed": [],
+        "status": "blocked",
+        "step_id": "ace.step.field.3791c0d3960f",
+        "tool_native_statuses": {},
+        "tool_run_id": null,
+        "volatile_output_fields": []
+      }
+    ]
+  },
+  "projections": [
+    {
+      "collapsed_row_count": 0,
+      "membership_receipt_ref": "validation/entity_validation.json",
+      "projected_member_count": 1,
+      "projection_id": "ace.projection.field.f75b194d5ca4185d",
+      "projection_sha256": "f75b194d5ca4185dc88107e3d25f9f6c223e3f91249267012fd7d16fe2f2c340",
+      "projection_type": "tool_input",
+      "source_commit_sha": "5aefbe8bde6cc8bfba0b39ef1d3bae5719031d41",
+      "source_member_count": 1,
+      "source_repository": "CanonRec",
+      "source_semantic_sha256": "240bb644e53977d6a1c34ade503cf4c940d128730d3dad7f0afd035b1e262676",
+      "transform_id": "ace.field_completion.existing_record",
+      "transform_version": "0.1.0",
+      "unresolved_relation_count": 0
+    }
+  ],
+  "query_id": "ace.query.field.a0091ee564e7b38e6ee8",
+  "record_type": "ace_determination_receipt",
+  "replay": {
+    "deterministic": true,
+    "non_replayable_reasons": [],
+    "replay_command": "python3 tools/aurora_ace_field.py resolve --query query_envelope.json --output-name <new-output-name>",
+    "replayable": true,
+    "required_artifact_refs": [
+      "query_envelope.json",
+      "candidate_record.json",
+      "validation/entity_validation.json"
+    ]
+  },
+  "schema_version": "0.1.1",
+  "simulation_mode": "not_applicable",
+  "status": "EXECUTION_BLOCKED",
+  "subject_refs": [
+    "cls_palisade"
+  ],
+  "transactions": [],
+  "validation": {
+    "gates": [
+      {
+        "finding_codes": [],
+        "gate_id": "field_completion_canon_reconciler",
+        "receipt_refs": [
+          "validation/entity_validation.json"
+        ],
+        "status": "pass",
+        "summary": "Revised record accepted by the Aurora Canon Reconciler L2 entity validator.",
+        "validator_ref": "skills/aurora-canon-reconciler/scripts/validate_entity.py"
+      }
+    ],
+    "overall_status": "pass"
+  }
+}
