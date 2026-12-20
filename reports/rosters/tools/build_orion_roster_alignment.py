@@ -64,8 +64,6 @@ for p in sorted(glob.glob(os.path.join(repo, 'canon/L1/characters/*.md'))):
       "open_questions": open_q,
     })
 
-relay_note = ("Residency conflict inside canon: canon/AURORA.md (CANON, 2026-12-11) says relay agents live at L1; "
-              "ORION__ENTITY_REGISTRY__v1.0.md lists this ID at L2; the staff registry v2.4.1 has L1 bridge nodes that 'connect to' L2 meta-agents.")
 system = [
  {"entity_id":"ORION.ENTITY.0048","name":"Aurora","display_name":"Aurora (AU)","entity_class":"SYSTEM_INTELLIGENCE",
   "layer":"ALL","l1_seat":"technical_nodes.aurora_core","role":"Simulation Director","division":None,
@@ -75,16 +73,22 @@ system = [
     "certainty":"CITED","note":"Dual by layer, not by faction. AU acts inside L2 but is not a Union member; canon asserts no faction for AU."},
   "moral_alignment_reference":None,"open_questions":[]},
 ]
-relays = [("0042","ARCHY","Architectural Coordination Relay"),("0043","HALO","Drift Anchor & Synchronization Relay"),
-          ("0044","LIORA","Communications & Interface Relay"),("0045","OPPY","Operational Flight & Data Relay"),
-          ("0046","RIVERTHREAD_808","Logistics & Memory Relay"),("0047","STARLING_AU","Continuity & Reflection Dispatcher")]
-for n, nm, role in relays:
+RELAYREC = "canon/L1/station/RELAY_AGENTS.md"
+relays = [("0042","ARCHY","Architectural Coordination Relay","RELAY_AGENT"),
+          ("0043","HALO","Continuity Graft (continuity system-entity, not a relay agent)","CONTINUITY_SYSTEM_ENTITY"),
+          ("0044","LIORA","Communications & Interface Relay","RELAY_AGENT"),
+          ("0045","OPPY","Operational Flight & Data Relay","RELAY_AGENT"),
+          ("0046","RIVERTHREAD_808","Logistics & Memory Relay","RELAY_AGENT"),
+          ("0047","STARLING_AU","Continuity & Reflection Dispatcher","RELAY_AGENT")]
+for n, nm, role, cls in relays:
     eid = "ORION.ENTITY."+n
-    system.append({"entity_id":eid,"name":nm,"display_name":nm,"entity_class":"RELAY_AGENT",
-      "layer":"UNSETTLED (L1 per AURORA.md; L2 per registry v1.0)","role":role,"division":None,
-      "canon_certainty":"primary (registry v1.0 row)","canon_record":REG,"on_sheet":eid in sheet,
-      "alignment":{"union_alignment":"AMBIGUOUS","flag":True,"basis":f"{AURORA} vs {REG}","certainty":"UNSURE","note":relay_note},
-      "moral_alignment_reference":None,"open_questions":["Which layer does this relay live in? Needs an owner ruling or a citation to CloudBank PR 1236."]})
+    system.append({"entity_id":eid,"name":nm,"display_name":nm,"entity_class":cls,
+      "layer":"L1","role":role,"division":None,
+      "canon_certainty":"CANON","canon_record":RELAYREC,"on_sheet":eid in sheet,
+      "alignment":{"union_alignment":"EXTERNAL_OBSERVER","flag":False,
+        "basis":f"{RELAYREC} (L1); {AURORA} ('Relay agents and HALO live at L1')","certainty":"CITED",
+        "note":"L1 station layer, outside the L2 Union frame. The L2 rows in ORION__ENTITY_REGISTRY__v1.0.md are superseded."},
+      "moral_alignment_reference":None,"open_questions":[]})
 frames = [("0049","Axiomera","Ethics Arbitration Framework"),("0050","Caelion","Anchor Propagation Framework"),
           ("0051","Glyphon","Drift Alignment Framework"),("0052","Harmion","Symbolic Compression Framework"),
           ("0053","Sentari","Resonance Stabilization Framework"),("0054","Velatrix","Anti-Obfuscation Framework")]
@@ -101,7 +105,7 @@ for n, nm, role in frames:
 doc = {
   "meta": {
     "title": "ORION character roster with alignment tags (draft)",
-    "file": os.path.basename(out), "version": "0.1", "date": "2026-12-19",
+    "file": os.path.basename(out), "version": "0.2", "date": "2026-12-20",
     "status": "STAGING", "authority": "derived report; does not change any canonical record",
     "primary_canon": f"github.com/AUo959/CanonRec @ {COMMIT}",
     "other_sources": [

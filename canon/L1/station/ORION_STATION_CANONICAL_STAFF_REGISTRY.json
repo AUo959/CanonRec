@@ -211,7 +211,7 @@
         "description": "L1 architectural bridge/planning agent",
         "type": "BRIDGE_AGENT",
         "status": "OPERATIONAL",
-        "connects_to": "Archy (L2 Meta-Agent)",
+        "connects_to": "Archy (L1 Relay Agent)",
         "layer": "L1"
       },
 
@@ -220,7 +220,7 @@
         "description": "L1 research and comms coordination bridge agent",
         "type": "BRIDGE_AGENT",
         "status": "OPERATIONAL",
-        "connects_to": "Liora (L2 Meta-Agent)",
+        "connects_to": "Liora (L1 Relay Agent)",
         "layer": "L1"
       },
 
@@ -229,7 +229,7 @@
         "description": "L1 data management and processing node",
         "type": "BRIDGE_AGENT",
         "status": "OPERATIONAL",
-        "connects_to": "Oppy (L2 Meta-Agent)",
+        "connects_to": "Oppy (L1 Relay Agent)",
         "layer": "L1"
       },
 
