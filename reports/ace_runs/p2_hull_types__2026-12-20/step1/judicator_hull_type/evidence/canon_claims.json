@@ -1,0 +1,20 @@
+{
+  "canonical_claim_count": 1,
+  "claims": [
+    {
+      "canonical": true,
+      "certainty": "CANON",
+      "certainty_path": "certainty",
+      "claim_path": "class_hull_type",
+      "claim_ref": "CanonRec:canon/L2/entities/ship_classes/cls_judicator.json#class_hull_type",
+      "equivalence": "primary",
+      "source_ref": "canon/L2/entities/ship_classes/cls_judicator.json",
+      "source_sha256": "37c4677da15cd1fe0376e42c57f814c15e250070ffdb425886acb549c431d34c",
+      "value": "supercarrier",
+      "value_sha256": "68070f447878977fcb9f0a6ec0db15927aa62bcb219d7687a59dfe4fea98da5a"
+    }
+  ],
+  "field_path": "ship.class_hull_type",
+  "skipped_sources": [],
+  "subject_ref": "cls_judicator"
+}

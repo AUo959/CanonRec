@@ -1,0 +1,119 @@
+[
+  {
+    "id": "reliant_hull_type",
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "answer": "ACE found no authoritative committed claim for the requested field in the scoped evidence set.",
+    "raw": null,
+    "determination_id": "ace.determination.canon.80f481ad6c40411afe26",
+    "value": [
+      null
+    ],
+    "blockers": [
+      {
+        "blocker_id": "ace.blocker.canon.no-authoritative-claim.351dd96e5164",
+        "capability_ref": "ace.capability.canonrec.retrieve.claims",
+        "kind": "semantic_coverage_incomplete",
+        "reason": "The explicitly scoped evidence set contains no claim with an accepted canonical certainty.",
+        "recovery_action": "The field is open on existing CanonRec record(s) canon/L2/entities/ship_classes/cls_reliant.json: complete it from cited sources through ace.capability.canonrec.complete.field (tools/aurora_ace_field.py); do not invent a retrieved answer."
+      }
+    ],
+    "conflicts": [],
+    "status_receipt": "EXECUTION_BLOCKED",
+    "materialization": "blocked"
+  },
+  {
+    "id": "sentinel_hull_type",
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "answer": "ACE found no authoritative committed claim for the requested field in the scoped evidence set.",
+    "raw": null,
+    "determination_id": "ace.determination.canon.075979a451d37dffb88f",
+    "value": [
+      null
+    ],
+    "blockers": [
+      {
+        "blocker_id": "ace.blocker.canon.no-authoritative-claim.ba3868d8c013",
+        "capability_ref": "ace.capability.canonrec.retrieve.claims",
+        "kind": "semantic_coverage_incomplete",
+        "reason": "The explicitly scoped evidence set contains no claim with an accepted canonical certainty.",
+        "recovery_action": "The field is open on existing CanonRec record(s) canon/L2/entities/ship_classes/cls_sentinel.json: complete it from cited sources through ace.capability.canonrec.complete.field (tools/aurora_ace_field.py); do not invent a retrieved answer."
+      }
+    ],
+    "conflicts": [],
+    "status_receipt": "EXECUTION_BLOCKED",
+    "materialization": "blocked"
+  },
+  {
+    "id": "palisade_hull_type",
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "answer": "ACE found no authoritative committed claim for the requested field in the scoped evidence set.",
+    "raw": null,
+    "determination_id": "ace.determination.canon.308e8a6c99a48aa118ca",
+    "value": [
+      null
+    ],
+    "blockers": [
+      {
+        "blocker_id": "ace.blocker.canon.no-authoritative-claim.a7a325e87654",
+        "capability_ref": "ace.capability.canonrec.retrieve.claims",
+        "kind": "semantic_coverage_incomplete",
+        "reason": "The explicitly scoped evidence set contains no claim with an accepted canonical certainty.",
+        "recovery_action": "The field is open on existing CanonRec record(s) canon/L2/entities/ship_classes/cls_palisade.json: complete it from cited sources through ace.capability.canonrec.complete.field (tools/aurora_ace_field.py); do not invent a retrieved answer."
+      }
+    ],
+    "conflicts": [],
+    "status_receipt": "EXECUTION_BLOCKED",
+    "materialization": "blocked"
+  },
+  {
+    "id": "judicator_hull_type",
+    "ok": true,
+    "status": "RETRIEVED_CANON",
+    "error": null,
+    "code": null,
+    "answer": "ACE retrieved one unambiguous committed canonical value for ship.class_hull_type from 1 supporting claim(s); no repository mutation occurred.",
+    "raw": null,
+    "determination_id": "ace.determination.canon.1672459abe96db0fb6f8",
+    "value": [
+      "supercarrier"
+    ],
+    "blockers": [],
+    "conflicts": [],
+    "status_receipt": "RETRIEVED_CANON",
+    "materialization": "not_required"
+  },
+  {
+    "id": "supercarrier_vs_heavy_carrier",
+    "ok": true,
+    "status": "EXECUTION_BLOCKED",
+    "error": null,
+    "code": null,
+    "answer": "ACE found no authoritative committed claim for the requested field in the scoped evidence set.",
+    "raw": null,
+    "determination_id": "ace.determination.canon.35c4542e30db97070009",
+    "value": [
+      null
+    ],
+    "blockers": [
+      {
+        "blocker_id": "ace.blocker.canon.no-authoritative-claim.bebbb7feb6a6",
+        "capability_ref": "ace.capability.canonrec.retrieve.claims",
+        "kind": "semantic_coverage_incomplete",
+        "reason": "The explicitly scoped evidence set contains no claim with an accepted canonical certainty.",
+        "recovery_action": "The field is open on existing CanonRec record(s) canon/L2/entities/ship_classes/cls_judicator.json: complete it from cited sources through ace.capability.canonrec.complete.field (tools/aurora_ace_field.py); do not invent a retrieved answer."
+      }
+    ],
+    "conflicts": [],
+    "status_receipt": "EXECUTION_BLOCKED",
+    "materialization": "blocked"
+  }
+]

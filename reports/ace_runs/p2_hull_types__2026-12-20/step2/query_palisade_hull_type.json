@@ -1,0 +1,138 @@
+{
+  "answer_contract": {
+    "compiler_version": "ace-answer-contract-field-completion-0.1.0",
+    "coverage_policy": "all_mandatory_semantics_satisfied",
+    "interpretation_basis": [
+      "subject:existing_l2_entity",
+      "sourced_field_values",
+      "native_canonrec_record"
+    ],
+    "requirements": [
+      {
+        "acceptable_origins": [
+          "specialist_tool_output"
+        ],
+        "accepts_connective_rendering": false,
+        "accepts_state_derived": false,
+        "description": "Fill or revise fields on one committed record from cited sources without overriding canon silently.",
+        "minimum_evidence": [
+          "source_refs",
+          "prior_value",
+          "canon_reconciler_validation"
+        ],
+        "required": true,
+        "requirement_id": "ace.semantic.field.sourced_revision",
+        "semantic_type": "canonrec_existing_record_field_revision"
+      }
+    ]
+  },
+  "baselines": [
+    {
+      "authority_role": "control_plane",
+      "commit_sha": "1abe31a0f0f41d51d2930a0d1c4cc64bac3e76a8",
+      "path": ".",
+      "repository": "root"
+    },
+    {
+      "authority_role": "canon",
+      "commit_sha": "5aefbe8bde6cc8bfba0b39ef1d3bae5719031d41",
+      "path": "GUMAS_SIM_2.5/CanonRec",
+      "repository": "CanonRec"
+    },
+    {
+      "authority_role": "runtime",
+      "commit_sha": "33b781029be0aa300065d9befb6940d83b4606b5",
+      "path": "GUMAS_SIM_2.5/Aurora_Sim_Architecture/aurora-cloudbank-symbolic-main",
+      "repository": "aurora-cloudbank-symbolic-main"
+    }
+  ],
+  "created_at": "2026-12-20T00:15:31.204728Z",
+  "execution_policy": {
+    "allowed_side_effects": [
+      "write_transaction_workspace"
+    ],
+    "budgets": {
+      "max_new_entities": 0,
+      "max_output_bytes": 524288,
+      "max_tool_calls": 4,
+      "max_wall_seconds": 20
+    },
+    "delegation_policy_ref": "ace.policy.l2.existing-record-field-completion.v1",
+    "mode": "commit_ready"
+  },
+  "generation_policy": {
+    "analytical_simulation_allowed": false,
+    "canonical_completion_allowed": true,
+    "connective_synthesis_policy": "none_values_are_sourced",
+    "constitutive_simulation_allowed": false,
+    "deterministic_required": true,
+    "prefer_existing_specialists": true,
+    "reserved_decision_policy_ref": "ace.policy.reserved-decisions.v1",
+    "stable_seed": null
+  },
+  "query_id": "ace.query.field.a0091ee564e7b38e6ee8",
+  "query_kind": "revise",
+  "question": "What is the hull type of the Palisade-Class (cls_palisade)? Complete class_hull_type from cited canon.",
+  "record_type": "ace_query_envelope",
+  "requested_outputs": [
+    {
+      "description": "Completed or revised value for class_hull_type on existing record cls_palisade.",
+      "field_path": "entity.fields.class_hull_type",
+      "preferred_capability_refs": [
+        "ace.capability.canonrec.complete.field"
+      ],
+      "required": true
+    }
+  ],
+  "requester": {
+    "kind": "user",
+    "requester_id": "ORION.ROLE.PILOT",
+    "session_ref": null
+  },
+  "response_policy": {
+    "include_execution_plan": true,
+    "include_field_provenance": true,
+    "include_human_answer": true,
+    "include_replay_command": true
+  },
+  "schema_version": "0.1.1",
+  "scope": {
+    "layers": [
+      "L2"
+    ],
+    "repositories": [
+      "root",
+      "CanonRec"
+    ],
+    "target_paths": [
+      "canon/L2/entities/ship_classes/cls_palisade.json"
+    ],
+    "target_repository": "CanonRec",
+    "temporal_basis": "explicit_commit_set"
+  },
+  "subject": {
+    "context": {
+      "basis": "The World Bible's Complete Fleet Registry (section 5.1) gives the Palisade-Class type as 'Heavy Carrier (Military)', and the class record's division is heavy_carrier. The hull type is therefore stated by committed canon. No canon record gives another hull type. Its size relative to the Judicator-Class supercarrier is not stated in committed canon and is not inferred.",
+      "field_certainties": {
+        "class_hull_type": "CANON"
+      },
+      "remove_fields": [],
+      "resolve_undetermined": [],
+      "ruling_ref": null,
+      "source_refs": [
+        "canon/L2/world_bible/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md#5.1 (Complete Fleet Registry: Palisade-Class, Division 'Heavy Carrier (Military)')"
+      ],
+      "target_baseline_sha256": "240bb644e53977d6a1c34ade503cf4c940d128730d3dad7f0afd035b1e262676",
+      "target_ref": "canon/L2/entities/ship_classes/cls_palisade.json",
+      "updates": {
+        "class_hull_type": "heavy_carrier"
+      }
+    },
+    "contextual_refs": [
+      "canon/L2/world_bible/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md#5.1 (Complete Fleet Registry: Palisade-Class, Division 'Heavy Carrier (Military)')"
+    ],
+    "entity_type": "ship_class",
+    "existence_status": "known",
+    "subject_ref": "cls_palisade"
+  }
+}

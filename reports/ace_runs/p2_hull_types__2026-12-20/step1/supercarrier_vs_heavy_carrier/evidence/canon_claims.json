@@ -1,0 +1,16 @@
+{
+  "canonical_claim_count": 0,
+  "claims": [],
+  "field_path": "ship.length_m",
+  "skipped_sources": [
+    {
+      "reason": "missing claim_path specifications.length_m",
+      "source_ref": "canon/L2/entities/ship_classes/cls_judicator.json"
+    },
+    {
+      "reason": "missing claim_path specifications.length_m",
+      "source_ref": "canon/L2/entities/ship_classes/cls_palisade.json"
+    }
+  ],
+  "subject_ref": "cls_judicator"
+}
