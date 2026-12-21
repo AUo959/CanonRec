@@ -80,8 +80,10 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "species_nythran",
     "claims_examined": 8,
+    "outcome": "enriched",
     "routing_note": "The Union founding-participation claim was filed on org_galactic_union in this pass; the AI-assisted education and labour politics on polity_nythran_ascendancy.",
     "pass": "Prose-Claim Ledger Reconciliation — Nythran pair + Union founding, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   }
 }

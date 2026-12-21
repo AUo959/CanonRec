@@ -74,9 +74,11 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "loc_blackreach_station",
     "claims_examined": 6,
+    "outcome": "enriched",
     "excluded": "A \"used for high-deniability intelligence operations\" line sits above the Blackreach bullet in a list and may describe the preceding entry; not attributed here.",
     "pass": "Prose-Claim Ledger Reconciliation — loc_blackreach_station, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   },
   "resolved_referents": [
     {

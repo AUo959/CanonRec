@@ -75,9 +75,11 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "species_zyphari",
     "claims_examined": 11,
+    "outcome": "enriched",
     "routing_note": "Claims split across the identity model: the Zyphari Wire and the corridor-thalassocracy characterisation describe the Compact as a state and were filed on polity_zyphari_compact in the same pass. The insectoid/communal characterisation was already reconciled into notes.",
     "excluded": "\"Zyphari power is now structurally unavoidable\" is a design-conversation assessment, not an in-world assertion.",
     "pass": "Prose-Claim Ledger Reconciliation — Zyphari species/polity split, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   }
 }

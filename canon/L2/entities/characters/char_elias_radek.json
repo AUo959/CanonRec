@@ -72,8 +72,10 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "char_elias_radek",
     "claims_examined": 6,
+    "outcome": "enriched",
     "excluded": "Two production-metadata claims — \"here is the JSON character profile\" and \"profile has been successfully stored\".",
     "pass": "Prose-Claim Ledger Reconciliation — char_elias_radek, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   }
 }

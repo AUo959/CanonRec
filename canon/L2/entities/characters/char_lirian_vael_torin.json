@@ -49,9 +49,11 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "char_lirian_vael_torin",
     "claims_examined": 5,
+    "outcome": "enriched",
     "note": "The \"lirian vos\" match was initially suspected of confusing this character with another, given a documented earlier mis-match of Lirian Vael-Torin against Vael Saros. It is not — \"Lirian Vos\" and \"Vos\" are recorded aliases of this record, and all five claims are his.",
     "excluded": "Four claims are simulation-integration metadata — the character being made an AI-driven agent, fully integrated into the simulation, a profile stored, a tweak applied — describing how the character was instantiated rather than facts about him. The alignment content within the last of these is retained.",
     "pass": "Prose-Claim Ledger Reconciliation — char_lirian_vael_torin, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   }
 }

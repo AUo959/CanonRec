@@ -60,9 +60,11 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "org_office_of_strategic_diplomacy",
     "claims_examined": 6,
+    "outcome": "enriched",
     "note": "One claim is design commentary approving how the Union's organs map, but it names GSB as an organ beside the OSD and Marshals — a third attestation bearing on gsb-uib-directorship, filed on org_union_intelligence_bureau.",
     "pass": "Prose-Claim Ledger Reconciliation — org_office_of_strategic_diplomacy, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   },
   "updated_at": "2026-08-27"
 }

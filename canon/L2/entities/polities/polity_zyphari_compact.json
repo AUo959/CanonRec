@@ -110,10 +110,12 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "polity_zyphari_compact",
     "claims_examined": 18,
+    "outcome": "enriched",
     "distinct_after_dedup": 10,
     "excluded": "3 claims are about other subjects and merely mention the Compact (a character distrusting Compact leaders, another character's rivalry list, and commentary on \"Compact-style actors\"). None asserts a fact about the Compact.",
     "pass": "Prose-Claim Ledger Reconciliation — polity_zyphari_compact, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   },
   "structural_characterisation": {
     "form": "A corridor-controlled thalassocracy translated to space.",
