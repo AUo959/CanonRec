@@ -29,8 +29,9 @@ import argparse
 import json
 import re
 import sys
+from collections.abc import Iterator
 from pathlib import Path
-from typing import Any, Iterator
+from typing import Any
 
 CANON_L2 = Path(__file__).resolve().parents[2] / "canon" / "L2"
 
