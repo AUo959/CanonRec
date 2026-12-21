@@ -23,6 +23,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Optional
 
+from superseded_names import entity_violations, load_rulings
+
 # ---------------------------------------------------------------------------
 # Schema definitions
 # ---------------------------------------------------------------------------
@@ -402,6 +404,27 @@ def apply_context_identity_scan(data: dict, report: "ValidationReport", context:
             )
 
 
+_RENAME_RULINGS: list[dict[str, str]] | None = None
+
+
+def apply_superseded_name_check(data: dict, report: "ValidationReport") -> None:
+    """Block identity fields that assert a name canon has ruled superseded."""
+    global _RENAME_RULINGS
+    if _RENAME_RULINGS is None:
+        _RENAME_RULINGS = load_rulings()
+    for violation in entity_violations(data, _RENAME_RULINGS):
+        report.add(
+            "BLOCK",
+            "SUPERSEDED_NAME_ASSERTED",
+            (
+                f"'{violation['superseded']}' was superseded by '{violation['canonical']}' "
+                f"({violation['authority']}). Use the canonical name, or record the old one "
+                "as historical (a tenure marked former, or a RESOLVED conflict block)."
+            ),
+            violation["field"],
+        )
+
+
 # ---------------------------------------------------------------------------
 # Validation engine
 # ---------------------------------------------------------------------------
@@ -710,6 +733,10 @@ def validate_entity(
     # ===================================================================
     # END v1.1 IMPROVEMENTS
     # ===================================================================
+
+    # Rename rulings: a superseded name asserted as this record's identity
+    # blocks promotion unless the record documents it as historical.
+    apply_superseded_name_check(data, report)
 
     # Context-aware canonical identity scan (non-blocking).
     if context:
