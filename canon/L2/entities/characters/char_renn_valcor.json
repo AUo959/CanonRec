@@ -92,8 +92,10 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "char_renn_valcor",
     "claims_examined": 7,
+    "outcome": "enriched",
     "excluded": "Three claims are production metadata about building the character profile — \"here is the JSON character profile\", \"profile has been successfully stored\", and a note that the master list was reconstructed and exported. One further claim records that Valcor was earlier referenced as \"High Chancellor Valcor\" and later given a full name, which canon already carries as an alias.",
     "pass": "Prose-Claim Ledger Reconciliation — char_renn_valcor, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   }
 }

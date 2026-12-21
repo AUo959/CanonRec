@@ -96,8 +96,10 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "event_operation_obsidian_dawn",
     "claims_examined": 5,
+    "outcome": "enriched",
     "note": "Three of five claims are design-side reasoning rather than in-world content, filed under reconstruction_hypotheses. One is a meta description of a canonization pass and is excluded.",
     "pass": "Prose-Claim Ledger Reconciliation — event_operation_obsidian_dawn, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   }
 }

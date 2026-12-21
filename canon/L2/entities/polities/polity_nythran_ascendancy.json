@@ -95,8 +95,10 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "polity_nythran_ascendancy",
     "claims_examined": 6,
+    "outcome": "enriched",
     "routing_note": "The founding-membership claim was filed on org_galactic_union, whose origin it describes.",
     "pass": "Prose-Claim Ledger Reconciliation — Nythran pair + Union founding, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   }
 }

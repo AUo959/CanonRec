@@ -98,9 +98,11 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "char_roake",
     "claims_examined": 12,
+    "outcome": "enriched",
     "distinct_after_dedup": 12,
     "provenance_note": "All claims are scene text from the Ranger sim capture. One is metatextual and states the frame directly: the Ranger mission was an L2 discovery space populated only by actors generated inside the sim (Cross, Vorn, Roake, Kade, the antagonists). Recorded because it establishes these as sim-observed facts about an existing crew member, consistent with the record's existing sim_capture_v1 tag, not as world-bible assertions from an external source.",
     "pass": "Prose-Claim Ledger Reconciliation — char_roake, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   }
 }

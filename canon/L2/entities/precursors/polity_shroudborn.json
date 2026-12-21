@@ -61,8 +61,10 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "polity_shroudborn",
     "claims_examined": 6,
+    "outcome": "enriched",
     "note": "One claim is the source-side instruction that produced this record's own certainty tag: \"the history packet reads like 'truth' rather than 'staging hypotheses' — consider marking uncertain items (e.g. Shroudborn) with (UNCONFIRMED) or (LEGEND/CONTESTED)\". Canon adopted it; certainty_basis already documents the retag.",
     "pass": "Prose-Claim Ledger Reconciliation — polity_shroudborn, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   }
 }

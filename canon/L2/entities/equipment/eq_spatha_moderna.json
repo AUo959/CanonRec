@@ -37,10 +37,12 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "eq_spatha_moderna",
     "claims_examined": 3,
+    "outcome": "enriched",
     "note": "The \"spade\" match was initially suspected as a truncation of \"spatha\". It is not — it is recorded in-world slang and an existing alias, alongside \"Marshal blade\".",
     "excluded": "One design-rationale heading, \"Why Spatha Moderna Is Plausible (System-Level, Not Story-Level)\" — reasoning about the design rather than a fact within the world.",
     "pass": "Prose-Claim Ledger Reconciliation — eq_spatha_moderna, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   },
   "updated_at": "2026-08-27"
 }

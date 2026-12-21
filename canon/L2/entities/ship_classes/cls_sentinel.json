@@ -59,9 +59,11 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "cls_sentinel",
     "claims_examined": 4,
+    "outcome": "enriched",
     "excluded": "Two production prompts asking which topic to develop next.",
     "pass": "Prose-Claim Ledger Reconciliation — cls_sentinel, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   },
   "ace_field_revisions": [
     {
