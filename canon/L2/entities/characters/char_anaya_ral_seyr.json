@@ -62,8 +62,10 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "char_anaya_ral_seyr",
     "claims_examined": 4,
+    "outcome": "enriched",
     "excluded": "Three production-metadata claims — storing her JSON profile, and a note diagnosing a break in the export process that dropped most characters.",
     "pass": "Prose-Claim Ledger Reconciliation — char_anaya_ral_seyr, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   }
 }

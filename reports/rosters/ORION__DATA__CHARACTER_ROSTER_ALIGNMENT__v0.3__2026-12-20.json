@@ -1,0 +1,1313 @@
+{
+  "meta": {
+    "title": "ORION character roster with alignment tags (draft)",
+    "file": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.3__2026-12-20.json",
+    "version": "0.3",
+    "date": "2026-12-20",
+    "status": "STAGING",
+    "authority": "derived report; does not change any canonical record",
+    "primary_canon": "github.com/AUo959/CanonRec @ a0d05d0",
+    "other_sources": [
+      "Drive sheet 'ORION Character Bio Profiles for L1, L2, and L3' (sources dated 2026-02-07)",
+      "Drive doc 'Aurora and GUMAS - Complete Reconstruction' (2026-04)"
+    ],
+    "alignment_scheme": {
+      "union_alignment": {
+        "UNION": "Member or agent of the Galactic Union (L2)",
+        "NON_UNION": "In-simulation, outside or against the Union (L2)",
+        "AMBIGUOUS": "Allegiance or layer residency is unsettled in canon",
+        "DUAL": "Holds standing in more than one frame (here: more than one layer)",
+        "EXTERNAL_OBSERVER": "Outside the L2 Galactic Union frame entirely (L1 station or L3 law)"
+      },
+      "flag": "true for NON_UNION, AMBIGUOUS or DUAL (the highlight list)",
+      "certainty": {
+        "CITED": "tag rests on a cited canon line",
+        "CITED_LAYER": "canon cites the layer; the tag follows from it",
+        "UNSURE": "canon disagrees with itself or is silent"
+      },
+      "moral_alignment_reference": "D&D-style alignment found in each record's Constellation Addenda; reference/staging, not canon"
+    },
+    "counts": {
+      "crew_l1": 42,
+      "system_entities": 13,
+      "flagged": 1,
+      "on_sheet": 10
+    }
+  },
+  "crew_l1": [
+    {
+      "entity_id": "ORION.ENTITY.0001",
+      "name": "Commander Alex Thorne",
+      "display_name": "Alex Thorne",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Station Commander",
+      "division": "Command & Ethics",
+      "clearance": "L5_EXECUTIVE",
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0001__alex-thorne.md",
+      "on_sheet": true,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0001__alex-thorne.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Lawful Good",
+        "source": "canon/L1/characters/ORION.ENTITY.0001__alex-thorne.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": [
+        "reports_to 'Fleet Command': named in the staff registry, crew manifest and CloudBank hierarchy.yaml but not defined as an entity. L1 retrieval is Aurora's prerogative (RULING-ACE-SCOPE-L1); routed there, not an owner question."
+      ]
+    },
+    {
+      "entity_id": "ORION.ENTITY.0002",
+      "name": "Dr. Amina Velin",
+      "display_name": "Amina Velin",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Symbolic Systems Research Lead",
+      "division": "Simulation & Cognitive Systems",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0002__amina-velin.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0002__amina-velin.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0003",
+      "name": "Dr. Amira Sato",
+      "display_name": "Amira Sato",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Chief Ethics Officer",
+      "division": "Command & Ethics",
+      "clearance": "L5_ETHICS",
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0003__amira-sato.md",
+      "on_sheet": true,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0003__amira-sato.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Lawful Good",
+        "source": "canon/L1/characters/ORION.ENTITY.0003__amira-sato.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0004",
+      "name": "Cadet Mira Chen",
+      "display_name": "Mira Chen",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Cadet / Trainee (Operations Track)",
+      "division": "Training",
+      "clearance": null,
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0004__mira-chen.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0004__mira-chen.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0005",
+      "name": "Carmen Rivas",
+      "display_name": "Carmen Rivas",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Simulation Binding Specialist",
+      "division": "Simulation & Cognitive Systems",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0005__carmen-rivas.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0005__carmen-rivas.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0006",
+      "name": "Chief Engineer Raj Patel",
+      "display_name": "Raj Patel",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Chief Engineer (Systems/DevOps)",
+      "division": "Operations & Engineering",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0006__raj-patel.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0006__raj-patel.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Neutral Good",
+        "source": "canon/L1/characters/ORION.ENTITY.0006__raj-patel.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0007",
+      "name": "Chief Thomson",
+      "display_name": "Chief Thomson",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Commanding Officer, Repair Tender Beta (Mobile Maintenance Tender)",
+      "division": "Operations & Engineering",
+      "clearance": null,
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0007__chief-thomson.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0007__chief-thomson.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0008",
+      "name": "Lt. Commander Maya Shepard",
+      "display_name": "Maya Shepard",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Executive Officer (XO)",
+      "division": "Command & Ethics",
+      "clearance": "L4_COMMAND",
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0008__maya-shepard.md",
+      "on_sheet": true,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0008__maya-shepard.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Lawful Neutral",
+        "source": "canon/L1/characters/ORION.ENTITY.0008__maya-shepard.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0009",
+      "name": "Dante Kyros",
+      "display_name": "Dante Kyros",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "UX Architect",
+      "division": "Interface & Aesthetics",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0009__dante-kyros.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0009__dante-kyros.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0010",
+      "name": "Prof. Elena Sorensen",
+      "display_name": "Elena Sorensen",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Cognitive Ethicist (Narrative Ethics)",
+      "division": "Command & Ethics",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0010__elena-sorensen.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0010__elena-sorensen.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Neutral Good",
+        "source": "canon/L1/characters/ORION.ENTITY.0010__elena-sorensen.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0011",
+      "name": "Dr. Elena Vasquez",
+      "display_name": "Elena Vasquez",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Flight Controller",
+      "division": "Operations",
+      "clearance": "L3_OPERATIONS",
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0011__elena-vasquez.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0011__elena-vasquez.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Neutral",
+        "source": "canon/L1/characters/ORION.ENTITY.0011__elena-vasquez.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0012",
+      "name": "Dr. Elira Noor",
+      "display_name": "Elira Noor",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Lead Reflexivity Specialist (AI Ethics Architect)",
+      "division": "Command & Ethics",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0012__elira-noor.md",
+      "on_sheet": true,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0012__elira-noor.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Neutral Good",
+        "source": "canon/L1/characters/ORION.ENTITY.0012__elira-noor.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0013",
+      "name": "Emily Roberts",
+      "display_name": "Emily Roberts",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "LLM-Simulation Bridge Developer",
+      "division": "Simulation & Cognitive Systems",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0013__emily-roberts.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0013__emily-roberts.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0014",
+      "name": "Haneul Park",
+      "display_name": "Haneul Park",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Immersive Experience Theorist",
+      "division": "Interface & Aesthetics",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0014__haneul-park.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0014__haneul-park.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0015",
+      "name": "Lt. Hassan",
+      "display_name": "Lt. Hassan",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Commanding Officer, Logistics Alpha (Cargo Transport)",
+      "division": "Operations",
+      "clearance": null,
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0015__lt-hassan.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0015__lt-hassan.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0016",
+      "name": "Helena Vu",
+      "display_name": "Helena Vu",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Cultural & HR Director",
+      "division": "Command & Ethics",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0016__helena-vu.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0016__helena-vu.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Neutral Good",
+        "source": "canon/L1/characters/ORION.ENTITY.0016__helena-vu.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0017",
+      "name": "Ira Menon",
+      "display_name": "Ira Menon",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Compiler Engineer",
+      "division": "Systems & Infrastructure",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0017__ira-menon.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0017__ira-menon.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0018",
+      "name": "Jessica Martinez",
+      "display_name": "Jessica Martinez",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Backend Architect",
+      "division": "Systems & Infrastructure",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0018__jessica-martinez.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0018__jessica-martinez.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0019",
+      "name": "Jiro Tanaka",
+      "display_name": "Jiro Tanaka",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Chief Engineering Officer",
+      "division": "Operations & Engineering",
+      "clearance": "L4_TECHNICAL",
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0019__jiro-tanaka.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0019__jiro-tanaka.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "(Implied Lawful)",
+        "source": "canon/L1/characters/ORION.ENTITY.0019__jiro-tanaka.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0020",
+      "name": "Julian Markov",
+      "display_name": "Julian Markov",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Chief Security Officer",
+      "division": "Operations & Security",
+      "clearance": "L4_SECURITY",
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0020__julian-markov.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0020__julian-markov.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Lawful (Security)",
+        "source": "canon/L1/characters/ORION.ENTITY.0020__julian-markov.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0021",
+      "name": "Juno Suresh",
+      "display_name": "Juno Suresh",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Symbolic Systems Artist",
+      "division": "Interface & Aesthetics",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0021__juno-suresh.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0021__juno-suresh.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0022",
+      "name": "Kai Drev",
+      "display_name": "Kai Drev",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Interface Ecologist",
+      "division": "Interface & Aesthetics",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0022__kai-drev.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0022__kai-drev.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0023",
+      "name": "Keira Halden",
+      "display_name": "Keira Halden",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Lead Visual Concept Designer",
+      "division": "Interface & Aesthetics",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0023__keira-halden.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0023__keira-halden.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0024",
+      "name": "Dr. Kieran Zhao",
+      "display_name": "Kieran Zhao",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Computational Optimization Lead",
+      "division": "Systems & Infrastructure",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0024__kieran-zhao.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0024__kieran-zhao.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0025",
+      "name": "Leena Porter",
+      "display_name": "Leena Porter",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Bridge Operations Officer",
+      "division": "Operations",
+      "clearance": "L3_OPERATIONS",
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0025__leena-porter.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0025__leena-porter.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Lawful Neutral (Operations)",
+        "source": "canon/L1/characters/ORION.ENTITY.0025__leena-porter.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0026",
+      "name": "Marcus Chen",
+      "display_name": "Marcus Chen",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Performance Optimization Engineer",
+      "division": "Systems & Infrastructure",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0026__marcus-chen.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0026__marcus-chen.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0027",
+      "name": "Dr. Maren Koss",
+      "display_name": "Maren Koss",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Cognitive Drift Mapper",
+      "division": "Simulation & Cognitive Systems",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0027__maren-koss.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0027__maren-koss.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0028",
+      "name": "Lt. Nakamura",
+      "display_name": "Lt. Nakamura",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Commanding Officer, Guardian Sentinel (Security Corvette)",
+      "division": "Operations & Security",
+      "clearance": null,
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0028__lt-nakamura.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0028__lt-nakamura.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0029",
+      "name": "Naomi Vell",
+      "display_name": "Naomi Vell",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Narrative Framework Engineer",
+      "division": "Interface & Aesthetics",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0029__naomi-vell.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0029__naomi-vell.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0030",
+      "name": "Olivia Nguyen",
+      "display_name": "Olivia Nguyen",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "QA & Continuity Auditor",
+      "division": "Operations & QA",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0030__olivia-nguyen.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0030__olivia-nguyen.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Lawful Neutral",
+        "source": "canon/L1/characters/ORION.ENTITY.0030__olivia-nguyen.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0031",
+      "name": "Rei Vatra",
+      "display_name": "Rei Vatra",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Atmospheric Painter & Color Theorist",
+      "division": "Interface & Aesthetics",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0031__rei-vatra.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0031__rei-vatra.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0032",
+      "name": "Dr. Ren Feldman",
+      "display_name": "Ren Feldman",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Chief Medical Officer",
+      "division": "Medical",
+      "clearance": "L3_MEDICAL",
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0032__ren-feldman.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0032__ren-feldman.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Neutral",
+        "source": "canon/L1/characters/ORION.ENTITY.0032__ren-feldman.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0033",
+      "name": "Ren Okada",
+      "display_name": "Ren Okada",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Systems Portability Specialist",
+      "division": "Systems & Infrastructure",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0033__ren-okada.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0033__ren-okada.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0034",
+      "name": "Ren Takahashi",
+      "display_name": "Ren Takahashi",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Psycho-Acoustic Systems Engineer, ORS-05 *Lacewing* (Sensor & Human-Factors Acoustics)",
+      "division": "Systems & Infrastructure",
+      "clearance": null,
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0034__ren-takahashi.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0034__ren-takahashi.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": [
+        "Lacewing 'Cultural Liaison Flight': counterpart not named in canon; routed to Aurora's L1 retrieval (RULING-ACE-SCOPE-L1)."
+      ]
+    },
+    {
+      "entity_id": "ORION.ENTITY.0035",
+      "name": "Ryan Patel",
+      "display_name": "Ryan Patel",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Systems Integration Engineer",
+      "division": "Systems & Infrastructure",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0035__ryan-patel.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0035__ryan-patel.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0036",
+      "name": "Samantha Gray",
+      "display_name": "Samantha Gray",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Senior Pilot, ORS-05 *Lacewing* (Training / Cultural Liaison Flight)",
+      "division": "Operations",
+      "clearance": null,
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0036__samantha-gray.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0036__samantha-gray.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": [
+        "Lacewing 'Cultural Liaison Flight': counterpart not named in canon; routed to Aurora's L1 retrieval (RULING-ACE-SCOPE-L1)."
+      ]
+    },
+    {
+      "entity_id": "ORION.ENTITY.0037",
+      "name": "Samantha Lee",
+      "display_name": "Samantha Lee",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Logging & Observability Engineer",
+      "division": "Operations & QA",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0037__samantha-lee.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0037__samantha-lee.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0038",
+      "name": "Tariq El-Sayegh",
+      "display_name": "Tariq El-Sayegh",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Speculative Systems Theorist (Stress Testing)",
+      "division": "Operations & QA",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0038__tariq-el-sayegh.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0038__tariq-el-sayegh.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Chaotic Good",
+        "source": "canon/L1/characters/ORION.ENTITY.0038__tariq-el-sayegh.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0039",
+      "name": "Tobias Qin",
+      "display_name": "Tobias Qin",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Code/Narrative Systems Engineer",
+      "division": "Simulation & Cognitive Systems",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0039__tobias-qin.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0039__tobias-qin.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "Neutral Good",
+        "source": "canon/L1/characters/ORION.ENTITY.0039__tobias-qin.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0040",
+      "name": "Varya Lin",
+      "display_name": "Varya Lin",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Chief Science Officer",
+      "division": "Science & Simulation Oversight",
+      "clearance": "L4_RESEARCH",
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0040__varya-lin.md",
+      "on_sheet": true,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0040__varya-lin.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": {
+        "value": "(Implicitly neutral/ research-focused)",
+        "source": "canon/L1/characters/ORION.ENTITY.0040__varya-lin.md > Constellation Addenda",
+        "certainty": "reference/staging"
+      },
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0041",
+      "name": "Vincent Kale",
+      "display_name": "Vincent Kale",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Layer Isolation Theorist",
+      "division": "Systems & Infrastructure",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0041__vincent-kale.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0041__vincent-kale.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0055",
+      "name": "Dr. Amelia Rivers",
+      "display_name": "Amelia Rivers",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "AI Systems Specialist",
+      "division": "AI & Cognitive Systems",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0055__amelia-rivers.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0055__amelia-rivers.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    }
+  ],
+  "system_entities": [
+    {
+      "entity_id": "ORION.ENTITY.0048",
+      "name": "Aurora",
+      "display_name": "Aurora (AU)",
+      "entity_class": "SYSTEM_INTELLIGENCE",
+      "layer": "ALL",
+      "l1_seat": "technical_nodes.aurora_core",
+      "role": "Simulation Director",
+      "division": null,
+      "canon_certainty": "CANON",
+      "canon_record": "canon/AURORA.md",
+      "on_sheet": true,
+      "alignment": {
+        "union_alignment": "DUAL",
+        "flag": true,
+        "basis": "canon/AURORA.md: L1 station awareness and operating system; L2 manager of the simulations; L3 enforcer of ethics and continuity",
+        "certainty": "CITED",
+        "note": "Dual by layer, not by faction. AU acts inside L2 but is not a Union member; canon asserts no faction for AU."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0042",
+      "name": "ARCHY",
+      "display_name": "ARCHY",
+      "entity_class": "RELAY_AGENT",
+      "layer": "L1",
+      "role": "Architectural Coordination Relay",
+      "division": null,
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/station/RELAY_AGENTS.md",
+      "on_sheet": true,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/RELAY_AGENTS.md (L1); canon/AURORA.md ('Relay agents and HALO live at L1')",
+        "certainty": "CITED",
+        "note": "L1 station layer, outside the L2 Union frame. The L2 rows in ORION__ENTITY_REGISTRY__v1.0.md are superseded."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0043",
+      "name": "HALO",
+      "display_name": "HALO",
+      "entity_class": "CONTINUITY_SYSTEM_ENTITY",
+      "layer": "L1",
+      "role": "Continuity Graft (continuity system-entity, not a relay agent)",
+      "division": null,
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/station/RELAY_AGENTS.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/RELAY_AGENTS.md (L1); canon/AURORA.md ('Relay agents and HALO live at L1')",
+        "certainty": "CITED",
+        "note": "L1 station layer, outside the L2 Union frame. The L2 rows in ORION__ENTITY_REGISTRY__v1.0.md are superseded."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0044",
+      "name": "LIORA",
+      "display_name": "LIORA",
+      "entity_class": "RELAY_AGENT",
+      "layer": "L1",
+      "role": "Communications & Interface Relay",
+      "division": null,
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/station/RELAY_AGENTS.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/RELAY_AGENTS.md (L1); canon/AURORA.md ('Relay agents and HALO live at L1')",
+        "certainty": "CITED",
+        "note": "L1 station layer, outside the L2 Union frame. The L2 rows in ORION__ENTITY_REGISTRY__v1.0.md are superseded."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0045",
+      "name": "OPPY",
+      "display_name": "OPPY",
+      "entity_class": "RELAY_AGENT",
+      "layer": "L1",
+      "role": "Operational Flight & Data Relay",
+      "division": null,
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/station/RELAY_AGENTS.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/RELAY_AGENTS.md (L1); canon/AURORA.md ('Relay agents and HALO live at L1')",
+        "certainty": "CITED",
+        "note": "L1 station layer, outside the L2 Union frame. The L2 rows in ORION__ENTITY_REGISTRY__v1.0.md are superseded."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0046",
+      "name": "RIVERTHREAD_808",
+      "display_name": "RIVERTHREAD_808",
+      "entity_class": "RELAY_AGENT",
+      "layer": "L1",
+      "role": "Logistics & Memory Relay",
+      "division": null,
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/station/RELAY_AGENTS.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/RELAY_AGENTS.md (L1); canon/AURORA.md ('Relay agents and HALO live at L1')",
+        "certainty": "CITED",
+        "note": "L1 station layer, outside the L2 Union frame. The L2 rows in ORION__ENTITY_REGISTRY__v1.0.md are superseded."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0047",
+      "name": "STARLING_AU",
+      "display_name": "STARLING_AU",
+      "entity_class": "RELAY_AGENT",
+      "layer": "L1",
+      "role": "Continuity & Reflection Dispatcher",
+      "division": null,
+      "canon_certainty": "CANON",
+      "canon_record": "canon/L1/station/RELAY_AGENTS.md",
+      "on_sheet": true,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/RELAY_AGENTS.md (L1); canon/AURORA.md ('Relay agents and HALO live at L1')",
+        "certainty": "CITED",
+        "note": "L1 station layer, outside the L2 Union frame. The L2 rows in ORION__ENTITY_REGISTRY__v1.0.md are superseded."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0049",
+      "name": "Axiomera",
+      "display_name": "Axiomera",
+      "entity_class": "THREADCORE_FRAMEWORK",
+      "layer": "L3",
+      "role": "Ethics Arbitration Framework",
+      "division": null,
+      "canon_certainty": "primary (registry v1.0 row)",
+      "canon_record": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
+      "on_sheet": true,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md (layer L3); canon/AURORA.md ('THREADCORE frameworks live at L3')",
+        "certainty": "CITED",
+        "note": "L3 law layer, outside the L2 Union frame."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0050",
+      "name": "Caelion",
+      "display_name": "Caelion",
+      "entity_class": "THREADCORE_FRAMEWORK",
+      "layer": "L3",
+      "role": "Anchor Propagation Framework",
+      "division": null,
+      "canon_certainty": "primary (registry v1.0 row)",
+      "canon_record": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md (layer L3); canon/AURORA.md ('THREADCORE frameworks live at L3')",
+        "certainty": "CITED",
+        "note": "L3 law layer, outside the L2 Union frame."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0051",
+      "name": "Glyphon",
+      "display_name": "Glyphon",
+      "entity_class": "THREADCORE_FRAMEWORK",
+      "layer": "L3",
+      "role": "Drift Alignment Framework",
+      "division": null,
+      "canon_certainty": "primary (registry v1.0 row)",
+      "canon_record": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md (layer L3); canon/AURORA.md ('THREADCORE frameworks live at L3')",
+        "certainty": "CITED",
+        "note": "L3 law layer, outside the L2 Union frame."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0052",
+      "name": "Harmion",
+      "display_name": "Harmion",
+      "entity_class": "THREADCORE_FRAMEWORK",
+      "layer": "L3",
+      "role": "Symbolic Compression Framework",
+      "division": null,
+      "canon_certainty": "primary (registry v1.0 row)",
+      "canon_record": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md (layer L3); canon/AURORA.md ('THREADCORE frameworks live at L3')",
+        "certainty": "CITED",
+        "note": "L3 law layer, outside the L2 Union frame."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0053",
+      "name": "Sentari",
+      "display_name": "Sentari",
+      "entity_class": "THREADCORE_FRAMEWORK",
+      "layer": "L3",
+      "role": "Resonance Stabilization Framework",
+      "division": null,
+      "canon_certainty": "primary (registry v1.0 row)",
+      "canon_record": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md (layer L3); canon/AURORA.md ('THREADCORE frameworks live at L3')",
+        "certainty": "CITED",
+        "note": "L3 law layer, outside the L2 Union frame."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0054",
+      "name": "Velatrix",
+      "display_name": "Velatrix",
+      "entity_class": "THREADCORE_FRAMEWORK",
+      "layer": "L3",
+      "role": "Anti-Obfuscation Framework",
+      "division": null,
+      "canon_certainty": "primary (registry v1.0 row)",
+      "canon_record": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md",
+      "on_sheet": true,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/station/operational_library_v2_2/ORION__ENTITY_REGISTRY__v1.0.md (layer L3); canon/AURORA.md ('THREADCORE frameworks live at L3')",
+        "certainty": "CITED",
+        "note": "L3 law layer, outside the L2 Union frame."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    }
+  ],
+  "flagged": [
+    "ORION.ENTITY.0048 Aurora (AU)"
+  ],
+  "footer": "Built for consistency, clarity, and care."
+}

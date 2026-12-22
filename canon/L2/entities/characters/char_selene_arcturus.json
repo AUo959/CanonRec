@@ -67,8 +67,10 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "char_selene_arcturus",
     "claims_examined": 5,
+    "outcome": "enriched",
     "excluded": "Two production-metadata claims about storing her JSON profile, and one truncated passage about Nexus viability that does not resolve to her.",
     "pass": "Prose-Claim Ledger Reconciliation — char_selene_arcturus, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   }
 }

@@ -1,0 +1,64 @@
+{
+  "ace_field_revisions": [
+    {
+      "basis": "The World Bible's Complete Fleet Registry (section 5.1) gives the Palisade-Class type as 'Heavy Carrier (Military)', and the class record's division is heavy_carrier. The hull type is therefore stated by committed canon. No canon record gives another hull type. Its size relative to the Judicator-Class supercarrier is not stated in committed canon and is not inferred.",
+      "changes": [
+        {
+          "field": "class_hull_type",
+          "prior_value": null,
+          "value": "heavy_carrier"
+        }
+      ],
+      "policy_ref": "ace.policy.l2.existing-record-field-completion.v1",
+      "query_id": "ace.query.field.a0091ee564e7b38e6ee8",
+      "resolved_undetermined": [],
+      "ruling_ref": null,
+      "source_refs": [
+        "canon/L2/world_bible/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md#5.1 (Complete Fleet Registry: Palisade-Class, Division 'Heavy Carrier (Military)')"
+      ]
+    }
+  ],
+  "aliases": [],
+  "canonical_position_status": null,
+  "certainty": "CANON",
+  "class_hull_type": "heavy_carrier",
+  "class_hull_type_certainty": "CANON",
+  "class_id": "CLASS-PALISADE-01",
+  "conflict_flags": [],
+  "division": "heavy_carrier",
+  "doc_sources": [
+    "canon/L2/fleet/L2_GUMAS_SHIP_REGISTRY__v1.0.md",
+    "canon/L2/fleet/ (registry landed 2026-07-21)",
+    "reports (root): judicator_prime_context_report__2026-07-21.md",
+    "canon/L2/world_bible/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md#5.1 (Complete Fleet Registry: Palisade-Class, Division 'Heavy Carrier (Military)')"
+  ],
+  "entity_id": "cls_palisade",
+  "entity_kind": "ship_class",
+  "faction_bindings": [
+    "galactic_union"
+  ],
+  "key_features": [
+    "Enormous hangar capacity",
+    "Autonomous repair drones",
+    "Defensive turret emplacements"
+  ],
+  "location_type": null,
+  "locked_at": "2026-07-21T00:00:00Z",
+  "name": "Palisade-Class",
+  "notes": "Ship-class record created from the L2 GUMAS Ship Registry v1.0 (landed in CanonRec by this pass, RULING-SHIP-REGISTRY). typical_complement is the CLASS baseline and is APPROX; individual vessels may differ — where a vessel states its own crew figure, the vessel figure governs (RULING-JUDICATOR-CREW-COUNT, owner 2026-07-21).",
+  "org_type": null,
+  "organization_ids": [],
+  "parent_org_id": null,
+  "promotion_pass": "Judicator Prime Promotion Pass — Fleet Class Records — 2026-07-21",
+  "region_id": null,
+  "role": "Carrier for fighters, bombers, fleet support units",
+  "source_refs": [
+    {
+      "path": "canon/L2/fleet/L2_GUMAS_SHIP_REGISTRY__v1.0.md",
+      "source_id": "l2_gumas_ship_registry_v1"
+    }
+  ],
+  "status": "active",
+  "typical_complement": 3500,
+  "typical_complement_certainty": "APPROX"
+}

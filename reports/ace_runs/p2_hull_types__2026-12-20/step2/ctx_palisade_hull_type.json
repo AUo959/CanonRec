@@ -1,0 +1,5 @@
+{"target_ref":"canon/L2/entities/ship_classes/cls_palisade.json",
+ "updates":{"class_hull_type":"heavy_carrier"},
+ "field_certainties":{"class_hull_type":"CANON"},
+ "source_refs":["canon/L2/world_bible/L2_SYSTEM__GUMAS_L2_World_Bible__v0.2__2026-02-08__BAY02_0809.md#5.1 (Complete Fleet Registry: Palisade-Class, Division 'Heavy Carrier (Military)')"],
+ "basis":"The World Bible's Complete Fleet Registry (section 5.1) gives the Palisade-Class type as 'Heavy Carrier (Military)', and the class record's division is heavy_carrier. The hull type is therefore stated by committed canon. No canon record gives another hull type. Its size relative to the Judicator-Class supercarrier is not stated in committed canon and is not inferred."}

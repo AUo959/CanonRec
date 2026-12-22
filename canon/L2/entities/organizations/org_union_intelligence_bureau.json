@@ -88,11 +88,13 @@
     "ledger": "reports/recovery/data/prose_claim_ledger__2026-08-09.json",
     "ledger_key": "org_union_intelligence_bureau",
     "claims_examined": 15,
+    "outcome": "enriched",
     "distinct_after_dedup": 11,
     "excluded": "One claim is an engine/mechanic example describing what the QGM retrieval layer returns, not an in-world fact about the Bureau.",
     "note": "The operational claims were partly reconciled onto char_callan_deyrus on 2026-08-15; this pass records them on the agency that performs them and adds the interception, counter-AI, sponsorship and reporting lines.",
     "pass": "Prose-Claim Ledger Reconciliation — org_union_intelligence_bureau, 2026-08-27",
-    "recorded": "2026-08-27"
+    "recorded": "2026-08-27",
+    "outcome_backfilled": "Added 2026-12-20. This record was triaged before the outcome vocabulary existed; the value reflects what the record already contains, not a re-triage."
   },
   "related_entity_ids": [
     "char_callan_deyrus",

@@ -1,0 +1,64 @@
+{
+  "reports": [
+    {
+      "entity_name": "Sentinel-Class",
+      "entity_type": "ship_class",
+      "findings": [
+        {
+          "code": "CANON_TAG_ON_DRAFT",
+          "field": "certainty",
+          "message": "Certainty 'CANON' should only exist on Git-committed content. Use 'CANON_PROMOTE' if this is ready for commit.",
+          "severity": "WARN"
+        }
+      ],
+      "layer": "L2",
+      "passed": true,
+      "required_fields": [
+        [
+          "entity_id",
+          "canonical_id"
+        ],
+        [
+          "name",
+          "canonical_name"
+        ],
+        "aliases",
+        "entity_kind",
+        "certainty",
+        [
+          "doc_sources",
+          "source_refs"
+        ]
+      ],
+      "required_fields_total": 6,
+      "summary": {
+        "blocks": 0,
+        "infos": 0,
+        "warnings": 1
+      },
+      "timestamp": "2026-12-20T00:15:38.592252Z",
+      "timestamp_source": "WALL_CLOCK_UTC"
+    }
+  ],
+  "validation_run": {
+    "blocked": 0,
+    "content_hash": "3d0cdb823baa01610778c5f62d4d30ee5b780cee3afb8d93e4f5dd5270bdeaed",
+    "content_hash_alg": "SHA256",
+    "content_hash_excluded_fields": [
+      "timestamp",
+      "timestamp_source"
+    ],
+    "content_hash_scope": "SEMANTIC_OUTPUT_EXCLUDING_TIMESTAMPS",
+    "entities_checked": 1,
+    "hash_canon_rules_ref": "validate_entity.py::_canonicalize_for_hash",
+    "hash_canon_version": "CANONREC_HASH_CANON_V1",
+    "output_hash": "c8cfcae5be12d67b2a924bb23ab51671f07dff726da64f6006859da932f1706f",
+    "output_hash_alg": "SHA256",
+    "output_hash_scope": "RUN_ARTIFACT_INCLUDING_TIMESTAMPS",
+    "passed": 1,
+    "receipt_id": "3d0cdb823baa01610778c5f62d4d30ee5b780cee3afb8d93e4f5dd5270bdeaed",
+    "receipt_id_policy": "receipt_id = content_hash",
+    "timestamp": "2026-12-20T00:15:38.592481Z",
+    "timestamp_source": "WALL_CLOCK_UTC"
+  }
+}

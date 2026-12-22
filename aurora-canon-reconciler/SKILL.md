@@ -118,6 +118,11 @@ files for conflicts.
 - Does this entity name or any alias already exist in canon?
 - If so, is this an update to an existing entity or a genuinely new one?
 - For characters: does the rank/role/division conflict with existing roster entries?
+- Does a name, role or title use a name canon has ruled superseded (a rename or a retitled
+  office)? `scripts/superseded_names.py` indexes those rulings from canon markdown;
+  `validate_entity.py` blocks such an identity (`SUPERSEDED_NAME_ASSERTED`) and
+  `validate_repository.py` checks every record. A record may keep the old name only
+  where it documents it as history: a tenure marked `former` or a `RESOLVED` conflict block.
 
 **Structural contradictions:**
 - Does a claimed relationship (e.g., "reports to Commander X") match what canon says?

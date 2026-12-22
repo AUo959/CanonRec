@@ -1,0 +1,1986 @@
+{
+  "meta": {
+    "title": "GUMAS L2 character roster with alignment tags (draft)",
+    "file": "GUMAS_L2__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.2__2026-12-20.json",
+    "version": "0.2",
+    "date": "2026-12-20",
+    "status": "STAGING",
+    "authority": "derived report; does not change any canonical record",
+    "primary_canon": "github.com/AUo959/CanonRec @ a0d05d0",
+    "source_set": "canon/L2/entities/characters/*.json (all 74 records)",
+    "companion": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.3__2026-12-20.json (L1/L3 and AU)",
+    "alignment_scheme": "Same as the ORION L1 draft: UNION, NON_UNION, AMBIGUOUS, DUAL; flag = true for NON_UNION, AMBIGUOUS, DUAL. certainty CITED = tag rests on a cited canon line; UNSURE = canon is silent, unconfirmed or disagrees with itself.",
+    "counts": {
+      "UNION": 46,
+      "NON_UNION": 19,
+      "AMBIGUOUS": 7,
+      "DUAL": 2,
+      "total": 74,
+      "flagged": 28,
+      "unsure": 7
+    }
+  },
+  "characters": [
+    {
+      "entity_id": "char_adrienne_kovas",
+      "name": "Dr. Adrienne Kovas",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Chief Science Officer (CSO) of the Judicator Prime",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_adrienne_kovas.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_adrienne_kovas.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Scientific Innovator, Strategic Thinker)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_aelindra_voss_aurai",
+      "name": "Luminary Aelindra Voss-Aurai",
+      "aliases": [
+        "Aelindra Voss-Aurai",
+        "Aelindra",
+        "The Luminary"
+      ],
+      "layer": "L2",
+      "role": "High Luminary of the Elari Ascendancy",
+      "faction_bindings": [
+        "elari_ascendancy"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_aelindra_voss_aurai.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_aelindra_voss_aurai.json (faction_bindings: elari_ascendancy); canon/L2/entities/polities/polity_elari_ascendancy.json (separate polity bound to its own faction)",
+        "certainty": "UNSURE",
+        "notes": [
+          "Canon records no Union relationship for this polity, member or otherwise."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_alric_tann",
+      "name": "Captain Alric Tann",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Commanding Officer of the Judicator Prime",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_alric_tann.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_alric_tann.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Experienced Naval Commander, Ethical but Ruthless in War)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_anaya_ral_seyr",
+      "name": "Minister Anaya Ral-Seyr",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Minister of Trade & Economy",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_anaya_ral_seyr.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_anaya_ral_seyr.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Economic Reformer, Corporate Negotiator)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_aria_lenix",
+      "name": "Aria Lenix",
+      "aliases": [
+        "Commander Aria Lenix"
+      ],
+      "layer": "L2",
+      "role": "Commander (fighter-wing command)",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_aria_lenix.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_aria_lenix.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_aric_thal",
+      "name": "Aric Thal",
+      "aliases": [
+        "Commander Aric Thal",
+        "Grand Marshal Aric Thal"
+      ],
+      "layer": "L2",
+      "role": "Grand Marshal, Sentinel High Command",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_sentinel_high_command"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_aric_thal.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_aric_thal.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_arin_tavos",
+      "name": "Lieutenant Arin Tavos",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Tactical Operations & Gunnery Chief",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_arin_tavos.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_arin_tavos.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Fleet Combat Specialist, Ballistics Expert)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_aveline_soryn",
+      "name": "Aveline Soryn",
+      "aliases": [
+        "Field Judge Soryn",
+        "Judge Soryn"
+      ],
+      "layer": "L2",
+      "role": "Field Judge presiding over the Judicator Prime Field Court",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_judicator_prime_field_court",
+        "org_high_judiciary_galactic_tribunal"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_aveline_soryn.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_aveline_soryn.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_calder_vey",
+      "name": "Calder Vey",
+      "aliases": [
+        "Calder"
+      ],
+      "layer": "L2",
+      "role": "Primary suspect connected to the covert reactivation of Kallis Foundry",
+      "faction_bindings": [],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_calder_vey.json",
+      "alignment": {
+        "union_alignment": "AMBIGUOUS",
+        "flag": true,
+        "basis": "char_calder_vey.json undetermined; canon/L2/events/event_dark_star_incident_4718_224.json (\"Calder Vey and his sponsors remain unresolved\")",
+        "certainty": "CITED",
+        "notes": [
+          "Faction left open by canon on purpose: an in-world mystery the Kharis campaign resolves."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_callan_deyrus",
+      "name": "Director Callan Deyrus",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Head of Union Intelligence Bureau (UIB)",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_callan_deyrus.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_callan_deyrus.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Espionage Specialist, Political Survivor)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_corin_hale",
+      "name": "Corin Hale",
+      "aliases": [
+        "Captain Hale"
+      ],
+      "layer": "L2",
+      "role": "Commanding officer of the G.U.S. Shieldwake",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_judicator_prime_task_group"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_corin_hale.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_corin_hale.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_cross",
+      "name": "Cross",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Marshal field agent — Ranger crew",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_cross.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_cross.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_darek_voss",
+      "name": "Darek Voss",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Sentinel operative — heavy weapons / rear-guard",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_sentinel_high_command"
+      ],
+      "canon_certainty": "CANON",
+      "status": "deceased",
+      "canon_record": "canon/L2/entities/characters/char_darek_voss.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_darek_voss.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_deyan_orros",
+      "name": "Deyan Orros",
+      "aliases": [
+        "Envoy-Captain Deyan Orros"
+      ],
+      "layer": "L2",
+      "role": "Envoy-Captain (diplomatic vessel commanding officer)",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_deyan_orros.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_deyan_orros.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_drenn_korvath",
+      "name": "Resonance Chief Drenn Korvath",
+      "aliases": [
+        "Drenn Korvath",
+        "Korvath",
+        "First Chief Korvath"
+      ],
+      "layer": "L2",
+      "role": "First Chief of the Vorran Clan Council",
+      "faction_bindings": [
+        "vorran_clans"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_drenn_korvath.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_drenn_korvath.json (faction_bindings: vorran_clans); canon/L2/entities/polities/polity_vorran_clans.json (separate polity bound to its own faction)",
+        "certainty": "UNSURE",
+        "notes": [
+          "Canon records no Union relationship for this polity, member or otherwise."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_eira_valkyrie",
+      "name": "Eira",
+      "aliases": [
+        "Valkyrie",
+        "Eira / Valkyrie"
+      ],
+      "layer": "L2",
+      "role": "Captured Shadow Fleet command operator bearing the functional title Valkyrie",
+      "faction_bindings": [
+        "fleet_shadow_fleet"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_eira_valkyrie.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_eira_valkyrie.json (faction_bindings: fleet_shadow_fleet); canon/L2/entities/organizations/fleet_shadow_fleet.json (hostile fleet; \"Shadow Fleet\" is a Union designation)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_elias_drayen",
+      "name": "Marshal-Captain Elias Drayen",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Sentinel Special Operations Commander",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_elias_drayen.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_elias_drayen.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Combat Strategist, Elite Special Forces Leader)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_elias_radek",
+      "name": "Major Elias Radek",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Sentinel-Commander of the Judicator Prime",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_elias_radek.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_elias_radek.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": [
+          "Record carries an unresolved conflict flag (Radek vs Idris Vale as Sentinel lead). Allegiance unaffected."
+        ]
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Elite Operative, Relentless Combatant)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_eriana_vos",
+      "name": "Eriana Vos",
+      "aliases": [
+        "Director Eriana Vos"
+      ],
+      "layer": "L2",
+      "role": "Intelligence Chief of the PMC Syndicate",
+      "faction_bindings": [
+        "pmc_syndicate"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_eriana_vos.json",
+      "alignment": {
+        "union_alignment": "AMBIGUOUS",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_eriana_vos.json (faction_bindings: pmc_syndicate); canon/L2/entities/polities/polity_pmc_syndicate.json (covert contract with Union black ops; \"the Union is the client, not the adversary\"); canon/L2/factions/GUMAS_Factions.json (Corporate PMCs: \"Mixed\")",
+        "certainty": "CITED",
+        "notes": [
+          "Archive allegiance: \"PMC Intelligence Division (Corporate Spy Network)\"."
+        ]
+      },
+      "archive_allegiance_reference": {
+        "value": "PMC Intelligence Division (Corporate Spy Network)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_haden_korr",
+      "name": "Haden Korr",
+      "aliases": [
+        "Admiral Haden Korr"
+      ],
+      "layer": "L2",
+      "role": "Fleet Admiral, Union Navy",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_union_naval_forces"
+      ],
+      "canon_certainty": "UNCONFIRMED",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_haden_korr.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_haden_korr.json (faction_bindings: galactic_union)",
+        "certainty": "UNSURE",
+        "notes": [
+          "Record is UNCONFIRMED. Archive allegiance: \"Union Loyalist, but skeptical of Zylox's leadership\" (internal dissent, not a split allegiance)."
+        ]
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist, but skeptical of Zylox’s leadership",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_idris_vale",
+      "name": "Idris Vale",
+      "aliases": [
+        "Colonel Idris Vale"
+      ],
+      "layer": "L2",
+      "role": "Colonel — Marshal Intelligence Directorate; Sentinel strike-team commander",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_sentinel_high_command"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_idris_vale.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_idris_vale.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_iskar_veyr",
+      "name": "Iskar Veyr",
+      "aliases": [
+        "Commander Iskar Veyr"
+      ],
+      "layer": "L2",
+      "role": "Commander (Defense Commander of Daeryth Enclave)",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "UNCONFIRMED",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_iskar_veyr.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_iskar_veyr.json (faction_bindings: velar_imperium); canon/L2/entities/polities/polity_velar_imperium.json (remnant Imperium, outside the Union; former core worlds absorbed into it); canon/L2/factions/GUMAS_Factions.json (Velar Imperium: \"Mixed\")",
+        "certainty": "UNSURE",
+        "notes": [
+          "The Velari people also hold Union membership; this tag is about the Imperium faction, not the species.",
+          "Binding corrected 2026-12-20 from galactic_union (salvage error); record still UNCONFIRMED."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_iven_raal",
+      "name": "Iven Raal",
+      "aliases": [
+        "Ranger Raal"
+      ],
+      "layer": "L2",
+      "role": "Ranger investigative and pursuit field agent aboard G.U.S. Third Measure",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_iven_raal.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_iven_raal.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_jasrek_tyr",
+      "name": "Jasrek Tyr",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Velar warlord who seized a Precursor vault on Arkelon Theta",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_jasrek_tyr.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_jasrek_tyr.json (faction_bindings: velar_imperium); canon/L2/entities/polities/polity_velar_imperium.json (remnant Imperium, outside the Union; former core worlds absorbed into it); canon/L2/factions/GUMAS_Factions.json (Velar Imperium: \"Mixed\")",
+        "certainty": "CITED",
+        "notes": [
+          "The Velari people also hold Union membership; this tag is about the Imperium faction, not the species."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_jaxx_tyren",
+      "name": "Jaxx Tyren",
+      "aliases": [
+        "Warlord Jaxx Tyren"
+      ],
+      "layer": "L2",
+      "role": "Warlord of the Outer Colonies",
+      "faction_bindings": [
+        "outer_colonies"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_jaxx_tyren.json",
+      "alignment": {
+        "union_alignment": "AMBIGUOUS",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_jaxx_tyren.json (faction_bindings: outer_colonies); canon/L2/entities/polities/polity_outer_colonies.json (posture toward the Union is conditional)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_joran_malik",
+      "name": "Joran Malik",
+      "aliases": [
+        "Commander Joran Malik"
+      ],
+      "layer": "L2",
+      "role": "Commander — G.U.S. Umbra Stalker",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_joran_malik.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_joran_malik.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_kade",
+      "name": "Kade",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Sentinel task force member",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_sentinel_high_command"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_kade.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_kade.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_kael_durn",
+      "name": "General Kael Durn",
+      "aliases": [
+        "Director Durn",
+        "The Iron Sentinel"
+      ],
+      "layer": "L2",
+      "role": "Supreme Military Commander, GU Armed Forces",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_kael_durn.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_kael_durn.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Strong Rule-of-Law Advocate)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_kael_voss",
+      "name": "Kael Voss",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Sentinel operative — comms and cyber",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_sentinel_high_command"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_kael_voss.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_kael_voss.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_karn_vos",
+      "name": "Karn Vos",
+      "aliases": [
+        "Admiral Karn Vos"
+      ],
+      "layer": "L2",
+      "role": "Admiral (Separatist)",
+      "faction_bindings": [
+        "separatist_confed"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "deceased",
+      "canon_record": "canon/L2/entities/characters/char_karn_vos.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_karn_vos.json (faction_bindings: separatist_confed); canon/L2/entities/polities/polity_separatist_confederation.json (\"Anti-Union\"); canon/L2/factions/GUMAS_Factions.json (Separatist Movements: \"Anti-Union\")",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_lior_serath",
+      "name": "Lior Serath",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Sentinel operative — infiltration",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_sentinel_high_command"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_lior_serath.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_lior_serath.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_lirian_vael_torin",
+      "name": "Grand Strategist Lirian Vael-Torin",
+      "aliases": [
+        "Lirian Vos",
+        "Vos"
+      ],
+      "layer": "L2",
+      "role": "Covert Military Advisor to Chancellor Zylox",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_lirian_vael_torin.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_lirian_vael_torin.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": [
+          "Covert advisor to Chancellor Zylox; covert role, Union allegiance."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_lyra_voss",
+      "name": "Commander Lyra Voss",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Executive Officer (XO) of the Judicator Prime",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_lyra_voss.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_lyra_voss.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Loyal to the Chain of Command, Disciplined Enforcer)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_maelin_saye",
+      "name": "Maelin Saye",
+      "aliases": [
+        "Ranger Saye"
+      ],
+      "layer": "L2",
+      "role": "Ranger logistics officer, drone-network controller, and gunboat systems lead aboard G.U.S. Third Measure",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_maelin_saye.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_maelin_saye.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_malrik_voska",
+      "name": "Supreme War-Chaplain Malrik Voska",
+      "aliases": [
+        "Malrik Voska",
+        "War-Chaplain Voska",
+        "The Voska"
+      ],
+      "layer": "L2",
+      "role": "Spiritual and Military Leader of the Crimson Pact",
+      "faction_bindings": [
+        "crimson_pact"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_malrik_voska.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_malrik_voska.json (faction_bindings: crimson_pact); canon/L2/entities/polities/polity_crimson_pact.json (antagonism runs sideways into the separatist camp); canon/L2/factions/GUMAS_Factions.json (Crimson Pact: \"Unknown\")",
+        "certainty": "CITED",
+        "notes": [
+          "Outside the Union; its stance toward the Union is recorded as Unknown."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_mara_velthis",
+      "name": "Mara Velthis",
+      "aliases": [
+        "Captain Mara Velthis"
+      ],
+      "layer": "L2",
+      "role": "Captain (vessel commanding officer)",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_mara_velthis.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_mara_velthis.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_mara_venn",
+      "name": "Mara Venn",
+      "aliases": [
+        "Captain Venn"
+      ],
+      "layer": "L2",
+      "role": "Commanding officer of the G.U.S. Watchfire",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_judicator_prime_task_group"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_mara_venn.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_mara_venn.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_mekthor",
+      "name": "Mek'thor",
+      "aliases": [
+        "Mekthor"
+      ],
+      "layer": "L2",
+      "role": "Leader of the AI Vanguard",
+      "faction_bindings": [
+        "ai_vanguard"
+      ],
+      "organization_ids": [
+        "org_ai_vanguard"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_mekthor.json",
+      "alignment": {
+        "union_alignment": "DUAL",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_mekthor.json (faction_bindings: ai_vanguard); canon/L2/entities/organizations/org_ai_vanguard.json (\"Union-aligned and politically embedded\"; bound to galactic_union; drifting from the Chancellor's control)",
+        "certainty": "CITED",
+        "notes": [
+          "Leads a distinct AI bloc that works through Union institutions toward AI governance."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_nemesis_core",
+      "name": "Nemesis Core Intelligence",
+      "aliases": [
+        "Nemesis Core",
+        "The Nemesis"
+      ],
+      "layer": "L2",
+      "role": "AI Overlord of the AI-Warlord Collective; Commanding Intelligence of the Nemesis Prime",
+      "faction_bindings": [
+        "ai_warlord"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_nemesis_core.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_nemesis_core.json (faction_bindings: ai_warlord); canon/L2/entities/polities/polity_ai_warlord_collective.json; canon/L2/factions/GUMAS_Factions.json (AI Warlords: \"Independent or Adversarial\")",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_nia_veran",
+      "name": "Doctor Nia Veran",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Chief Medical Officer of the Judicator Prime",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_nia_veran.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_nia_veran.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Medical Innovator, Ethically Driven)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_orin_vex",
+      "name": "Orin Vex",
+      "aliases": [
+        "Vice Chancellor Orin Vex"
+      ],
+      "layer": "L2",
+      "role": "Vice Chancellor of the Galactic Union",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_orin_vex.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_orin_vex.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_overseer_theta_9",
+      "name": "Overseer Theta-9",
+      "aliases": [],
+      "layer": "L2",
+      "role": "AI-Diplomatic Representative (AI-Faction Seeking Nonviolent Solutions)",
+      "faction_bindings": [
+        "ai_warlord"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_overseer_theta_9.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_overseer_theta_9.json (faction_bindings: ai_warlord); canon/L2/entities/polities/polity_ai_warlord_collective.json; canon/L2/factions/GUMAS_Factions.json (AI Warlords: \"Independent or Adversarial\")",
+        "certainty": "CITED",
+        "notes": [
+          "Archive allegiance: \"AI-Warlord Splinter Group (Moderate AI Faction)\"; seeks negotiation and sees the Prime Construct as a potential ally."
+        ]
+      },
+      "archive_allegiance_reference": {
+        "value": "AI-Warlord Splinter Group (Moderate AI Faction)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_prime_construct_leader",
+      "name": "Prime Construct",
+      "aliases": [
+        "Prime Construct AI",
+        "The Prime"
+      ],
+      "layer": "L2",
+      "role": "AI Sovereign Entity; Recognized by the Galactic Union under Conditional Charter",
+      "faction_bindings": [
+        "prime_construct"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_prime_construct_leader.json",
+      "alignment": {
+        "union_alignment": "DUAL",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_prime_construct_leader.json (faction_bindings: prime_construct); canon/L2/entities/polities/polity_prime_construct.json (sovereign AI system near Union space); canon/L2/entities/polities/polity_ai_warlord_collective.json (\"Prime Construct (now Union-aligned)\")",
+        "certainty": "CITED",
+        "notes": [
+          "Sovereign polity that is also Union-aligned. Canon itself flags a conflict: AI cannot hold political power in the Union vs the Construct has its own political rights."
+        ]
+      },
+      "archive_allegiance_reference": {
+        "value": "AI Autonomy, Cooperative with the Union",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_qellan_vyss",
+      "name": "Board Sovereign Qellan Vyss",
+      "aliases": [
+        "Qellan Vyss",
+        "Vyss",
+        "The Board Sovereign"
+      ],
+      "layer": "L2",
+      "role": "Chairman of the Zyphari Compact Governing Board",
+      "faction_bindings": [
+        "zyphari_compact"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_qellan_vyss.json",
+      "alignment": {
+        "union_alignment": "AMBIGUOUS",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_qellan_vyss.json (faction_bindings: zyphari_compact); canon/L2/entities/polities/polity_zyphari_compact.json (\"Officially neutral, while manipulating Union politics\"; formal Union standing unsettled)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_renn_valcor",
+      "name": "High Chancellor Renn Valcor",
+      "aliases": [
+        "High Chancellor Valcor",
+        "Valcor"
+      ],
+      "layer": "L2",
+      "role": "Speaker of the Union Senate",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_renn_valcor.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_renn_valcor.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Senate Stabilizer, Pragmatic Deal-Maker)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_rhaegon_torr_kai",
+      "name": "Supreme Commander Rhaegon Torr-Kai",
+      "aliases": [
+        "Rhaegon",
+        "Rhaegon Torr-Kai",
+        "Rhaegon Voss"
+      ],
+      "layer": "L2",
+      "role": "Supreme Military Commander of the Separatist Confederation",
+      "faction_bindings": [
+        "separatist_confed"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_rhaegon_torr_kai.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_rhaegon_torr_kai.json (faction_bindings: separatist_confed); canon/L2/entities/polities/polity_separatist_confederation.json (\"Anti-Union\"); canon/L2/factions/GUMAS_Factions.json (Separatist Movements: \"Anti-Union\")",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_rhen_kailo",
+      "name": "Chief Engineer Rhen Kailo",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Chief Engineer of the Judicator Prime",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_rhen_kailo.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_rhen_kailo.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Technical Genius, Experimental Engineer)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_roake",
+      "name": "Roake",
+      "aliases": [
+        "Kellan Roake"
+      ],
+      "layer": "L2",
+      "role": "Ranger logistics officer and primary pilot",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_roake.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_roake.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_saela_corven",
+      "name": "Saela Corven",
+      "aliases": [
+        "Fleet Admiral Saela Corven"
+      ],
+      "layer": "L2",
+      "role": "Fleet Admiral",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_saela_corven.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_saela_corven.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_sarina_vael",
+      "name": "Sarina Vael",
+      "aliases": [
+        "Director Sarina Vael"
+      ],
+      "layer": "L2",
+      "role": "Director of the Galactic Security Bureau (GSB)",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_sarina_vael.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_sarina_vael.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_selene_arcturus",
+      "name": "Admiral Selene Arcturus",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Commander of the Union Naval Forces",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_selene_arcturus.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_selene_arcturus.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Fleet Commander, Tactical Genius)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_selene_ark",
+      "name": "Selene Ark",
+      "aliases": [
+        "Marshal Ark"
+      ],
+      "layer": "L2",
+      "role": "Union Marshal recovered alive from the concealed Dark Star vessel after eleven years missing",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_selene_ark.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_selene_ark.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_selene_rho",
+      "name": "Selene Rho",
+      "aliases": [
+        "Vice Admiral Selene Rho"
+      ],
+      "layer": "L2",
+      "role": "Vice Admiral",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_selene_rho.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_selene_rho.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_selia_trask",
+      "name": "Selia Trask",
+      "aliases": [
+        "Governor Selia Trask",
+        "Governor Selia Tren-Voss",
+        "Selia Tren",
+        "Selia Tren-Voss"
+      ],
+      "layer": "L2",
+      "role": "Political Leader of the Separatist Confederation",
+      "faction_bindings": [
+        "separatist_confed"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_selia_trask.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_selia_trask.json (faction_bindings: separatist_confed); canon/L2/entities/polities/polity_separatist_confederation.json (\"Anti-Union\"); canon/L2/factions/GUMAS_Factions.json (Separatist Movements: \"Anti-Union\")",
+        "certainty": "CITED",
+        "notes": [
+          "Former Union senator, now Separatist political leader (archive allegiance)."
+        ]
+      },
+      "archive_allegiance_reference": {
+        "value": "Separatist Loyalist (Former Union Senator, Political Dissident)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_sera_thalen",
+      "name": "Sera Thalen",
+      "aliases": [
+        "Captain Thalen"
+      ],
+      "layer": "L2",
+      "role": "Commanding officer of the G.U.S. Continuance",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_judicator_prime_task_group"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_sera_thalen.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_sera_thalen.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_sira_velkonn",
+      "name": "Sira Velkonn",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Velar Imperial figure of the pro-monarchy / nobility camp; political pole within the Velar Imperium's civil conflict",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "organization_ids": [
+        "org_house_velkonn",
+        "org_imperial_loyalists"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_sira_velkonn.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_sira_velkonn.json (faction_bindings: velar_imperium); canon/L2/entities/polities/polity_velar_imperium.json (remnant Imperium, outside the Union; former core worlds absorbed into it); canon/L2/factions/GUMAS_Factions.json (Velar Imperium: \"Mixed\")",
+        "certainty": "CITED",
+        "notes": [
+          "The Velari people also hold Union membership; this tag is about the Imperium faction, not the species."
+        ]
+      },
+      "archive_allegiance_reference": {
+        "value": "Velar Imperium — Imperial Loyalist Faction",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_sivaen_the_driftcaller",
+      "name": "Driftcaller Sivaen",
+      "aliases": [
+        "Sivaen",
+        "Sivaen the Driftcaller",
+        "The Driftcaller"
+      ],
+      "layer": "L2",
+      "role": "Voice of the Tharaxian Migration Council",
+      "faction_bindings": [
+        "tharaxian_nomads"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_sivaen_the_driftcaller.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_sivaen_the_driftcaller.json (faction_bindings: tharaxian_nomads); canon/L2/entities/polities/polity_tharaxian_nomads.json (separate polity bound to its own faction)",
+        "certainty": "UNSURE",
+        "notes": [
+          "Canon records no Union relationship for this polity, member or otherwise."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_syrr_velkonn",
+      "name": "Syrr Velkonn",
+      "aliases": [
+        "Dr. Syrr Velkonn"
+      ],
+      "layer": "L2",
+      "role": "Velar anthropologist (potential reformist)",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "organization_ids": [
+        "org_house_velkonn"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_syrr_velkonn.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_syrr_velkonn.json (faction_bindings: velar_imperium); canon/L2/entities/polities/polity_velar_imperium.json (remnant Imperium, outside the Union; former core worlds absorbed into it); canon/L2/factions/GUMAS_Factions.json (Velar Imperium: \"Mixed\")",
+        "certainty": "CITED",
+        "notes": [
+          "The Velari people also hold Union membership; this tag is about the Imperium faction, not the species.",
+          "Noted as a potential reformist (org_house_velkonn)."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_talyx_velkonn",
+      "name": "Talyx Velkonn",
+      "aliases": [
+        "Grand Duke Talyx Velkonn"
+      ],
+      "layer": "L2",
+      "role": "Exiled Grand Duke (Velar Imperial restorationist)",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "organization_ids": [
+        "org_house_velkonn"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_talyx_velkonn.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_talyx_velkonn.json (faction_bindings: velar_imperium); canon/L2/entities/polities/polity_velar_imperium.json (remnant Imperium, outside the Union; former core worlds absorbed into it); canon/L2/factions/GUMAS_Factions.json (Velar Imperium: \"Mixed\")",
+        "certainty": "CITED",
+        "notes": [
+          "The Velari people also hold Union membership; this tag is about the Imperium faction, not the species."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_tessa_korr",
+      "name": "Tessa Korr",
+      "aliases": [
+        "Ranger Korr"
+      ],
+      "layer": "L2",
+      "role": "Ranger field agent and crew lead of G.U.S. Third Measure",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_tessa_korr.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_tessa_korr.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_thalen_rynn",
+      "name": "Thalen Rynn",
+      "aliases": [
+        "Councillor Thalen Rynn"
+      ],
+      "layer": "L2",
+      "role": "Voice of the Republican Reformist Assembly",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "organization_ids": [
+        "org_republican_reformists"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_thalen_rynn.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_thalen_rynn.json (faction_bindings: velar_imperium); canon/L2/entities/polities/polity_velar_imperium.json (remnant Imperium, outside the Union; former core worlds absorbed into it); canon/L2/factions/GUMAS_Factions.json (Velar Imperium: \"Mixed\")",
+        "certainty": "CITED",
+        "notes": [
+          "The Velari people also hold Union membership; this tag is about the Imperium faction, not the species.",
+          "Binding corrected 2026-12-20 from galactic_union (salvage error). The Union courted his Reformists as allies at the Debate at T'karas."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_theryn_kaelvakar",
+      "name": "Pirate Queen Theryn Kael'Vakar",
+      "aliases": [
+        "Theryn Kael'Vakar",
+        "Theryn Kaelvakar",
+        "The Star-Eater's Captain"
+      ],
+      "layer": "L2",
+      "role": "Confederation Leader and Commanding Officer of the Khar'Thyrix",
+      "faction_bindings": [
+        "outer_colonies"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_theryn_kaelvakar.json",
+      "alignment": {
+        "union_alignment": "AMBIGUOUS",
+        "flag": true,
+        "basis": "canon/L2/entities/polities/polity_outer_colonies.json (conditional posture toward the Union); char record binds outer_colonies",
+        "certainty": "CITED",
+        "notes": [
+          "Title \"Confederation Leader\" and alias \"Pirate Queen\" invite confusion with the Separatist Confederation; canon binds Outer Colonies only."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_thessa_nai_oruun",
+      "name": "Elder Inscriber Thessa Nai-Oruun",
+      "aliases": [
+        "Thessa Nai-Oruun",
+        "Thessa",
+        "Elder Inscriber"
+      ],
+      "layer": "L2",
+      "role": "Keeper of the First Archive, Kaelar Monastic Orders",
+      "faction_bindings": [
+        "kaelar_orders"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_thessa_nai_oruun.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_thessa_nai_oruun.json (faction_bindings: kaelar_orders); canon/L2/entities/polities/polity_kaelar_orders.json (separate polity bound to its own faction)",
+        "certainty": "UNSURE",
+        "notes": [
+          "Canon records no Union relationship for this polity, member or otherwise."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_vael_saros",
+      "name": "Chief Marshal Vael Saros",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Leader of the Union Marshals",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_vael_saros.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_vael_saros.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": {
+        "value": "Union Loyalist (Security Hardliner, Anti-Corporate Interests)",
+        "certainty": "reference (archive_profile)"
+      }
+    },
+    {
+      "entity_id": "char_vailen_rix",
+      "name": "Executive Commander Vailen Rix",
+      "aliases": [
+        "Vailen Rix",
+        "Rix"
+      ],
+      "layer": "L2",
+      "role": "CEO and Military Commander of the PMC Syndicate",
+      "faction_bindings": [
+        "pmc_syndicate"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_vailen_rix.json",
+      "alignment": {
+        "union_alignment": "AMBIGUOUS",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_vailen_rix.json (faction_bindings: pmc_syndicate); canon/L2/entities/polities/polity_pmc_syndicate.json (covert contract with Union black ops; \"the Union is the client, not the adversary\"); canon/L2/factions/GUMAS_Factions.json (Corporate PMCs: \"Mixed\")",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_varek_norr",
+      "name": "Director Varek Norr",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Director of the Office of Strategic Diplomacy (OSD)",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_varek_norr.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_varek_norr.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_varnak",
+      "name": "Varnak",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Chancellorship candidate; electoral rival to Zylox",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_varnak.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_varnak.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": [
+          "Binding filled 2026-12-20 from his own record's source (Union chancellorship race)."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_vaxtan_rhel",
+      "name": "Vaxtan Rhel",
+      "aliases": [
+        "General Vaxtan Rhel"
+      ],
+      "layer": "L2",
+      "role": "General (populist military hero, Outer Colonies)",
+      "faction_bindings": [
+        "outer_colonies"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "UNCONFIRMED",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_vaxtan_rhel.json",
+      "alignment": {
+        "union_alignment": "AMBIGUOUS",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_vaxtan_rhel.json (faction_bindings: outer_colonies); canon/L2/entities/polities/polity_outer_colonies.json (posture toward the Union is conditional)",
+        "certainty": "UNSURE",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_veyna_koris",
+      "name": "Veyna Koris",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Sentinel operative — breach and close-quarters",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_sentinel_high_command"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_veyna_koris.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_veyna_koris.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_vice_admiral_rho",
+      "name": "Rho",
+      "aliases": [
+        "Vice Admiral Rho"
+      ],
+      "layer": "L2",
+      "role": "Union flag officer; devised the Kaelor’s Rift battle plan",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_vice_admiral_rho.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_vice_admiral_rho.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_virex_talvaren",
+      "name": "Lord Marshal Virex Tal'Varen",
+      "aliases": [
+        "Virex Tal'Varen",
+        "Virex Talvaren"
+      ],
+      "layer": "L2",
+      "role": "Supreme Military Commander of the Velar Imperium",
+      "faction_bindings": [
+        "velar_imperium"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_virex_talvaren.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_virex_talvaren.json (faction_bindings: velar_imperium); canon/L2/entities/polities/polity_velar_imperium.json (remnant Imperium, outside the Union; former core worlds absorbed into it); canon/L2/factions/GUMAS_Factions.json (Velar Imperium: \"Mixed\")",
+        "certainty": "CITED",
+        "notes": [
+          "The Velari people also hold Union membership; this tag is about the Imperium faction, not the species."
+        ]
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_vorn",
+      "name": "Vorn",
+      "aliases": [],
+      "layer": "L2",
+      "role": "Marshal field agent — Ranger crew",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_union_marshals"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_vorn.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_vorn.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_wrath_09",
+      "name": "WRATH-09",
+      "aliases": [
+        "WRATH-09 (Prime AI Core)",
+        "Wrath-09"
+      ],
+      "layer": "L2",
+      "role": "Prime AI Core commanding the AI-Warlord Leviathan Dreadnought",
+      "faction_bindings": [
+        "ai_warlord"
+      ],
+      "organization_ids": [],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_wrath_09.json",
+      "alignment": {
+        "union_alignment": "NON_UNION",
+        "flag": true,
+        "basis": "canon/L2/entities/characters/char_wrath_09.json (faction_bindings: ai_warlord); canon/L2/entities/polities/polity_ai_warlord_collective.json; canon/L2/factions/GUMAS_Factions.json (AI Warlords: \"Independent or Adversarial\")",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    },
+    {
+      "entity_id": "char_zylox_rhaegos",
+      "name": "Chancellor Zylox Rhaegos",
+      "aliases": [
+        "High Chancellor Zylox Verrin",
+        "Zylox Kryon",
+        "Zylox Verrin"
+      ],
+      "layer": "L2",
+      "role": "Supreme Chancellor of the Galactic Union",
+      "faction_bindings": [
+        "galactic_union"
+      ],
+      "organization_ids": [
+        "org_trade_coalition"
+      ],
+      "canon_certainty": "CANON",
+      "status": "active",
+      "canon_record": "canon/L2/entities/characters/char_zylox_rhaegos.json",
+      "alignment": {
+        "union_alignment": "UNION",
+        "flag": false,
+        "basis": "canon/L2/entities/characters/char_zylox_rhaegos.json (faction_bindings: galactic_union)",
+        "certainty": "CITED",
+        "notes": []
+      },
+      "archive_allegiance_reference": null
+    }
+  ],
+  "flagged": {
+    "DUAL": [
+      "Mek'thor",
+      "Prime Construct"
+    ],
+    "AMBIGUOUS": [
+      "Calder Vey",
+      "Eriana Vos",
+      "Jaxx Tyren",
+      "Board Sovereign Qellan Vyss",
+      "Pirate Queen Theryn Kael'Vakar",
+      "Executive Commander Vailen Rix",
+      "Vaxtan Rhel"
+    ],
+    "NON_UNION": [
+      "Luminary Aelindra Voss-Aurai",
+      "Resonance Chief Drenn Korvath",
+      "Eira",
+      "Iskar Veyr",
+      "Jasrek Tyr",
+      "Karn Vos",
+      "Supreme War-Chaplain Malrik Voska",
+      "Nemesis Core Intelligence",
+      "Overseer Theta-9",
+      "Supreme Commander Rhaegon Torr-Kai",
+      "Selia Trask",
+      "Sira Velkonn",
+      "Driftcaller Sivaen",
+      "Syrr Velkonn",
+      "Talyx Velkonn",
+      "Thalen Rynn",
+      "Elder Inscriber Thessa Nai-Oruun",
+      "Lord Marshal Virex Tal'Varen",
+      "WRATH-09"
+    ]
+  },
+  "canon_inconsistencies_found": [
+    "Mek'thor: binds ['ai_vanguard'], org org_ai_vanguard binds ['galactic_union']"
+  ],
+  "footer": "Built for consistency, clarity, and care."
+}

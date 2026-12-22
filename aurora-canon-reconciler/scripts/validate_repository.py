@@ -17,6 +17,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Iterable
 
+from superseded_names import find_violations
 from timeline_json import FORMATS, format_timeline
 
 try:
@@ -161,6 +162,20 @@ def validate_capsules(repo_root: Path, files: Iterable[Path]) -> list[Finding]:
     return findings
 
 
+def validate_superseded_names(repo_root: Path) -> list[Finding]:
+    """Report records whose identity fields assert a name canon ruled superseded."""
+    canon = repo_root / "canon" / "L2"
+    return [
+        Finding(
+            "superseded_name_asserted",
+            f"canon/L2/{v['file']}",
+            f"{v['field']} uses {v['superseded']!r}; canonical is {v['canonical']!r} "
+            f"({v['authority']})",
+        )
+        for v in find_violations(canon)
+    ]
+
+
 def load_baseline(repo_root: Path, baseline_path: Path) -> dict[tuple[str, str], str]:
     resolved = baseline_path if baseline_path.is_absolute() else repo_root / baseline_path
     payload = json.loads(resolved.read_text(encoding="utf-8"))
@@ -189,7 +204,11 @@ def main() -> int:
 
     try:
         findings = sorted(
-            set(parse_data_files(repo_root, files) + validate_capsules(repo_root, files))
+            set(
+                parse_data_files(repo_root, files)
+                + validate_capsules(repo_root, files)
+                + validate_superseded_names(repo_root)
+            )
         )
     except RuntimeError as exc:
         print(f"ERROR: {exc}", file=sys.stderr)

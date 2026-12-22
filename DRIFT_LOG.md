@@ -1010,3 +1010,45 @@
 - **Entities affected:** ORION.ENTITY.0048 Aurora
 - **Description:** CanonRec held only Aurora's station core (`technical_nodes.aurora_core`, L1) and an entity-registry row placing Aurora at L2. Neither says that Aurora spans all layers. Issue 1065 did, but CloudBank PR 1236 closed it after correcting relay-agent and THREADCORE residency, without writing down Aurora's part, so it never reached canon.
 - **Resolution:** LOCKED at commit. `canon/AURORA.md` records Aurora as Simulation Director across all layers, with `aurora_core` as the L1 seat. It sits above the layer folders because Aurora lives in none of them. The L2 row in `ORION__ENTITY_REGISTRY__v1.0.md` is superseded and left unedited (hash-verified source). Issue 1065's THREADCORE placement (L2) is not adopted; PR 1236 corrected it to L3. ACE was not used: the subject is not an L2 entity.
+
+## Drift Entry — 2026-12-19 (Ruling: residential expansion for the expanded crew complement)
+- **Source:** Owner confirmation 2026-12-19 in the Aurora Project Manager thread, given in answer to interim peer review finding f7 (ORIONCORE `reports/analysis/peer_reviews/pr-20261219-orion-design-stack-interim.md`). The Pilot's words: "Yes, I gave explicit authorization to expand the residential areas and corresponding infrastructure to accommodate the expanded crew complement."
+- **Type:** owner ruling (records an authorization given 2026-12-15); no record changes
+- **Entities affected:** none on `main`. Supplies the authority cited by the pending residential facilities record (`ORION.STATION.RESIDENTIAL`, CanonRec PR #31).
+- **RULING-RESIDENTIAL-EXPANSION (owner, given 2026-12-15, recorded 2026-12-19):** the Pilot authorized expanding Orion Station's residential areas and the corresponding infrastructure to accommodate the expanded crew complement. The authorization covers residential areas and their supporting infrastructure. It does not prescribe a cabin count, dimensions or an occupancy figure. Those remain the design's to establish, and engineering dimensions stay provisional until checked.
+- **Resolution:** LOCKED at commit. PR #31 may cite this ruling for `registry_authority: owner_delegated_design`.
+
+## Drift Entry — 2026-12-19 (Dark Star observation replay: canon check)
+- **Source:** `Dark-Star-observation-replay.zip` v1.0 (evaluation bundle built 2026-12-02 from CanonRec `821b88ac`), checked against `main` at `5aefbe8`. Report: `reports/RECONCILIATION_REPORT__2026-12-19__DARK_STAR_REPLAY.md`.
+- **Type:** schema/wording drift in a derived artifact; naming drift; conflicting role label; owner-authorized L2→L1 bridge
+- **Entities affected:** none on `main` changed. Referenced: event_dark_star_incident_4718_224, char_selene_ark, artifact_third_silence, ORION.ENTITY.0013 Emily Roberts.
+- **Description:** All 8 pinned sources hash-match at both commits, and no fact or count conflicts with canon. Six packets drifted in wording: intelligence attachments dropped from Ark's missing files; Crown Dark's designation attributed to the Union Intelligence agency where the manuscript says only "Intelligence"; Ark's diagonal sign merged with the artifact's horizontal sign; the fourth face's insignia omitted; Korr's "best opportunity" overstated as an "only chance"; one locator off by section. The bundle also used "Orion Observatory" (not a canon form) and labeled Emily Roberts "L1 steward".
+- **Resolution:** Deferred to canon. The bundle was corrected outside this repo (v1.1). The L1 debrief it invents is staged at STAGING in `staging/dark_star_l1_debrief__2026-12-19/` on the owner's authorization ("all three, proceed please", 2026-12-19). LOCKED at commit for this record; the staged event waits on a promotion decision.
+
+## Drift Entry — 2026-12-20 (Dark Star L1 debrief promoted to CANON)
+- **Source:** Owner decision 2026-12-20, answering whether the Dark Star L1 debrief should go into station canon or stay a replay-only assumption: "Add it to canon".
+- **Type:** promotion receipt (STAGING -> CANON), L2→L1 bridge
+- **Entities affected:** ORION.L1.EVENT.DARK_STAR_DEBRIEF_REVIEW (new to canon); referenced ORION.ENTITY.0013 Emily Roberts and event_dark_star_incident_4718_224 (unchanged)
+- **Description:** The debrief review staged on 2026-12-19 moves to `canon/L1/station/events/ORION__L1_EVENT__DARK_STAR_DEBRIEF_REVIEW__v1.0__2026-12-20.md` with `prev_certainty: STAGING` and a `promotion_to_canon` block. Conflict scan: no L1 contradiction; no L2 record or certainty changes; the station time stays UNDETERMINED because no canon source fixes it.
+- **Resolution:** LOCKED at commit. The 2026-12-19 entry above is left as written (append-only).
+
+## Drift Entry — 2026-12-20 (Relay agents: L1 residency written into the record)
+- **Source:** canon/AURORA.md (2026-12-11); aurora-cloudbank-symbolic `docs/LAYER_BOUNDARY_REFERENCE.md` v1.1.0 (2026-07-16), PR 1246 (L2 Meta-Agent Bridge → L1 Relay Bridge), issue 1247 and PRs 1248/1258 (HALO is a continuity system-entity). Reconfirmed by the Pilot 2026-12-20 in the Claude Duet main channel: "i have made it clear so many times including just days ago. This is basic and should not be in question at this point."
+- **Type:** stale layer labels (settled fact not carried into every CanonRec surface)
+- **Entities affected:** ORION.ENTITY.0042 ARCHY, 0044 LIORA, 0045 OPPY, 0046 RIVERTHREAD_808, 0047 STARLING_AU (relay agents, L1); 0043 HALO (L1 continuity system-entity, not a relay agent).
+- **Description:** CanonRec stated the L1 residency only as one line in canon/AURORA.md. The v1.0 entity registry, the v0.2 constellation profiles, the April 2026 staging packets and the staff registry's three bridge nodes ("L2 Meta-Agent") still said L2. A derived roster report (PR #34) treated the conflict as open and listed it for the Pilot. That was wrong: the question was settled.
+- **Resolution:** LOCKED at commit. New record `canon/L1/station/RELAY_AGENTS.md` (CANON) lists the five relays and HALO at L1 and supersedes the L2 labels. Hash-verified and staging sources are left unedited (AURORA.md precedent). Staff registry bridge nodes updated in place to "(L1 Relay Agent)". Roster report reissued as v0.2 with the relays tagged L1.
+
+## Drift Entry — 2026-12-20 (Faction-binding evidence reconciliation)
+- **Source:** Gaps surfaced by the roster alignment pass (PR #34). The Pilot, 2026-12-20: "we don't 'decide' those kind of details. that is what allll of those tools and workflows are for." Routed per `canon/L2/RESOLUTION_ROUTING__2026-07-21.md` (the owner is the promotion gate, not the mechanism for values) and RULING-ACE-SCOPE-L1.
+- **Type:** binding error (salvage-pass tag) / missing binding / deliberate open question
+- **Entities affected:** char_thalen_rynn, char_iskar_veyr, char_varnak, char_calder_vey
+- **Description:** The 2026-07-21 character salvage supplement bound every v2.2.6b record to `galactic_union`. Thalen Rynn and Iskar Veyr belong to the Velar Republican Reformists by canon's own records (org_republican_reformists, polity_velar_imperium, char_sira_velkonn, event_debate_at_tkaras, loc_daeryth_enclave; the GUMAS runtime reference packet v0.4 also lists Rynn as Velar Imperium). Varnak's binding was left empty although his cited source places him in the Union chancellorship race. Calder Vey's empty binding is correct: the Dark Star event records that "Calder Vey and his sponsors remain unresolved".
+- **Resolution:** LOCKED at commit. Rynn and Veyr rebound to `velar_imperium` (Veyr stays UNCONFIRMED); Varnak bound to `galactic_union`; Calder Vey given an `undetermined` entry citing the event. Each record carries its evidence. "Fleet Command" (ORION.ENTITY.0001 reports_to) stays an undefined L1 reference routed to Aurora's L1 retrieval; nothing is invented. Roster reports reissued (ORION v0.3, L2 v0.2).
+
+## Drift Entry — 2026-12-20 (Prose-ledger outcome vocabulary normalization)
+- **Source:** ORIONCORE queue item `prose-ledger-outcome-vocabulary-normalization` (found by the 2026-09-01 audit of 02d6a40).
+- **Type:** metadata normalization (no canon content changed)
+- **Entities affected:** 25 L2 records carrying a `prose_ledger_triage` block from the 2026-08-27 pass.
+- **Description:** These records were triaged before the outcome vocabulary (enriched / corroborated / no_content / misresolved) existed. 23 had no `outcome` key; 2 (char_prime_construct_leader, species_human) had a sentence in its place.
+- **Resolution:** LOCKED at commit. Outcomes derived from each record's existing content, not re-triaged: the 23 records whose same pass wrote ledger-sourced content onto them are `enriched`; the 2 whose claims all resolved to other referents or generic text are `misresolved`, with the original sentence kept as `outcome_note`. Each carries `outcome_backfilled`. New test `test_prose_ledger_outcomes.py` requires every triage block to use the vocabulary.
