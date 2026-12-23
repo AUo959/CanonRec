@@ -33,3 +33,12 @@ Sorensen studies how stories shape decisions-especially in humans and language m
 - Research interest: moral psychology under cognitive load (empirical load curves for ethical reasoning under stress). *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 285.*
 
 These add to the record above and change no existing value. See DRIFT_LOG 2026-12-11.
+
+## Founding Record (discoveries admitted 2026-12-23; L1-CREW-ORIGIN)
+
+- Original expert panel member (one of three), predating Thorne's hiring. *X0327 `19061bf5…`; Pilot statement `c00a9af4…`.* Founding crew (discovery admitted under RULING-DISCOVERY-ADMISSIBILITY; parallels RULING-AMELIA-RIVERS-FOUNDING-CREW).
+- Panel description: "insightful & human-centered"; earliest role "Cognitive Science & Narrative Expert"; her panel focus was memory that behaves like human memory (selective forgetting, conflict resolution, narrative summarization). *X0327 `19061bf5…`; DFA/ROSTER.*
+- Dated role sequence: Cognitive Science & Narrative Expert (2025-03-28) → Cognitive Ethicist (Narrative Ethics) (current). *X0327 `19061bf5…`.*
+- Advised on Narrative Development Team vetting (2025-03-30). *X0327 `b7929aaa…`.*
+
+These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).

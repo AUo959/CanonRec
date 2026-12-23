@@ -56,3 +56,11 @@ Shepard is the station's kinetic center of gravity: scheduling, coordination, an
 - Research interest: urban cognition mapping (how dense human environments shape collective decision-making). *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 280.*
 
 These add to the record above and change no existing value. See DRIFT_LOG 2026-12-11.
+
+## Founding Record (discoveries admitted 2026-12-23; L1-CREW-ORIGIN)
+
+- Created by the Pilot on 2025-04-11 as Commander Maya Shepard, second-in-command on "The Observatory" (L1). *X0411.*
+- Seed traits: "experienced, strategic, fiercely loyal to the crew and the mission"; provides "strong, reliable support to Commander Alex Thorne". *X0411.*
+- Manifest v2.4.1 (2025-07-13): Second-in-Command; manages ops, protocol and staff handoffs; backup command. *X0713.*
+
+These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).

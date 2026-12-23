@@ -46,3 +46,13 @@ Lin leads scientific program integrity across Orion's experiments and simulation
 - Research interest: self-healing materials with embedded computational logic (materials that reason about damage, not just report it). *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 269.*
 
 These add to the record above and change no existing value. See DRIFT_LOG 2026-12-11.
+
+## Founding Record (discoveries admitted 2026-12-23; L1-CREW-ORIGIN)
+
+Authority: **RULING-LIN-FOUNDING-ARCHITECT-AMENDMENT (Travis, 2026-12-23)**, amending RULING-VARYA-LIN-NO-FOUNDING-HISTORY (2026-12-11). Founding architect and later-joining CSO are not mutually exclusive.
+- Founding systems architect: she designed what became the station's core structural logic before Orion was crewed, as an architect outside the crew. *`Senior_Staff_R&D_session.md` (ORIONCORE intake, local-only), lines 33, 104, 268 (2026-04-09).*
+- She still has the original napkin sketch of that core structural logic ("actual napkin, actual pen") and has carried it in every bag she has owned for years; she calls it "probably both" nostalgia and superstition. *Same source, line 105.*
+- Unchanged: she joined the crew later as Chief Science Officer (RULING-VARYA-LIN-NO-FOUNDING-HISTORY 2026-12-11 on the crew date; first crew record is manifest v2.4.1, 2025-07-13). She is not on the 2025-03/04 founding-crew rosters, and the founding crew is still Rivers, Sorensen and Zhao, plus Thorne.
+- When she designed it, and for whom: UNKNOWN.
+
+These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).

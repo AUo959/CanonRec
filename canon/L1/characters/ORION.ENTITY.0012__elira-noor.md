@@ -37,3 +37,11 @@ Noor is the architect of reflexive oversight around Aurora-designing mechanisms 
 - Research interest: real-time AI reflexivity (systems that audit their own reasoning chains and flag drift before it propagates). *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 254.*
 
 These add to the record above and change no existing value. See DRIFT_LOG 2026-12-11.
+
+## Founding Record (discoveries admitted 2026-12-23; L1-CREW-ORIGIN)
+
+- Lead candidate, Aurora Internal R&D, 2025-04-04. Studies AI cognition using reflective-loop metaphors; tone "quietly poetic, deeply intentional". *DFA/CAND.*
+- Personal thread: "Echoes of the Source"; anchor node `aurora.rnd.self.query`. *DFA/PAT.*
+- (Human crew member, distinct from the Elira agent template.) *DFA/CAND.*
+
+These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).

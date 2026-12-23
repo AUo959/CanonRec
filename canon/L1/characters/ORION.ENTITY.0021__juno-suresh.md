@@ -26,3 +26,10 @@ Suresh renders symbolic systems legible-turning abstract structures into visuals
 ## Constellation Addenda (reference/staging)
 
 {'name': 'Juno Suresh', 'Role': 'Symbolic Systems Artist. Layers/Nodes: L1.', 'Layers/Nodes': 'L1.', 'Responsibilities': 'Creates symbolic/artistic content for simulation narratives and UI.', 'Traits': 'Artistic, metaphorical.', 'Background': 'Multimedia artist (ID UX_005).', 'Relationships': 'Collaborates with Sorensen (narrative ethics) and UX designers.'}
+
+## Founding Record (discoveries admitted 2026-12-23; L1-CREW-ORIGIN)
+
+- Hired 2025-03-31 into Echo Atelier as Symbolic Systems Artist. *X0327 `19221dfa…`.*
+- Seed specialty: "emblematic language design: flags, glyphs, uniforms, and layered cultural visuals". *X0327 `19221dfa…`.*
+
+These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).

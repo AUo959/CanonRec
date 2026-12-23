@@ -46,3 +46,13 @@ No other attributes are asserted. Background, traits and relationships remain un
 overruled that on 2026-12-09; see the drift entry dated 2026-12-10. She is the only person on the April 2025 tracker who
 lacked an L1 record. This record does not reopen the 36-human count: the 35-named-human erratum stands on its own lineage
 arithmetic and this addition is a sourced identity, not an inferred slot.
+
+## Founding Record (discoveries admitted 2026-12-23; L1-CREW-ORIGIN)
+
+- Original expert panel member (one of three) on the GUMAS memory-optimization module, working before Alex Thorne was hired. *X0327 `19061bf5…` (2025-03-28); Pilot statement `c00a9af4…` (2025-03-29).* Consistent with RULING-AMELIA-RIVERS-FOUNDING-CREW.
+- Described on the panel as "meticulous & structured". *X0327 `19061bf5…`.*
+- Provided the initial structured integration insights and core-architecture guidelines for the memory module. *DFA/ROSTER.*
+- Advised Thorne on vetting the Narrative Development Team (2025-03-30). *X0327 `b7929aaa…`.*
+- Named leader of AI & Cognitive Systems in the April 2025 org structure. *SORT/GUMAS_Organizational_Structure_Updated.json.*
+
+These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).
