@@ -30,3 +30,10 @@ Nguyen audits quality and continuity. She owns test discipline, regression preve
 ## Legacy Drift Trace
 
 {'name': 'Olivia Nguyen', 'name_variants': ['Olivia Nguyen'], 'roles': ['Loadmaster / Cargo Specialist'], 'sources': ['ORION_STATION_CREW_MANIFEST.md'], 'certainty': 'STAGING/UNCONFIRMED', 'notes': ['Name field']}
+
+## Founding Record (discoveries admitted 2026-12-23; L1-CREW-ORIGIN)
+
+- Second sub-wave of Thorne's 2025-03-29 hires, which completed the 10-person memory-module team. Martinez: backend systems and scalable APIs. Patel: data flow between the memory module and other subsystems. Nguyen: test plans for the memory module. *DFA/ROSTER; X0327 `b7a33f80…`.*
+- Real hires of Thorne on 2025-03-29. The Pilot asked that day whether they came from a miscommunication, and the record answered that they were intentional; no canon contradicts it, so it is admitted under RULING-DISCOVERY-ADMISSIBILITY. *X0327 `6c436dd7…`, `d5eb2e02…`.*
+
+These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).

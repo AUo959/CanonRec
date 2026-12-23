@@ -30,3 +30,9 @@ Rivas binds simulation modules to real signals-data interfaces, calibration, and
 ## Legacy Drift Trace
 
 {'name': 'Carmen Rivas', 'name_variants': ['Carmen Rivas'], 'roles': ['Pilot / Mission Commander', 'Systems Technician / Engineering Specialist'], 'sources': ['ORION_STATION_CREW_MANIFEST.md'], 'certainty': 'STAGING/UNCONFIRMED', 'notes': ['Name field']}
+
+## Founding Record (discoveries admitted 2026-12-23; L1-CREW-ORIGIN)
+
+- Specialist, Core Development, 2025-04-04. Backend simulation bindings: database-symbolic sync and thread-safe runtime overlays. *DFA/CAND.*
+
+These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).

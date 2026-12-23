@@ -50,3 +50,14 @@ A calm strategist with a builder's instinct, Thorne runs Orion Station like a re
 - Research interest outside his lane: whole-brain organoid interfacing. *Source: Senior Staff R&D session, 2026-04-09 (`Senior_Staff_R&D_session.md`, ORIONCORE intake, local-only), line 249.*
 
 These add to the record above and change no existing value. See DRIFT_LOG 2026-12-11.
+
+## Founding Record (discoveries admitted 2026-12-23; L1-CREW-ORIGIN)
+
+- Created 2025-03-28 at the Pilot's request as the project's manager, after the three-person panel was already working ("even before I hired Thorne"). *X0327 `5dee1c6d…`, `c00a9af4…`.*
+- Earliest traits: thoughtful, decisive, team-oriented, strategic thinker, detail-oriented; values collaboration, clarity, innovation, accountability; empowers team members and values constructive criticism. *X0327 `5dee1c6d…`.*
+- 2025-04-04 institutional profile: strategic, objective, calm under pressure; prioritizes clarity over popularity; deeply trusted across departments; "Aurora's primary human-facing counterpart". *DFA/THORNE.* (Compatible with current summary.)
+- Hired the first staff wave himself (Lee, Chen, Roberts, then Martinez, Ryan Patel, Nguyen), the Narrative Development Team (with the original panel), the Versatility Division and Echo Atelier, and finalized the HR first wave under the Pilot's clearance. *X0327 `81d68e19…`, `b7929aaa…`, `19221dfa…`, `d3e29906…`.*
+- Dated role sequence (labels as recorded, oldest first): Project Manager & Lead Strategist (2025-03-28) → Project Manager & AI Systems Architect, Memory Module Lead (2025-03-29) → CEO (2025-04-01 HR report) → Project Lead, L1 Simulation Oversight, Director-level (2025-04-04) → CEO, GUMAS Simulation Director (2025-06 rebuild; colloquial: he directs the in-world simulation program, while Aurora remains Simulation Director across all layers, per RULING-THORNE-SIM-DIRECTOR-COLLOQUIAL, Travis 2026-12-23) → Commander (manifest v2.4.1, 2025-07-13) → Station Commander (current). *X0327 `5dee1c6d…`, `b7a33f80…`, `c3386934…`; DFA/THORNE; `staging/recovered_local_only__2026-11-28/intake/GUMAS_Staff_Core_Module_Rebuild.json`; X0713.*
+- Declared the "simulation continuity anchor" in the 2025-04-01 staff restoration. *SORT/GUMAS_Transcript_Session_Log.html.*
+
+These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).

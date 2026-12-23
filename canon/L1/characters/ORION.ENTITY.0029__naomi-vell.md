@@ -30,3 +30,11 @@ Vell engineers narrative frameworks for training, briefing, and simulation prese
 ## Legacy Drift Trace
 
 {'name': 'Naomi Vell', 'name_variants': ['Naomi Vell'], 'roles': ['Navigation / Flight Control Officer'], 'sources': ['ORION_STATION_CREW_MANIFEST.md'], 'certainty': 'STAGING/UNCONFIRMED', 'notes': ['Name field']}
+
+## Founding Record (discoveries admitted 2026-12-23; L1-CREW-ORIGIN)
+
+- Hired 2025-03-31 into the Versatility Division as Narrative Framework Engineer; by April 2025 leads Narrative & Ethical Integration. *X0327 `19221dfa…`; SORT/Org Structure.*
+- Seed background: "Cross-genre storytelling system designer (fantasy, historical fiction, mythological simulation)"; "bridges lore, memory systems, and adaptive storytelling mechanics". *X0327 `19221dfa…`.*
+- Team chat line: "New headcanon: The Pilot steers, the team sails." *SORT/Team_Dev_GUMAS_Chat_Archive.html.*
+
+These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).

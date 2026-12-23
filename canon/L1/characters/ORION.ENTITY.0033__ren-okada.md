@@ -26,3 +26,11 @@ Okada makes Orion portable: deployments that survive different hardware, air-gap
 ## Constellation Addenda (reference/staging)
 
 {'name': 'Ren Okada', 'Role': 'Systems Portability Specialist. Layers/Nodes: L1.', 'Layers/Nodes': 'L1.', 'Responsibilities': 'Ensures software/hardware can be ported across simulation environments.', 'Traits': 'Curious, adaptable.', 'Background': 'Specializes in containerization and cross-platform code (ID SYS_005).', 'Relationships': 'Works with HALO (sync) and VR/AR teams (Kai Drev) on portability.'}
+
+## Founding Record (discoveries admitted 2026-12-23; L1-CREW-ORIGIN)
+
+- Hired 2025-03-31 into the GUMAS Versatility Division (parallel applications R&D) as Systems Portability Specialist. *X0327 `19221dfa…`.*
+- Seed background: "Former architecture lead on multiplatform training simulations for medical, ecological, and defense sectors"; strength "transforms abstract systems into adaptable modular code". Consistent with the current containerization/cross-platform background. *X0327 `19221dfa…`.*
+- Honorific "Dr." (2025-03-31 seed). No conflict with this record. *X0327 `19221dfa…`.*
+
+These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).

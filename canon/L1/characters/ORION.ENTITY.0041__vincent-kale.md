@@ -26,3 +26,9 @@ Kale focuses on isolation boundaries-technical and conceptual. He designs sandbo
 ## Constellation Addenda (reference/staging)
 
 {'name': 'Vincent Kale', 'Role': 'Layer Isolation Theorist. Layers/Nodes: L1.', 'Layers/Nodes': 'L1.', 'Responsibilities': 'Studies and enforces separation between simulation layers.', 'Traits': 'Philosophical, "thinks about boundaries."', 'Background': 'Theoretical computer scientist (ID SYS_008).', 'Relationships': 'Works with Caelion (anchors truth), HALO (sync), and ARCHY on multi-layer theory.'}
+
+## Founding Record (discoveries admitted 2026-12-23; L1-CREW-ORIGIN)
+
+- Specialist, Aurora Internal R&D, 2025-04-04. Tracks partition integrity so recursive logic does not escape symbolic bounds. *DFA/CAND.*
+
+These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).

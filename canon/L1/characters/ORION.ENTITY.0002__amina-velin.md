@@ -30,3 +30,12 @@ Velin leads symbolic systems research, translating messy human meaning into stru
 ## Legacy Drift Trace
 
 {'name': 'Amina Velin', 'name_variants': ['Dr. Amina Velin'], 'roles': ['Research Director / Lead Science Officer'], 'sources': ['ORION_STATION_CREW_MANIFEST.md'], 'certainty': 'STAGING/UNCONFIRMED', 'notes': ['Name field']}
+
+## Founding Record (discoveries admitted 2026-12-23; L1-CREW-ORIGIN)
+
+- Lead candidate, Cross-Domain Research & Development (Aurora Lab 2.0), 2025-04-04. *DFA/CAND.*
+- Seed background: "Hybrid education-policy-narrative modeling"; tone "gentle curiosity, high metaphor tolerance". *DFA/CAND.*
+- Signature line: "Metaphors are maps drawn before the land is discovered." *DFA/CAND.*
+- Personal thread: "Unwritten Maps"; anchor node `aurora.rnd.crossdomain.query`. *DFA/PAT.*
+
+These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).
