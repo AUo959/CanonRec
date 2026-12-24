@@ -54,22 +54,27 @@ Authority", are set aside as the L2 wording the Pilot rejected.
 ## Conflict check
 
 - Full text of `canon/` at `715fc0f3`: no record names a parent body, and none uses the GCSI or its members' names.
-- **Dates, reconciled:** the fleet records and the technical readout say 2023 to 2025, while building starts in 2081. The Pilot,
-  2026-12-24: "think of Orion's station as existing throughout a cross-section of space-time". The records carry the
-  reader's year. The v2.6 dossier gives itself both dates, Earth Synclock 2147.312 and 9 November 2025, which are the same
-  day 122 years apart to within one day.
+- **Dates:** the fleet records and the technical readout say 2023 to 2025, while building starts in 2081. The Pilot,
+  2026-12-24: "think of Orion's station as existing throughout a cross-section of space-time". Both sets can be true, as
+  set out below. No date is changed.
 
-## Reading the station's dates
+## How both sets of dates can be true
 
-| Kind of date | Rule |
+The best-supported reading is that the station runs now, on today's calendar, as the subject of the L1 simulation, and is
+built from 2081. The 2020s dates and the 2081 to 2147 dates are then each literal, and neither is converted.
+
+| Reading | Result |
 | --- | --- |
-| Station events dated from 2023 on in the fleet records, readout and chronicle | Add 122 years for the station's own year |
-| Project Reflex (2038) and the building dates (2081 to 2086) | Already in the station's own years |
-| Real history mentioned in a record | Unchanged |
+| Runs now as a simulation, built later | Fits the build and the crew records, with sources |
+| Add 122 years to the 2020s dates | Fits the build. Fails one crew career (reference tier): she would join at 151 |
+| An earlier station before the 2081 one | Possible only if work began by 2014 at the latest. No record mentions one |
+| Time dilation | Canon only as an L2 research frontier, and it cannot carry a 2081 station back to 2023 |
 
-The rule is INFERRED_FROM_CANON and rests on one document. No record's date is edited. With it, seven of eight simulated
-build teams fit the dated records, and without it none does (aurora-cloudbank-symbolic PR 1909).
+The reading is INFERRED_FROM_CANON. Its sources are an archived architecture draft, the proposed-canon Pilot boundary
+addendum, the continuity module's wall-clock rule and a session export that gives station time and real time together.
+Against it, the layer architecture document calls L1 physical reality. Evidence: aurora-cloudbank-symbolic PR 1909.
 
 ## Next step
 
-The owner's commit of this rule closes the date conflict. A second record with both kinds of date would confirm the offset.
+Settle whether L1 is a running model of the station or its physical reality. That decides this reading and keeps the record
+at STAGING until then.
