@@ -1076,3 +1076,10 @@
 - **Entities affected:** ORION.STATION.PARENT_INSTITUTION (new, STAGING). ORION.ENTITY.0001 `reports_to` "Fleet Command" is unchanged.
 - **Description:** No source named the body behind the station. The first half of the name is read from six vessel designations. The second half follows from the evidence and a funding simulation. NameService and a full-text search of canon found no conflict. Members, founders, officers, headquarters, site and founding year stay UNKNOWN.
 - **Resolution:** OPEN at STAGING. Next step: the owner's commit gate for promotion to CANON.
+
+## Drift Entry — 2026-12-24 (Parent institution name withdrawn)
+- **Source:** The Pilot, 2026-12-24, on the entry above: "the proceses may be correct but the premise is not. [...] Are you saying that an institution named itself the Orion research consortium because that's what an institution would name itself in English? Or is it simply something that fits inside the mould of what we need".
+- **Type:** correction before merge (no canon value changed)
+- **Entities affected:** ORION.STATION.PARENT_INSTITUTION (STAGING).
+- **Description:** The name in the entry above was a deduction from vessel labels, not a simulated outcome. aurora-cloudbank-symbolic PR 1906 now simulates the founding itself. It does not settle on a name.
+- **Resolution:** OPEN at STAGING with name UNKNOWN. This replaces the promotion step in the entry above. Next step: a source for the name or for what the institution was founded to do, then a re-run.
