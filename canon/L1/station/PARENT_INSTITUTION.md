@@ -5,11 +5,12 @@ layer: "L1"
 name: "Global Cooperative Scientific Initiative"
 short_name: "GCSI"
 name_status: "recovered"
-certainty: "STAGING"
+certainty: "CANON_PROMOTE"
 registry_authority: "reference"
 recorded_at: "2026-12-24"
 record_basis: "The Pilot, 2026-12-24: the station can only have been built by an entire institution, and its details, name included, are to be derived by the simulation and pass canon."
 unknown:
+  - "who built the prototype that stands in the 2020s, and when it was begun"
   - "individual founders and officers"
   - "headquarters"
   - "exact founding year (the source says late 21st century, and by 2080)"
@@ -54,27 +55,26 @@ Authority", are set aside as the L2 wording the Pilot rejected.
 ## Conflict check
 
 - Full text of `canon/` at `715fc0f3`: no record names a parent body, and none uses the GCSI or its members' names.
-- **Dates:** the fleet records and the technical readout say 2023 to 2025, while building starts in 2081. The Pilot,
-  2026-12-24: "think of Orion's station as existing throughout a cross-section of space-time". Both sets can be true, as
-  set out below. No date is changed.
+- **Dates:** the fleet records and the technical readout say 2023 to 2025, while building starts in 2081. Both are true:
+  they describe two iterations of the station, as set out below. No date is changed.
 
-## How both sets of dates can be true
+## Two iterations of the station
 
-The best-supported reading is that the station runs now, on today's calendar, as the subject of the L1 simulation, and is
-built from 2081. The 2020s dates and the 2081 to 2147 dates are then each literal, and neither is converted.
+The Pilot, 2026-12-24: "the current iteration of Orion Station that exists in 2026 could be a prototype built by an
+organization that has access to technology that they have successfully kept secret. As far as the station architecture
+itself, we simply just are aware of its entire progression. As for the crew, they simply exist wherever we look."
 
-| Reading | Result |
-| --- | --- |
-| Runs now as a simulation, built later | Fits the build and the crew records, with sources |
-| Add 122 years to the 2020s dates | Fits the build. Fails one crew career (reference tier): she would join at 151 |
-| An earlier station before the 2081 one | Possible only if work began by 2014 at the latest. No record mentions one |
-| Time dilation | Canon only as an L2 research frontier, and it cannot carry a 2081 station back to 2023 |
+| Iteration | Dates | Builder |
+| --- | --- | --- |
+| Prototype, kept secret | In the records from 2023 on. When it was begun is UNKNOWN | UNKNOWN |
+| The station | First platforms 2081, activated 2084 | Global Cooperative Scientific Initiative |
 
-The reading is INFERRED_FROM_CANON. Its sources are an archived architecture draft, the proposed-canon Pilot boundary
-addendum, the continuity module's wall-clock rule and a session export that gives station time and real time together.
-Against it, the layer architecture document calls L1 physical reality. Evidence: aurora-cloudbank-symbolic PR 1909.
+- The project knows the station's whole progression, so records from either period are records of Orion.
+- Crew dates do not limit the timeline.
+- No record says who built the prototype, or that it was the GCSI or a forerunner of it.
+- Check: no L1 record contradicts a prototype, and the reading fits the build simulation (aurora-cloudbank-symbolic
+  PR 1909).
 
 ## Next step
 
-Settle whether L1 is a running model of the station or its physical reality. That decides this reading and keeps the record
-at STAGING until then.
+Work out who built the prototype, by simulation and evidence, as was done for the later station.
