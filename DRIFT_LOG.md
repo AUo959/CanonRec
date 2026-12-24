@@ -1090,3 +1090,10 @@
 - **Entities affected:** ORION.STATION.PARENT_INSTITUTION (STAGING). No other record changes.
 - **Description:** The Pilot asked for the station's founding story, rejected a "Galactic Union" funder as L2 drift, approved an Earth-based multinational origin, and told the drafter to proceed with a story naming the Global Cooperative Scientific Initiative. ChatGPT wrote the name, members and dates. They are admitted under RULING-DISCOVERY-ADMISSIBILITY. The simulation adjudicated the 2084 activation: a working core is possible by then, a finished or crewed station is not.
 - **Resolution:** OPEN at STAGING. The 2081 to 2147 dates conflict with the 2023 to 2025 dates in the fleet records and the readout. Next step: decide which calendar those records keep.
+
+## Drift Entry — 2026-12-24 (Station dates reconciled by a 122-year reading rule)
+- **Source:** The Pilot, 2026-12-24: "If it's helpful to reconcile the timeline, think of Orion's station as existing throughout a cross-section of space-time". aurora-cloudbank-symbolic PR 1909 (`simulation/l1_builder_calendar.py` and its receipt).
+- **Type:** date conflict, reconciled by a reading rule (no canon value changed)
+- **Entities affected:** ORION.STATION.PARENT_INSTITUTION (STAGING).
+- **Description:** The v2.6 dossier dates itself Earth Synclock 2147.312 and 9 November 2025. Read as year and day number they are the same day to within one day, 122 years apart. Station events dated from 2023 on carry the reader's year. Project Reflex (2038) and the building dates (2081 to 2086) are already in the station's own years.
+- **Resolution:** INFERRED_FROM_CANON on one document. Closes the date conflict in the entry above when committed. Next step: look for a second record that carries both kinds of date.
