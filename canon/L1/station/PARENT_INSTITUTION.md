@@ -5,11 +5,12 @@ layer: "L1"
 name: "Global Cooperative Scientific Initiative"
 short_name: "GCSI"
 name_status: "recovered"
-certainty: "STAGING"
+certainty: "CANON_PROMOTE"
 registry_authority: "reference"
 recorded_at: "2026-12-24"
 record_basis: "The Pilot, 2026-12-24: the station can only have been built by an entire institution, and its details, name included, are to be derived by the simulation and pass canon."
 unknown:
+  - "who built the prototype that stands in the 2020s, and when it was begun"
   - "individual founders and officers"
   - "headquarters"
   - "exact founding year (the source says late 21st century, and by 2080)"
@@ -54,9 +55,26 @@ Authority", are set aside as the L2 wording the Pilot rejected.
 ## Conflict check
 
 - Full text of `canon/` at `715fc0f3`: no record names a parent body, and none uses the GCSI or its members' names.
-- **Open conflict:** the fleet records and the technical readout date the station to 2023 to 2025. The recovered story
-  starts building in 2081, and the v2.6 dossier dates itself 2147. No date is changed here.
+- **Dates:** the fleet records and the technical readout say 2023 to 2025, while building starts in 2081. Both are true:
+  they describe two iterations of the station, as set out below. No date is changed.
+
+## Two iterations of the station
+
+The Pilot, 2026-12-24: "the current iteration of Orion Station that exists in 2026 could be a prototype built by an
+organization that has access to technology that they have successfully kept secret. As far as the station architecture
+itself, we simply just are aware of its entire progression. As for the crew, they simply exist wherever we look."
+
+| Iteration | Dates | Builder |
+| --- | --- | --- |
+| Prototype, kept secret | In the records from 2023 on. When it was begun is UNKNOWN | UNKNOWN |
+| The station | First platforms 2081, activated 2084 | Global Cooperative Scientific Initiative |
+
+- The project knows the station's whole progression, so records from either period are records of Orion.
+- Crew dates do not limit the timeline.
+- No record says who built the prototype, or that it was the GCSI or a forerunner of it.
+- Check: no L1 record contradicts a prototype, and the reading fits the build simulation (aurora-cloudbank-symbolic
+  PR 1909).
 
 ## Next step
 
-Decide which calendar the fleet records and the readout keep. That is the one conflict holding this record at STAGING.
+Work out who built the prototype, by simulation and evidence, as was done for the later station.

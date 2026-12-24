@@ -1090,3 +1090,10 @@
 - **Entities affected:** ORION.STATION.PARENT_INSTITUTION (STAGING). No other record changes.
 - **Description:** The Pilot asked for the station's founding story, rejected a "Galactic Union" funder as L2 drift, approved an Earth-based multinational origin, and told the drafter to proceed with a story naming the Global Cooperative Scientific Initiative. ChatGPT wrote the name, members and dates. They are admitted under RULING-DISCOVERY-ADMISSIBILITY. The simulation adjudicated the 2084 activation: a working core is possible by then, a finished or crewed station is not.
 - **Resolution:** OPEN at STAGING. The 2081 to 2147 dates conflict with the 2023 to 2025 dates in the fleet records and the readout. Next step: decide which calendar those records keep.
+
+## Drift Entry — 2026-12-24 (The 2020s station is a prototype of the 2081 one)
+- **Source:** The Pilot, 2026-12-24: "the current iteration of Orion Station that exists in 2026 could be a prototype built by an organization that has access to technology that they have successfully kept secret. As far as the station architecture itself, we simply just are aware of its entire progression. As for the crew, they simply exist wherever we look." Test: aurora-cloudbank-symbolic PR 1909.
+- **Type:** date conflict, resolved (no canon value changed)
+- **Entities affected:** ORION.STATION.PARENT_INSTITUTION (STAGING to CANON_PROMOTE).
+- **Description:** Records dated 2023 on describe a secret prototype. The recovered building dates (2081 to 2086) describe the later station built by the Global Cooperative Scientific Initiative. No L1 record contradicts a prototype. Its builder and start date are UNKNOWN.
+- **Resolution:** LOCKED at commit. Closes the date conflict in the entry above. Next step: work out who built the prototype.
