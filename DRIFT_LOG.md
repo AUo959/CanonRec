@@ -1097,3 +1097,10 @@
 - **Entities affected:** ORION.STATION.PARENT_INSTITUTION (STAGING to CANON_PROMOTE).
 - **Description:** Records dated 2023 on describe a secret prototype. The recovered building dates (2081 to 2086) describe the later station built by the Global Cooperative Scientific Initiative. No L1 record contradicts a prototype. Its builder and start date are UNKNOWN.
 - **Resolution:** LOCKED at commit. Closes the date conflict in the entry above. Next step: work out who built the prototype.
+
+## Drift Entry — 2026-12-26 (Which station Varya Lin designed)
+- **Source:** aurora-cloudbank-symbolic PR 1916 (`simulation/l1_architect_window.py` and its receipt), run on ORION.ENTITY.0040, the prototype reading (entry of 2026-12-24) and the recovered GCSI founding story.
+- **Type:** inference from existing L1 records (INFERRED_FROM_CANON)
+- **Entities affected:** ORION.ENTITY.0040 Varya Lin (Founding Record).
+- **Description:** The record left open when and for whom she designed the station's core structural logic. The simulation gives a latest date of about 2021 and rules out the later station's builder. The year and the client's name stay UNKNOWN. RULING-LIN-FOUNDING-ARCHITECT-AMENDMENT is unchanged.
+- **Resolution:** LOCKED at commit. Next step: none until a source names the prototype's builder.
