@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "ORION character roster with alignment tags (draft)",
-    "file": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.3__2026-12-20.json",
-    "version": "0.3",
-    "date": "2026-12-20",
+    "file": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.4__2026-12-27.json",
+    "version": "0.4",
+    "date": "2026-12-27",
     "status": "STAGING",
     "authority": "derived report; does not change any canonical record",
-    "primary_canon": "github.com/AUo959/CanonRec @ a0d05d0",
+    "primary_canon": "github.com/AUo959/CanonRec @ d0651a6 (plus the L1 records added with this version)",
     "other_sources": [
       "Drive sheet 'ORION Character Bio Profiles for L1, L2, and L3' (sources dated 2026-02-07)",
       "Drive doc 'Aurora and GUMAS - Complete Reconstruction' (2026-04)"
@@ -28,7 +28,7 @@
       "moral_alignment_reference": "D&D-style alignment found in each record's Constellation Addenda; reference/staging, not canon"
     },
     "counts": {
-      "crew_l1": 42,
+      "crew_l1": 46,
       "system_entities": 13,
       "flagged": 1,
       "on_sheet": 10
@@ -1023,6 +1023,94 @@
         "union_alignment": "EXTERNAL_OBSERVER",
         "flag": false,
         "basis": "canon/L1/characters/ORION.ENTITY.0055__amelia-rivers.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0056",
+      "name": "Tomas Erien",
+      "display_name": "Tomas Erien",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Organizational Architect",
+      "division": "Command & Ethics",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0056__tomas-erien.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0056__tomas-erien.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0057",
+      "name": "Marla Osei",
+      "display_name": "Marla Osei",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Onboarding & Cultural Immersion Specialist",
+      "division": "Command & Ethics",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0057__marla-osei.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0057__marla-osei.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0058",
+      "name": "Lior Venn",
+      "display_name": "Lior Venn",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Interpersonal Systems Mediator",
+      "division": "Command & Ethics",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0058__lior-venn.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0058__lior-venn.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
+        "certainty": "CITED_LAYER",
+        "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
+      },
+      "moral_alignment_reference": null,
+      "open_questions": []
+    },
+    {
+      "entity_id": "ORION.ENTITY.0059",
+      "name": "Lt. Commander Elian Marr",
+      "display_name": "Elian Marr",
+      "entity_class": "HUMAN_L1",
+      "layer": "L1",
+      "role": "Enforcement Systems Archivist",
+      "division": "Research & Simulation",
+      "clearance": null,
+      "canon_certainty": "CANON_PROMOTE",
+      "canon_record": "canon/L1/characters/ORION.ENTITY.0059__elian-marr.md",
+      "on_sheet": false,
+      "alignment": {
+        "union_alignment": "EXTERNAL_OBSERVER",
+        "flag": false,
+        "basis": "canon/L1/characters/ORION.ENTITY.0059__elian-marr.md (layer: L1); canon/L1/station/STATION_PURPOSE_DEFINITION.md (L1 is the chassis that hosts the L2 simulation)",
         "certainty": "CITED_LAYER",
         "note": "Canon places this person at L1, outside the L2 Galactic Union frame. Canon states layer, not allegiance."
       },

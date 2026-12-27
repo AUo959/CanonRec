@@ -43,3 +43,11 @@ These add to the record above and change no existing value. See DRIFT_LOG 2026-1
 - Dated role sequence: HR Director (2025-04-01) → Head of Human Resources (Registry 2025-04-04) → HR Lead (Complete Registry) → Cultural & HR Director (current). *X0327 `c3386934…`; DFA → `Aurora_Staff_Registry_v2.2.5.zip`; DFA → `Aurora_GUMAS_Complete_Staff_Registry_v2.2.5.html`.*
 
 These add to the record above and change no existing value. Source keys (X0327, DFA, SORT and others) are defined in DRIFT_LOG 2026-12-23 (L1 crew origin discoveries).
+
+## Department (added 2026-12-27; HR-DEPARTMENT)
+
+- Directs Human Resources: `canon/L1/station/HUMAN_RESOURCES.md`.
+- Her three reports now have records: Tomas Erien (ORION.ENTITY.0056), Marla Osei (ORION.ENTITY.0057) and Lior Venn (ORION.ENTITY.0058).
+- Core functions in the April 2025 HR profiles: staff forecasting, organizational behavior calibration, and simulation-integrated empathy models. *ORIONCORE:archives/recovered_records/hr_staff_registry/HR_Team_Modular_Profiles.json.*
+
+These add to the record above and change no existing value.

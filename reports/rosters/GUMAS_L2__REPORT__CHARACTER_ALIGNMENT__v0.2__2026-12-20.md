@@ -2,7 +2,7 @@
 
 **Version:** 0.2 · **Date:** 2026-12-20 · **Status:** STAGING (derived report; changes no canonical record)
 **Primary Canon:** github.com/AUo959/CanonRec @ a0d05d0 plus the faction-binding corrections that ship with this version · **Source set:** all 74 records in `canon/L2/entities/characters/`
-**Companion files:** GUMAS_L2__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.2__2026-12-20.json · ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.3__2026-12-20.json (L1/L3 and AU)
+**Companion files:** GUMAS_L2__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.2__2026-12-20.json · ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.4__2026-12-27.json (L1/L3 and AU)
 
 **Change from v0.1:** v0.1 listed four records as owner calls. They were not. Each was settled from evidence through the reconciliation workflow (DRIFT_LOG 2026-12-20, Faction-Binding Evidence Reconciliation):
 
