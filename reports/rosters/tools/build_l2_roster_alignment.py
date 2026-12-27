@@ -79,7 +79,7 @@ cnt = Counter(c['alignment']['union_alignment'] for c in chars)
 doc = {"meta": {"title": "GUMAS L2 character roster with alignment tags (draft)", "file": os.path.basename(out),
    "version": "0.2", "date": "2026-12-20", "status": "STAGING", "authority": "derived report; does not change any canonical record",
    "primary_canon": f"github.com/AUo959/CanonRec @ {commit}", "source_set": "canon/L2/entities/characters/*.json (all 74 records)",
-   "companion": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.3__2026-12-20.json (L1/L3 and AU)",
+   "companion": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.4__2026-12-27.json (L1/L3 and AU)",
    "alignment_scheme": "Same as the ORION L1 draft: UNION, NON_UNION, AMBIGUOUS, DUAL; flag = true for NON_UNION, AMBIGUOUS, DUAL. certainty CITED = tag rests on a cited canon line; UNSURE = canon is silent, unconfirmed or disagrees with itself.",
    "counts": dict(cnt, total=len(chars), flagged=sum(c['alignment']['flag'] for c in chars),
                   unsure=sum(c['alignment']['certainty']=='UNSURE' for c in chars))},

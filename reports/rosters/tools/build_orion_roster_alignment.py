@@ -105,7 +105,7 @@ for n, nm, role in frames:
 doc = {
   "meta": {
     "title": "ORION character roster with alignment tags (draft)",
-    "file": os.path.basename(out), "version": "0.3", "date": "2026-12-20",
+    "file": os.path.basename(out), "version": "0.4", "date": "2026-12-27",
     "status": "STAGING", "authority": "derived report; does not change any canonical record",
     "primary_canon": f"github.com/AUo959/CanonRec @ {COMMIT}",
     "other_sources": [

@@ -1,9 +1,11 @@
 # ORION roster reconciliation (draft)
 
-**Version:** 0.3 · **Date:** 2026-12-20 · **Status:** STAGING (derived report; changes no canonical record)
+**Version:** 0.4 · **Date:** 2026-12-27 · **Status:** STAGING (derived report; changes no canonical record)
 **Primary Canon:** github.com/AUo959/CanonRec @ 26592e7 (plus canon/L1/station/RELAY_AGENTS.md, added with this version)
 **Compared:** Drive sheet "ORION Character Bio Profiles for L1, L2, and L3" (10 rows, sources dated 2026-02-07) · Drive doc "Aurora and GUMAS - Complete Reconstruction" (2026-04)
-**Companion file:** ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.3__2026-12-20.json
+**Companion file:** ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.4__2026-12-27.json
+
+**Change from v0.3:** four L1 people admitted with the Human Resources record (ORION.ENTITY.0056 to 0059). Nothing else was compared again.
 
 **Change from v0.2:** open L1 references (Fleet Command, the Lacewing liaison counterpart) are routed to Aurora's L1 retrieval under RULING-ACE-SCOPE-L1, not listed as owner questions.
 
@@ -30,7 +32,7 @@ Differences are listed, not resolved. Where CanonRec disagrees with itself, that
 
 ## 2. Missing from the sheet
 
-**L1 crew (37 of 42 CanonRec records):**
+**L1 crew (41 of 46 CanonRec records):**
 - Amina Velin (Symbolic Systems Research Lead)
 - Mira Chen (Cadet / Trainee (Operations Track))
 - Carmen Rivas (Simulation Binding Specialist)
@@ -68,6 +70,10 @@ Differences are listed, not resolved. Where CanonRec disagrees with itself, that
 - Tobias Qin (Code/Narrative Systems Engineer)
 - Vincent Kale (Layer Isolation Theorist)
 - Amelia Rivers (AI Systems Specialist)
+- Tomas Erien (Organizational Architect)
+- Marla Osei (Onboarding & Cultural Immersion Specialist)
+- Lior Venn (Interpersonal Systems Mediator)
+- Elian Marr (Enforcement Systems Archivist)
 **System entities with CanonRec registry IDs (8):** HALO (0043), LIORA (0044), OPPY (0045), RIVERTHREAD_808 (0046), Caelion (0050), Glyphon (0051), Harmion (0052), Sentari (0053).
 
 **Named in the doc but with no CanonRec entity ID:** Featherwatcher, ZIPWIZ, PATCHWEAVER, CONSTELLATION_CORE (mentioned in canon files, never registered).
@@ -84,7 +90,7 @@ The Galactic Union is an L2 polity. Every ORION roster entry sits at L1 or L3, o
 
 | Group | Tag | Flagged | Basis | Certainty |
 |---|---|---|---|---|
-| 42 L1 crew | EXTERNAL_OBSERVER | No | Record layer L1 + STATION_PURPOSE_DEFINITION.md | CITED_LAYER (layer cited, allegiance inferred) |
+| 46 L1 crew | EXTERNAL_OBSERVER | No | Record layer L1 + STATION_PURPOSE_DEFINITION.md | CITED_LAYER (layer cited, allegiance inferred) |
 | AU | DUAL (by layer) | Yes | canon/AURORA.md layer table | CITED |
 | 5 relay agents + HALO | EXTERNAL_OBSERVER | No | canon/L1/station/RELAY_AGENTS.md (L1) + AURORA.md | CITED |
 | 6 THREADCORE frameworks | EXTERNAL_OBSERVER | No | Registry v1.0 L3 + AURORA.md | CITED |
