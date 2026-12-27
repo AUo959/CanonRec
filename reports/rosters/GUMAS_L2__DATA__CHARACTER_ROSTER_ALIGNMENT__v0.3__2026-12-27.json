@@ -1,20 +1,20 @@
 {
   "meta": {
     "title": "GUMAS L2 character roster with alignment tags (draft)",
-    "file": "GUMAS_L2__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.2__2026-12-20.json",
-    "version": "0.2",
-    "date": "2026-12-20",
+    "file": "GUMAS_L2__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.3__2026-12-27.json",
+    "version": "0.3",
+    "date": "2026-12-27",
     "status": "STAGING",
     "authority": "derived report; does not change any canonical record",
-    "primary_canon": "github.com/AUo959/CanonRec @ a0d05d0",
+    "primary_canon": "github.com/AUo959/CanonRec @ 366d9a4",
     "source_set": "canon/L2/entities/characters/*.json (all 74 records)",
     "companion": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.4__2026-12-27.json (L1/L3 and AU)",
     "alignment_scheme": "Same as the ORION L1 draft: UNION, NON_UNION, AMBIGUOUS, DUAL; flag = true for NON_UNION, AMBIGUOUS, DUAL. certainty CITED = tag rests on a cited canon line; UNSURE = canon is silent, unconfirmed or disagrees with itself.",
     "counts": {
       "UNION": 46,
-      "NON_UNION": 19,
+      "NON_UNION": 17,
       "AMBIGUOUS": 7,
-      "DUAL": 2,
+      "DUAL": 4,
       "total": 74,
       "flagged": 28,
       "unsure": 7
@@ -582,12 +582,12 @@
       "status": "active",
       "canon_record": "canon/L2/entities/characters/char_iskar_veyr.json",
       "alignment": {
-        "union_alignment": "NON_UNION",
+        "union_alignment": "DUAL",
         "flag": true,
-        "basis": "canon/L2/entities/characters/char_iskar_veyr.json (faction_bindings: velar_imperium); canon/L2/entities/polities/polity_velar_imperium.json (remnant Imperium, outside the Union; former core worlds absorbed into it); canon/L2/factions/GUMAS_Factions.json (Velar Imperium: \"Mixed\")",
+        "basis": "canon/L2/entities/characters/char_iskar_veyr.json (faction_bindings: velar_imperium; Defense Commander of Daeryth Enclave); canon/L2/entities/locations/loc_daeryth_enclave.json (reformist capital, \"Union-aligned faction\"); canon/L2/entities/organizations/org_republican_reformists.json (stance: \"Union integration\"); canon/L2/entities/polities/polity_velar_imperium.json (fracture_outcome: \"Union-aligned constitutional reformers\")",
         "certainty": "UNSURE",
         "notes": [
-          "The Velari people also hold Union membership; this tag is about the Imperium faction, not the species.",
+          "Defends the capital of the Union-aligned Reformists; no record names Veyr a Reformist directly.",
           "Binding corrected 2026-12-20 from galactic_union (salvage error); record still UNCONFIRMED."
         ]
       },
@@ -1603,12 +1603,12 @@
       "status": "active",
       "canon_record": "canon/L2/entities/characters/char_thalen_rynn.json",
       "alignment": {
-        "union_alignment": "NON_UNION",
+        "union_alignment": "DUAL",
         "flag": true,
-        "basis": "canon/L2/entities/characters/char_thalen_rynn.json (faction_bindings: velar_imperium); canon/L2/entities/polities/polity_velar_imperium.json (remnant Imperium, outside the Union; former core worlds absorbed into it); canon/L2/factions/GUMAS_Factions.json (Velar Imperium: \"Mixed\")",
+        "basis": "canon/L2/entities/characters/char_thalen_rynn.json (faction_bindings: velar_imperium; Voice of the Republican Reformist Assembly); canon/L2/entities/organizations/org_republican_reformists.json (stance: \"Union integration\"); canon/L2/entities/polities/polity_velar_imperium.json (fracture_outcome: \"Union-aligned constitutional reformers\")",
         "certainty": "CITED",
         "notes": [
-          "The Velari people also hold Union membership; this tag is about the Imperium faction, not the species.",
+          "Bound to the Velar Imperium as a polity, and a leader of its Union-aligned faction.",
           "Binding corrected 2026-12-20 from galactic_union (salvage error). The Union courted his Reformists as allies at the Debate at T'karas."
         ]
       },
@@ -1945,8 +1945,10 @@
   ],
   "flagged": {
     "DUAL": [
+      "Iskar Veyr",
       "Mek'thor",
-      "Prime Construct"
+      "Prime Construct",
+      "Thalen Rynn"
     ],
     "AMBIGUOUS": [
       "Calder Vey",
@@ -1961,7 +1963,6 @@
       "Luminary Aelindra Voss-Aurai",
       "Resonance Chief Drenn Korvath",
       "Eira",
-      "Iskar Veyr",
       "Jasrek Tyr",
       "Karn Vos",
       "Supreme War-Chaplain Malrik Voska",
@@ -1973,7 +1974,6 @@
       "Driftcaller Sivaen",
       "Syrr Velkonn",
       "Talyx Velkonn",
-      "Thalen Rynn",
       "Elder Inscriber Thessa Nai-Oruun",
       "Lord Marshal Virex Tal'Varen",
       "WRATH-09"

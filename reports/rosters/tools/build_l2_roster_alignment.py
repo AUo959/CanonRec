@@ -35,7 +35,15 @@ FAC = {
 for f, pol in [('elari_ascendancy','polity_elari_ascendancy'),('vorran_clans','polity_vorran_clans'),('tharaxian_nomads','polity_tharaxian_nomads'),('kaelar_orders','polity_kaelar_orders')]:
     FAC[f] = ('NON_UNION', True, P(pol) + ' (separate polity bound to its own faction)', 'UNSURE', 'Canon records no Union relationship for this polity, member or otherwise.')
 
+# The Imperium rule is about the Imperium as a whole. Canon calls its Republican Reformists Union-aligned.
+REFORMIST = ('canon/L2/entities/organizations/org_republican_reformists.json (stance: "Union integration"); '
+             + P('polity_velar_imperium') + ' (fracture_outcome: "Union-aligned constitutional reformers")')
+
 OVR = {
+ 'char_thalen_rynn': ('DUAL', True, 'canon/L2/entities/characters/char_thalen_rynn.json (faction_bindings: velar_imperium; Voice of the Republican Reformist Assembly); ' + REFORMIST, 'CITED',
+                      'Bound to the Velar Imperium as a polity, and a leader of its Union-aligned faction.'),
+ 'char_iskar_veyr': ('DUAL', True, 'canon/L2/entities/characters/char_iskar_veyr.json (faction_bindings: velar_imperium; Defense Commander of Daeryth Enclave); canon/L2/entities/locations/loc_daeryth_enclave.json (reformist capital, "Union-aligned faction"); ' + REFORMIST, 'CITED',
+                     'Defends the capital of the Union-aligned Reformists; no record names Veyr a Reformist directly.'),
  'char_calder_vey': ('AMBIGUOUS', True, 'char_calder_vey.json undetermined; canon/L2/events/event_dark_star_incident_4718_224.json ("Calder Vey and his sponsors remain unresolved")', 'CITED',
                      'Faction left open by canon on purpose: an in-world mystery the Kharis campaign resolves.'),
  'char_theryn_kaelvakar': ('AMBIGUOUS', True, P('polity_outer_colonies') + ' (conditional posture toward the Union); char record binds outer_colonies', 'CITED',
@@ -77,7 +85,7 @@ for p in sorted(glob.glob(os.path.join(E, 'characters/*.json'))):
 from collections import Counter
 cnt = Counter(c['alignment']['union_alignment'] for c in chars)
 doc = {"meta": {"title": "GUMAS L2 character roster with alignment tags (draft)", "file": os.path.basename(out),
-   "version": "0.2", "date": "2026-12-20", "status": "STAGING", "authority": "derived report; does not change any canonical record",
+   "version": "0.3", "date": "2026-12-27", "status": "STAGING", "authority": "derived report; does not change any canonical record",
    "primary_canon": f"github.com/AUo959/CanonRec @ {commit}", "source_set": "canon/L2/entities/characters/*.json (all 74 records)",
    "companion": "ORION__DATA__CHARACTER_ROSTER_ALIGNMENT__v0.4__2026-12-27.json (L1/L3 and AU)",
    "alignment_scheme": "Same as the ORION L1 draft: UNION, NON_UNION, AMBIGUOUS, DUAL; flag = true for NON_UNION, AMBIGUOUS, DUAL. certainty CITED = tag rests on a cited canon line; UNSURE = canon is silent, unconfirmed or disagrees with itself.",
