@@ -23,6 +23,12 @@ promoted_at: "2026-06-10"
 
 Qin bridges code and narrative logic-turning story-shaped requirements into reliable systems. He's careful about provenance and hates silent assumptions.
 
+## Narrative Logic Interface
+
+Qin leads work on the Narrative Logic Interface (NLI) and co-developed its compiler, which translates natural-language objectives into symbolic actions with ethical constraints. His projects include intent pattern recognition, lexicon integrity tools, the continuity parser and ethics-aware compiler plugins.
+
+This biographical detail is admitted under `RULING-DISCOVERY-ADMISSIBILITY`. [Constellation personnel profile](https://github.com/AUo959/CanonRec/blob/503a09cc5f0602c0f40530192849560b4e505fbf/canon/L1/station/operational_library_v2_2/L1_L2_L3_PROFILES__AuroraConstellation__v0.2__2026-02-07.md#L346-L352) · [ORIONCORE reconciliation receipt](https://github.com/AUo959/Aurora_ORIONCORE_Directory_Main/blob/1bec84bb/reports/analysis/TOBIAS_QIN_DRAFT_RECONCILIATION__2027-01-01.md#eligible-addendum)
+
 ## Constellation Addenda (reference/staging)
 
 {'name': 'Tobias Qin', 'Role': 'Code/Narrative Systems Engineer. Layers/Nodes: L1 (human staff); interfaces with L2 meta-agents (ARCHY, STARLING_AU, RIVERTHREAD). Alignment: Neutral Good.', 'Layers/Nodes': 'L1 (human staff); interfaces with L2 meta-agents (ARCHY, STARLING_AU, RIVERTHREAD). Alignment: Neutral Good.', 'Responsibilities': 'Aligns natural-language reasoning with execution paths, audits linguistic constructs for ethics (with Dr. Sato), instruments Aurora\'s narrative logs for human review, and creates reusable scenario templates. Traits & Beliefs:Analytical yet empathetic - approaches code as human intent, balancing precision with accessibility. "Quietly relentless" - attentive listener who relentlessly seeks correctness. Believes "language shapes thought" and that "code is conversation". Emphasizes that moral constraints belong in the compiler.', 'Background': 'PhD in Comput
